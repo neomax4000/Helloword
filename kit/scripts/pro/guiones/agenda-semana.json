@@ -1,0 +1,43 @@
+{
+ "id": "agenda-semana",
+ "voz": "3",
+ "velocidad": 1.03,
+ "musica_desde": 1,
+ "estructura": "7 · cronología (lunes a viernes: cuatro datos en orden de fecha)",
+ "prueba": {
+  "id": "N5",
+  "formato": "La agenda de la semana",
+  "tipo": "P (previa de la semana)",
+  "apertura": "planner de pared con el número 4 en afirmación («Cuatro datos oficiales salen esta semana»)",
+  "fondo": "verde bosque con calendario de papel crema y notas adhesivas que se pegan día por día",
+  "duracion_objetivo": "38-46 s",
+  "voz": "3"
+ },
+ "bloques": [
+  {"t": "Cuatro datos oficiales salen esta semana.",
+   "c": "Cuatro datos oficiales | salen esta semana.", "p": 0.22},
+  {"t": "Martes uno, seis de la mañana. El INEGI mide qué tan confiadas están las empresas. Si confían, suelen contratar.",
+   "c": "Martes uno, | seis de la mañana. | El INEGI mide | qué tan confiadas | están las empresas. | Si confían, | suelen contratar.", "p": 0.25},
+  {"t": "Miércoles dos, seis de la mañana. Cuántos autos ligeros se vendieron en noviembre. Una compra grande, muchas veces a crédito.",
+   "c": "Miércoles dos, | seis de la mañana. | Cuántos autos ligeros | se vendieron en noviembre. | Una compra grande, | muchas veces a crédito.", "p": 0.25},
+  {"t": "Viernes cuatro, seis de la mañana. Cuánto gastamos los hogares y cuánto invierten las empresas, en septiembre.",
+   "c": "Viernes cuatro, | seis de la mañana. | Cuánto gastamos | los hogares | y cuánto invierten | las empresas, | en septiembre.", "p": 0.25},
+  {"t": "Y ese mismo viernes, siete y media en la Ciudad de México, sale el empleo de Estados Unidos. Es el que suele mover tu dólar.",
+   "c": "Y ese mismo viernes, | siete y media | en la Ciudad de México, | sale el empleo | de Estados Unidos. | Es el que suele | mover tu dólar.", "p": 0.28},
+  {"t": "Por ejemplo, si el dólar sube diez centavos, cien dólares te cuestan diez pesos más.",
+   "c": "Por ejemplo, | si el dólar sube | diez centavos, | cien dólares | te cuestan | diez pesos más.", "p": 0.28},
+  {"t": "Lo más importante va al final: el viernes salen tres datos. Apúntalo.",
+   "c": "Lo más importante | va al final: | el viernes | salen tres datos. | Apúntalo.", "p": 0.25},
+  {"t": "Porque ya sabes cuáles son: cuatro datos oficiales salen esta semana.",
+   "c": "Porque ya sabes | cuáles son: | cuatro datos oficiales | salen esta semana.", "p": 0.0}
+ ],
+ "sfx": [
+  {"tipo": "stamp", "palabra": 1, "dt": -0.06},
+  {"tipo": "ding", "fin_bloque": 2, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 3, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 4, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 5, "dt": 0.02, "f": 1760, "db": -15},
+  {"tipo": "riser", "bloque": 7, "dt": -0.22},
+  {"tipo": "impact", "bloque": 7, "dt": 0.02}
+ ]
+}

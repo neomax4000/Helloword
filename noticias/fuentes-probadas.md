@@ -24,3 +24,5 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 | 2026-11-22 | WebSearch standard (mercados, México economía, caídas de bancos, calendario semanal) | LEE (solo títulos/URL) | resultados mayormente de 2025 o de otros países; nada fechado el 21–22 nov 2026 |
 | 2026-11-23 | Yahoo Finance topic/latest-news (subagente) | LEE | sin fecha absoluta, solo «hace X h»; Reuters directo: SITE_BLOCKED |
 | 2026-11-23 | elceo.com mercados 23 nov (subagente) | FALLA | client_error |
+| 2026-11-29 | INEGI calendario 2026 PDF (subagente web-fetch) | LEE | Texto completo, tablas aplanadas (fecha-producto parcialmente inferido); cabecera 06:00 |
+| 2026-11-29 | BLS/Fed/Banxico (web-fetch) | FALLA | PROVENANCE_REQUIRED |
