@@ -23,8 +23,77 @@ Estilo de referencia: videos que "deconstruyen" algo (cómo se hace un pozo de a
 - Paleta de la serie: Abyss #014E6A, Nebula #28AFCB, Pulse #FF3D8E (Pulse = acento: protagonista, problema, sellos de nombre). Mood `abyss` en `kit/app/src/pro.tsx`.
 - Al nombrar una pieza aparece un sello con su nombre. Sin marca ni productos de Actinver; nota «Contenido educativo, no es recomendación de inversión».
 - Estas reglas aplican solo a esta serie; el resto de los videos sigue el Estándar Pro.
-- Voz: se probará Baldur (XTTS); mientras no esté integrada, Kokoro voz 3.
-- Código del fragmento de apertura: `kit/app/src/deconstruyendo-continuo.tsx` + `kit/scripts/pro/guiones/deconstruyendo-continuo.json`.
+- Voz: Baldur (XTTS), generada fuera de esta sesión (ver manual). Respaldo: Kokoro voz 3.
+- Video terminado del guion 1: `kit/app/src/deconstruyendo-fondos.tsx` (ficha y fuentes en `guiones/videos-producidos/deconstruyendo-fondos.md`).
+
+## Manual de producción (cómo se hace un episodio)
+
+### 1. Identidad visual
+- **Paleta.** Abyss `#014E6A` (fondo y volúmenes), Nebula `#28AFCB` (monedas, luces, edificios encendidos, tarjetas DATO), Pulse `#FF3D8E` (protagonista, letreros de problema, sellos de nombre). Derivados en `C` dentro de `deconstruyendo-fondos.tsx`: abyssDD `#011E2B`, nebulaL `#8FE0F0`, nebulaLL `#D8F5FB`, pulseD `#C42A6C`, pulseL `#FFB3D1`.
+- **Fondo.** Mood `abyss` de `pro.tsx` con grano. Tipografía Poppins (FONT de `pro.tsx`).
+- **Marco.** El rótulo «DECONSTRUYENDO LAS FINANZAS», el chip «PIEZA n» (cuenta las piezas nombradas) y la nota «Contenido educativo, no es recomendación de inversión».
+- **Personajes** en vista lateral (SVG):
+  - Inversionista protagonista: camisa Pulse.
+  - Los otros inversionistas: blanco, Nebula claro y Pulse claro.
+  - El personal de las instituciones va de camisa oscura (azules y gris) con gafete Nebula claro.
+
+### 2. Un solo plano, sin cortes
+- **El mundo.** Es una calle horizontal; la cámara sigue a la caravana. En la escala 0.85, la cabeza de la caravana queda en x≈366 de pantalla y el suelo en y≈1130.
+- **La caravana.** La forman los inversionistas y «el fondo», un tubo de vidrio con monedas y la línea de PRECIO. Camina 800 px entre estaciones y tarda 2.3 s.
+- **Cada pieza del guion es una estación**, y cada una sigue este orden:
+  1. El problema aparece como letrero rosa en un poste. Al mismo tiempo, un título rosa grande arriba.
+  2. Con la solución, el letrero se voltea y queda a la vista, encendida, la institución o el anuncio que la representa.
+  3. Cuando la voz dice el nombre, entra un sello rosa con ese nombre.
+  4. Medio segundo después, la medalla de la pieza vuela al tablero de 25 medallas (abajo de los personajes).
+- **La gente que se suma** sale del edificio y camina a las filas de atrás de la caravana, con una etiqueta de su rol. Los inversionistas pueden entrar (suscripción) y salir (reembolso).
+- **Dinero y documentos que viajan** (monedas, constancias) hacen visible cada acción: comisión → operadora, retención → SAT, reinversión → tubo.
+- **Tarjeta DATO.** Va abajo (y≈1378, sobre la nota legal), con 1 o 2 datos por pieza: leyes, años, cifras, curiosidades. Cada cifra lleva dos fuentes. Al final, una tarjeta «TU TURNO» con la pregunta para comentarios (escrita, nunca en la voz).
+- **Cierre.** La cámara vuela al principio de la calle y la recorre iluminando cada institución cuando la voz la nombra. En «Todo junto» se aleja hasta mostrar toda la calle con sus luces, y entra el sello final.
+
+### 3. Voz (Baldur, XTTS)
+1. En una sesión de Code con acceso a Hugging Face, generar el guion completo con Baldur (velocidad 1.1, hasta 5 tomas por bloque, la mejor según Whisper). Script: `kit/scripts/pro/voz_xtts.py` (rama `voz-xtts`). Subir el audio a una rama, nunca a `main`.
+2. Aquí: transcribir TODO el audio con Whisper y compararlo con el guion. **XTTS a veces mete sílabas sin sentido.** En el guion 1 hubo 5 s de balbuceo entre dos bloques que hubo que cortar. Buscar huecos donde Whisper no casa palabras pero sí hay volumen.
+3. Alinear por bloques (difflib entre el guion y Whisper). Esto deja `voz.wav` y `words.json` en `kit/app/public/<id>/`.
+4. Correr `kit/scripts/pro/estaciones_fondos.py`, que calcula por bloque los tiempos de aparición, solución, nombre y medalla, y escribe los efectos (pop, stamp, ding) en el guion JSON. Para un tema nuevo, copiarlo y cambiar la tabla de piezas.
+5. Mezclar con `kit/scripts/pro/mezcla_pro.py <id>` a −14 LUFS.
+
+### 4. Animación y render
+- **Archivo.** Copiar `kit/app/src/deconstruyendo-fondos.tsx` como base y cambiar:
+  - La apertura (bloques 0–5).
+  - `INST`: tipo de edificio por pieza (`torre`, `gob`, `boveda`, `sala`, `pantallas`, `bolsa`, `reloj` o `anuncio` con contenido propio en `Board`).
+  - `JOIN`: quién se suma a la caravana.
+  - `FLY`: lo que viaja.
+  - `DAT`: datos en pantalla.
+  - `GL`: símbolos de las medallas.
+  - Los objetivos del cierre.
+- **Composiciones.** Registrar `<Id>` y `<Id>Cover` en `Root.tsx`.
+- **Revisión.** Revisar capturas de cada estación con `node kit/app/st.mjs <Id> <carpeta> 0.35 <segundos…>` (el tercer argumento es la escala).
+- **Render.** `node kit/app/render_pro.mjs <Id> salida.mp4` (720×1280). Para 6 min tarda alrededor de 1 h; correrlo en segundo plano.
+- **Portada.** Composición `<Id>Cover`:
+  - Rótulo de la serie.
+  - Título «Así se arma un…» con el nombre del tema en sello rosa.
+  - Gancho «N piezas, una por una».
+  - Tres instituciones con la caravana al frente.
+  - El tablero de medallas encendido.
+  - La parte de abajo libre para la interfaz de TikTok.
+
+  Guardarla en `capturas/<id>.png`.
+- **Ficha.** Guion, fuentes y notas en `guiones/videos-producidos/<id>.md`.
+
+## Cómo llegamos al formato (bitácora del guion 1)
+1. **13–14 nov.** Brandon pidió «deconstruir» un fondo como los videos de cómo se hace un pozo o unos frenos, con dos videos de referencia. Salieron las reglas del guion (situación → solución → nombre, sin analogías ni preguntas, «Pero» al inicio de cada párrafo). Se guardó en memoria, Notion y GitHub como serie aparte.
+2. **19 nov, primer fragmento (5.9 s).** Se hizo en escenas separadas con el estilo Pro. Brandon lo corrigió: tiene que ser **una animación continua, sin cortes ni cambios de escena**, con títulos grandes desde el primer fotograma y la persona que saca su dinero y camina a invertir hasta toparse con una barrera.
+3. **19 nov, paleta.** Brandon mandó la paleta Abyss / Nebula / Pulse.
+4. **19 nov, fragmento continuo (18.7 s, Kokoro).** Barrera «ACCIONES $$$$», tubo con línea de PRECIO, más inversionistas que juntan su dinero y sello «SOCIEDAD DE INVERSIÓN». Brandon: «Exacto eso es lo que quería».
+5. **19 nov, voz.** Brandon quería XTTS (Brandon A y luego Baldur). Aquí Hugging Face está bloqueado, así que la voz se genera en Code y se integra aquí (`voz_xtts.py`). La configuración de Kokoro quedó respaldada en la rama `respaldo-voz-kokoro`.
+6. **19–20 nov, video completo v1 (5:55).** Apertura más 23 estaciones con letrero, insignia, sello y tablero de medallas. Brandon: en pantalla no aparecían los elementos que se mencionan.
+7. **20 nov, v2 (5:50).** Aparecen las instituciones de cada pieza, el personal que se suma a la caravana, la inversionista que entra por la casa de bolsa, el inversionista que sale con su reembolso, el dinero y los documentos viajando, las tarjetas DATO con leyes, años y cifras verificadas, y el recorrido final por toda la calle. Se cortó el balbuceo de XTTS.
+8. **25 nov, portada.**
+
+### Lecciones
+- **Composición.** La institución va a la derecha, en el lugar del letrero. Atrás de la caravana queda tapada.
+- **Audio.** Escuchar o transcribir el audio completo de XTTS antes de animar.
+- **Pendientes de mejora.** Las filas de personal se ven apretadas, y en la toma final los edificios quedan muy chicos (se leen como luces).
 
 ## Temas planeados
 - [x] Fondos de inversión (guion abajo)
