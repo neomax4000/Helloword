@@ -1,0 +1,135 @@
+{
+ "id": "hormiga-cafe",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (50 × 5 × 52, una sola operación armada paso a paso)",
+ "prueba": {
+  "id": "T10",
+  "apertura": "Pantalla de calculadora como primer cuadro (50 × 5 × 52 ya tecleándose)",
+  "texto": "poco (solo números)",
+  "fondo": "Panel de datos / terminal oscuro con calculadora que se vuelve tablero, hecho en Remotion",
+  "duracion_objetivo": "25 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Cincuenta pesos al día parecen nada.",
+   "c": "Cincuenta pesos | al día | parecen nada.",
+   "p": 0.25
+  },
+  {
+   "t": "Un café cada día de trabajo cuesta cincuenta pesos.",
+   "c": "Un café | cada día de trabajo | cuesta | cincuenta pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Cinco días a la semana: doscientos cincuenta pesos.",
+   "c": "Cinco días | a la semana: | doscientos cincuenta | pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Cincuenta y dos semanas: trece mil pesos.",
+   "c": "Cincuenta y dos | semanas: | trece mil | pesos.",
+   "p": 0.3
+  },
+  {
+   "t": "Trece mil pesos en un año, y casi ni los sentiste.",
+   "c": "Trece mil pesos | en un año, | y casi ni | los sentiste.",
+   "p": 0.22
+  },
+  {
+   "t": "Eso es un gasto hormiga: chiquito cada día, enorme al año.",
+   "c": "Eso es | un gasto hormiga: | chiquito cada día, | enorme al año.",
+   "p": 0.22
+  },
+  {
+   "t": "Haz esta cuenta con lo tuyo, porque",
+   "c": "Haz esta cuenta | con lo tuyo, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 7,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "tick",
+   "palabra": 15,
+   "dt": -0.1,
+   "db": -20
+  },
+  {
+   "tipo": "tick",
+   "palabra": 15,
+   "dt": 0.35,
+   "db": -20
+  },
+  {
+   "tipo": "ding",
+   "palabra": 20,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "tick",
+   "palabra": 23,
+   "dt": -0.05,
+   "db": -20
+  },
+  {
+   "tipo": "tick",
+   "palabra": 24,
+   "dt": 0.0,
+   "db": -20
+  },
+  {
+   "tipo": "tick",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -20
+  },
+  {
+   "tipo": "chaching",
+   "palabra": 27,
+   "dt": -0.02,
+   "db": -14
+  },
+  {
+   "tipo": "riser",
+   "bloque": 4,
+   "dt": -0.3,
+   "db": -14,
+   "dur": 0.3
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 30,
+   "n": 26,
+   "paso": 0.092,
+   "db": -23,
+   "dt": 0.3
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 44,
+   "dt": -0.02,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 57,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

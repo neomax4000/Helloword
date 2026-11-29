@@ -1,0 +1,140 @@
+{
+ "id": "deuda-papel",
+ "voz": "5",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje + duelo A vs B (Marta vs Hugo, mismo sueldo, mismo tope del 30 %)",
+ "prueba": {
+  "id": "T09",
+  "apertura": "Cuenta regresiva en pantalla (100 % baja hasta 30 %) que termina en el dato; la voz abre con el dato",
+  "texto": "medio (etiquetas, cifras y sellos en papel)",
+  "fondo": "Papel recortado / collage con sombra, movimiento a saltos tipo stop-motion, hecho en Remotion",
+  "duracion_objetivo": "30 s",
+  "voz": "5 (narradora)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Treinta por ciento de tu sueldo: ese es el tope para pagar deudas.",
+   "c": "Treinta por ciento | de tu sueldo: | ese es el tope | para pagar deudas.",
+   "p": 0.25
+  },
+  {
+   "t": "Marta y Hugo ganan quince mil pesos al mes. Los dos deben.",
+   "c": "Marta y Hugo | ganan quince mil | pesos al mes. | Los dos deben.",
+   "p": 0.25
+  },
+  {
+   "t": "Marta pidió un crédito para su negocio: deuda buena, porque puede generar ingreso.",
+   "c": "Marta pidió | un crédito | para su negocio: | deuda buena, | porque puede | generar ingreso.",
+   "p": 0.2
+  },
+  {
+   "t": "Paga tres mil. Veinte por ciento.",
+   "c": "Paga tres mil. | Veinte por ciento.",
+   "p": 0.28
+  },
+  {
+   "t": "Hugo pagó un viaje con la tarjeta: deuda mala, porque no genera nada.",
+   "c": "Hugo pagó un viaje | con la tarjeta: | deuda mala, | porque no | genera nada.",
+   "p": 0.2
+  },
+  {
+   "t": "Paga seis mil. Cuarenta por ciento: se pasó del tope.",
+   "c": "Paga seis mil. | Cuarenta por ciento: | se pasó | del tope.",
+   "p": 0.3
+  },
+  {
+   "t": "Pero ojo: hasta la deuda buena se vuelve mala si no cabe en ese treinta.",
+   "c": "Pero ojo: | hasta la deuda buena | se vuelve mala | si no cabe | en ese treinta.",
+   "p": 0.25
+  },
+  {
+   "t": "Antes de pedir crédito, haz tu cuenta, porque",
+   "c": "Antes de pedir crédito, | haz tu cuenta, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "ticks",
+   "palabra": 0,
+   "n": 9,
+   "paso": 0.1,
+   "db": -20,
+   "dt": 0.0
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 2,
+   "dt": 0.3,
+   "db": -14
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 13,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 15,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 24,
+   "dt": 0.0,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 32,
+   "dt": -0.02,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 43,
+   "dt": 0.1,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 51,
+   "dt": -0.02,
+   "db": -12
+  },
+  {
+   "tipo": "impact",
+   "palabra": 63,
+   "dt": 0.0,
+   "db": -14
+  },
+  {
+   "tipo": "riser",
+   "bloque": 6,
+   "dt": -0.3,
+   "db": -14,
+   "dur": 0.3
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 75,
+   "dt": -0.02,
+   "db": -11
+  },
+  {
+   "tipo": "ding",
+   "palabra": 88,
+   "dt": 0.1,
+   "db": -18
+  }
+ ]
+}
