@@ -1,0 +1,40 @@
+{
+ "id": "manana-fabricas",
+ "voz": "3",
+ "velocidad": 1.03,
+ "musica_desde": 1,
+ "estructura": "4 · cuenta regresiva en vivo (reloj que avanza y semáforo que se arma hasta el umbral de 50)",
+ "prueba": {
+  "id": "N6",
+  "formato": "Mañana a las HH:MM",
+  "tipo": "P (previa de 24 h)",
+  "apertura": "reloj digital marcando 9:00 AM con «mañana» en afirmación (Mañana, nueve en punto: fábricas de Estados Unidos)",
+  "fondo": "ember (rojo ladrillo cálido) con reloj de pared grande y semáforo vertical",
+  "duracion_objetivo": "36-44 s",
+  "voz": "3"
+ },
+ "bloques": [
+  {"t": "Mañana, nueve en punto: fábricas de Estados Unidos.",
+   "c": "Mañana, | nueve en punto: | fábricas de | Estados Unidos.", "p": 0.22},
+  {"t": "Sale el índice que mide si sus fábricas crecen o se frenan. Arriba de cincuenta, crecen. Abajo de cincuenta, se frenan.",
+   "c": "Sale el índice | que mide si | sus fábricas | crecen o se frenan. | Arriba de cincuenta, | crecen. | Abajo de cincuenta, | se frenan.", "p": 0.25},
+  {"t": "El mes pasado salió en cincuenta y cinco punto cinco. Más de lo que el mercado esperaba.",
+   "c": "El mes pasado | salió en | cincuenta y cinco | punto cinco. | Más de lo que | el mercado esperaba.", "p": 0.25},
+  {"t": "A México le importa, porque la mayor parte de lo que vendemos afuera se va para allá.",
+   "c": "A México le importa, | porque la mayor parte | de lo que vendemos afuera | se va para allá.", "p": 0.25},
+  {"t": "Un dato así puede mover el dólar. Ejemplo: quinientos dólares a dieciocho pesos cuestan nueve mil. Si suben diez centavos, nueve mil cincuenta.",
+   "c": "Un dato así | puede mover el dólar. | Ejemplo: | quinientos dólares | a dieciocho pesos | cuestan nueve mil. | Si suben diez centavos, | nueve mil cincuenta.", "p": 0.28},
+  {"t": "Lo más importante va al final: el número es cincuenta. Nueve de la mañana aquí, diez en Nueva York.",
+   "c": "Lo más importante | va al final: | el número | es cincuenta. | Nueve de la mañana aquí, | diez en Nueva York.", "p": 0.25},
+  {"t": "Porque mañana, nueve en punto, salen las fábricas de Estados Unidos.",
+   "c": "Porque mañana, | nueve en punto, | salen las fábricas | de Estados Unidos.", "p": 0.0}
+ ],
+ "sfx": [
+  {"tipo": "stamp", "palabra": 1, "dt": -0.06},
+  {"tipo": "ding", "fin_bloque": 1, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 2, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 4, "dt": 0.02, "f": 1760, "db": -15},
+  {"tipo": "riser", "bloque": 5, "dt": -0.22},
+  {"tipo": "impact", "bloque": 5, "dt": 0.02}
+ ]
+}
