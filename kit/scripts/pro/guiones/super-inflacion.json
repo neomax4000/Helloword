@@ -1,0 +1,117 @@
+{
+ "id": "super-inflacion",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cronología (octubre 3.75 % → 1a quincena de noviembre 3.96 % → qué subió) con cuenta de ejemplo",
+ "prueba": {
+  "id": "T11",
+  "apertura": "Zoom out: cifra enorme (3.96 %) que se encoge hasta revelar la portada de periódico",
+  "texto": "medio (titular, línea de tiempo, ticket y etiquetas)",
+  "fondo": "Estilo titular de noticia (portada de periódico, papel crema) con imágenes dibujadas (carrito, jitomate, tomate, chile) hechas en Remotion",
+  "duracion_objetivo": "30 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Los precios subieron tres punto noventa y seis por ciento en un año.",
+   "c": "Los precios subieron | tres punto noventa y seis | por ciento | en un año.",
+   "p": 0.25
+  },
+  {
+   "t": "Lo midió el INEGI en la primera quincena de noviembre.",
+   "c": "Lo midió el INEGI | en la primera quincena | de noviembre.",
+   "p": 0.22
+  },
+  {
+   "t": "Un mes antes, en octubre, eran tres punto setenta y cinco.",
+   "c": "Un mes antes, | en octubre, | eran tres punto | setenta y cinco.",
+   "p": 0.25
+  },
+  {
+   "t": "Si todo subiera igual, un súper de mil pesos de hace un año hoy costaría mil treinta y nueve pesos con sesenta centavos.",
+   "c": "Si todo subiera igual, | un súper de mil pesos | de hace un año | hoy costaría | mil treinta y nueve pesos | con sesenta centavos.",
+   "p": 0.28
+  },
+  {
+   "t": "Pero no todo sube igual: el tomate, el jitomate y el chile poblano subieron más.",
+   "c": "Pero no todo sube igual: | el tomate, el jitomate | y el chile poblano | subieron más.",
+   "p": 0.22
+  },
+  {
+   "t": "Anota hoy lo que pagas por tu súper y compáralo el mes que viene, porque",
+   "c": "Anota hoy | lo que pagas por tu súper | y compáralo | el mes que viene, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 16,
+   "dt": 0.0,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 23,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 27,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "tick",
+   "palabra": 47,
+   "dt": 0.0,
+   "db": -20
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 50,
+   "n": 12,
+   "paso": 0.16,
+   "db": -24,
+   "dt": 0.0
+  },
+  {
+   "tipo": "ding",
+   "palabra": 56,
+   "dt": 0.1,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 63,
+   "dt": -0.1,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 65,
+   "dt": -0.1,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 68,
+   "dt": -0.1,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 72,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

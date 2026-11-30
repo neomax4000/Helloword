@@ -15,6 +15,8 @@ import {CetesAntesMain, CetesAntesCover, CET_TOTAL} from './cetes-antes';
 import {EtfCelularMain, EtfCelularCover, ETF_TOTAL} from './etf-celular';
 import {DeudaPapelMain, DeudaPapelCover, DEUDA_PAPEL_TOTAL} from './deuda-papel';
 import {HormigaCafeMain, HormigaCafeCover, HORMIGA_TOTAL} from './hormiga-cafe';
+import {FraudeMensajeMain, FraudeMensajeCover, FRAUDE_TOTAL} from './fraude-mensaje';
+import {SuperInflacionMain, SuperInflacionCover, SUPER_TOTAL} from './super-inflacion';
 import {FondoMaquetaMain, FondoMaquetaCover, FM_TOTAL} from './fondo-maqueta';
 import {MinimoMain, MinimoCover, MIN_TOTAL} from './minimo-tarjeta';
 import {AforeSemanasMain, AforeSemanasCover, AFORE_TOTAL} from './afore-semanas';
@@ -856,6 +858,10 @@ export const Root: React.FC = () => (
     <Composition id="DeudaPapel" component={DeudaPapelMain} durationInFrames={Math.round(DEUDA_PAPEL_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="DeudaPapelCover" component={DeudaPapelCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="HormigaCafe" component={HormigaCafeMain} durationInFrames={Math.round(HORMIGA_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="SuperInflacion" component={SuperInflacionMain} durationInFrames={Math.round(SUPER_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="SuperInflacionCover" component={SuperInflacionCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="FraudeMensaje" component={FraudeMensajeMain} durationInFrames={Math.round(FRAUDE_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="FraudeMensajeCover" component={FraudeMensajeCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="HormigaCafeCover" component={HormigaCafeCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CetesAntesCover" component={CetesAntesCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="DemoPiezas" component={DemoPiezas} durationInFrames={330} fps={30} width={1080} height={1920} />

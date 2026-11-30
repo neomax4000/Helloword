@@ -1,0 +1,151 @@
+{
+ "id": "fraude-mensaje",
+ "voz": "5",
+ "velocidad": 1.03,
+ "estructura": "Error común (tocar el enlace → qué cuesta → cómo se hace bien)",
+ "prueba": {
+  "id": "T12",
+  "apertura": "Mensaje falso en pantalla ya empezado (el SMS ya se está escribiendo en el cuadro 0)",
+  "texto": "medio (señales marcadas, alertas y lista de qué hacer)",
+  "fondo": "Interfaz de alerta roja: pantalla oscura de mensajes con banner de alerta, parpadeo rojo y marcas sobre el texto falso, hecha en Remotion",
+  "duracion_objetivo": "30 s",
+  "voz": "5 (narradora)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Este mensaje del banco es falso.",
+   "c": "Este mensaje | del banco | es falso.",
+   "p": 0.25
+  },
+  {
+   "t": "Y casi todos cometen el mismo error: tocan el enlace para cancelar el cargo.",
+   "c": "Y casi todos | cometen el mismo error: | tocan el enlace | para cancelar el cargo.",
+   "p": 0.22
+  },
+  {
+   "t": "Ahí aparece una página que copia al banco y te pide usuario, contraseña y código del token.",
+   "c": "Ahí aparece | una página que copia al banco | y te pide usuario, | contraseña | y código del token.",
+   "p": 0.25
+  },
+  {
+   "t": "Con eso, otra persona puede entrar a tu cuenta.",
+   "c": "Con eso, | otra persona | puede entrar | a tu cuenta.",
+   "p": 0.28
+  },
+  {
+   "t": "Reconócelo por tres señales: prisa, un enlace, y datos que no se comparten por mensaje.",
+   "c": "Reconócelo | por tres señales: | prisa, | un enlace, | y datos que no se comparten | por mensaje.",
+   "p": 0.25
+  },
+  {
+   "t": "Lo correcto: no toques nada, entra a la app oficial, y llama al número de tu tarjeta.",
+   "c": "Lo correcto: | no toques nada, | entra a la app oficial, | y llama | al número de tu tarjeta.",
+   "p": 0.22
+  },
+  {
+   "t": "Revisa tu cuenta solo por tus canales de siempre, porque",
+   "c": "Revisa tu cuenta | solo por tus canales | de siempre, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 5,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "click",
+   "palabra": 13,
+   "dt": 0.1,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 25,
+   "dt": 0.0,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 25,
+   "dt": 0.05,
+   "db": -14
+  },
+  {
+   "tipo": "tick",
+   "palabra": 31,
+   "dt": 0.0,
+   "db": -20
+  },
+  {
+   "tipo": "tick",
+   "palabra": 32,
+   "dt": 0.0,
+   "db": -20
+  },
+  {
+   "tipo": "tick",
+   "palabra": 34,
+   "dt": 0.0,
+   "db": -20
+  },
+  {
+   "tipo": "riser",
+   "bloque": 3,
+   "dt": -0.3,
+   "db": -16,
+   "dur": 0.3
+  },
+  {
+   "tipo": "impact",
+   "palabra": 42,
+   "dt": 0.0,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 50,
+   "dt": -0.1,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 52,
+   "dt": -0.1,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 54,
+   "dt": -0.1,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 63,
+   "dt": -0.1,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 66,
+   "dt": -0.1,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 72,
+   "dt": -0.1,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 78,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}
