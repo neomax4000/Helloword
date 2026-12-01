@@ -26,3 +26,5 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 | 2026-11-23 | elceo.com mercados 23 nov (subagente) | FALLA | client_error |
 | 2026-11-29 | INEGI calendario 2026 PDF (subagente web-fetch) | LEE | Texto completo, tablas aplanadas (fecha-producto parcialmente inferido); cabecera 06:00 |
 | 2026-11-29 | BLS/Fed/Banxico (web-fetch) | FALLA | PROVENANCE_REQUIRED |
+
+| 2026-12-01 | PENDIENTE DE PROBAR (EE.UU., ver protocolo §9b): Reuters, Bloomberg, AP, WSJ, FT, CNBC, Barron's, MarketWatch, Yahoo Finance, Axios, Politico, NYT, WaPo; revistas Forbes, Fortune, Business Insider, Fast Company, Inc., Wired, Time, HBR; primarias whitehouse.gov, Federal Register, USTR, Tesoro, Commerce, BEA | — | probar con WebSearch `allowed_domains` y anotar LEE/FALLA |
