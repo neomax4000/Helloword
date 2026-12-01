@@ -1,0 +1,25 @@
+{
+ "id": "poema-aguinaldo",
+ "voz": "EL (Diana, ElevenLabs v4, alegre y con sentimiento)",
+ "estructura": "Cuenta en vivo (medidor de aguinaldo que baja verso por verso) + poema",
+ "prueba": {
+  "apertura": "Resultado primero: medidor al 100 % en el primer cuadro",
+  "texto": "poco (solo porcentaje y versos como subtítulo)",
+  "fondo": "Noche con medidor vertical tipo batería hecho en Remotion",
+  "voz": "Diana (ElevenLabs)"
+ },
+ "bloques": [
+  {"t": "A ti, que un año te espero, y en un fin ya te he perdido,", "c": "A ti, | que un año te espero, | y en un fin | ya te he perdido,"},
+  {"t": "porque lucho arduamente por conseguirte, pero sin más de mis manos, en un santiamén desvanecerte.", "c": "porque lucho arduamente | por conseguirte, | pero sin más de mis manos, | en un santiamén | desvanecerte."},
+  {"t": "¡Oh, Aguinaldo! Siempre tan esperado. ¿Es que acaso alguien de ti sí ha cuidado?", "c": "¡Oh, Aguinaldo! | Siempre tan esperado. | ¿Es que acaso alguien | de ti sí ha cuidado?"},
+  {"t": "Y si es así, que me enseñe para que las ganas de gastarte no se adueñen,", "c": "Y si es así, | que me enseñe | para que las ganas | de gastarte | no se adueñen,"},
+  {"t": "porque te gastan y muy rápido, pues se presta la ocasión.", "c": "porque te gastan | y muy rápido, | pues se presta | la ocasión."},
+  {"t": "Tu enemiga, la Navidad y los regalos por montón.", "c": "Tu enemiga, | la Navidad | y los regalos | por montón."},
+  {"t": "Y si aún así sobrevives a todo este gastadero, no tardan mucho en tirarte,", "c": "Y si aún así sobrevives | a todo este gastadero, | no tardan mucho | en tirarte,"},
+  {"t": "pues viene la cuesta de enero.", "c": "pues viene | la cuesta | de enero."},
+  {"t": "El aguinaldo no es un regalo, cuídalo, haz un presupuesto y planifica tus gastos.", "c": "El aguinaldo | no es un regalo, | cuídalo, | haz un presupuesto | y planifica tus gastos."},
+  {"t": "Felices fiestas.", "c": "Felices fiestas."}
+ ],
+ "sfx": [],
+ "musica_desde": 1
+}
