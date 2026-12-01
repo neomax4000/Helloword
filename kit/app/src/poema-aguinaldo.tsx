@@ -213,7 +213,7 @@ export const PoemaAguinaldoCover: React.FC = () => (
       </div>
       <div style={{position: 'absolute', left: 430, top: 300, fontFamily: FONT, fontWeight: 800, fontSize: 190, color: GOLD, lineHeight: 1, textShadow: `0 0 50px ${GOLD}`, whiteSpace: 'nowrap'}}>100 →</div>
       <div style={{position: 'absolute', left: 430, top: 500, fontFamily: FONT, fontWeight: 800, fontSize: 250, color: RED, lineHeight: 1, textShadow: `0 0 50px ${RED}`}}>0 %</div>
-      <div style={{position: 'absolute', left: 60, right: 60, top: 1090, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 92, color: '#fff', lineHeight: 1.05, whiteSpace: 'nowrap'}}>El poema del aguinaldo</div>
+      <div style={{position: 'absolute', left: 60, right: 60, top: 1090, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 76, color: '#fff', lineHeight: 1.05, whiteSpace: 'nowrap'}}>El poema del aguinaldo</div>
       <div style={{position: 'absolute', left: 60, right: 60, top: 1240, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 60, color: GOLD}}>de diciembre a enero</div>
     </AbsoluteFill>
   </Brand>
