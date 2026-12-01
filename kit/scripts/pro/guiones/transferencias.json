@@ -3,60 +3,40 @@
  "voz": "EL",
  "bloques": [
   {
-   "t": "Transferir a otro banco toma cuatro pasos.",
-   "c": "Transferir a otro banco | toma cuatro pasos."
+   "t": "Transferir a otro banco toma siete pasos.",
+   "c": "Transferir a otro banco | toma siete pasos."
   },
   {
    "t": "Paso uno. Entra a Transferir y elige: A otros bancos.",
    "c": "Paso uno. | Entra a Transferir | y elige: | A otros bancos."
   },
   {
-   "t": "Si es una cuenta Actinver, elige: A cuentas Actinver. Ahí te piden el número de contrato, no la clave.",
-   "c": "Si es una cuenta Actinver, | elige: A cuentas Actinver. | Ahí te piden | el número de contrato, | no la clave."
+   "t": "Paso dos. Toca Nuevo contacto. Ingresa su número de tarjeta, su celular o su CLABE.",
+   "c": "Paso dos. | Toca Nuevo contacto. | Ingresa su número de tarjeta, | su celular | o su CLABE."
   },
   {
-   "t": "Si tienes más de un contrato, elige desde cuál quieres transferir.",
-   "c": "Si tienes más de un contrato, | elige desde cuál | quieres transferir."
+   "t": "Paso tres. Escribe su nombre, marca Guardar contacto y ponle un alias.",
+   "c": "Paso tres. | Escribe su nombre, | marca Guardar contacto | y ponle un alias."
   },
   {
-   "t": "Paso dos. Busca a quién le vas a transferir. Si ya lo guardaste, tócalo.",
-   "c": "Paso dos. | Busca a quién | le vas a transferir. | Si ya lo guardaste, | tócalo."
+   "t": "Paso cuatro. Fija el límite de transferencia de ese contacto. Después lo puedes editar.",
+   "c": "Paso cuatro. | Fija el límite de transferencia | de ese contacto. | Después lo puedes editar."
   },
   {
-   "t": "Si no está, toca Nuevo contacto.",
-   "c": "Si no está, | toca Nuevo contacto."
+   "t": "Paso cinco. Ingresa tu PIN en ActiPass, para validar con tu token digital.",
+   "c": "Paso cinco. | Ingresa tu PIN en ActiPass, | para validar | con tu token digital."
   },
   {
-   "t": "Ingresa su número de tarjeta, su celular o su CLABE.",
-   "c": "Ingresa su número de tarjeta, | su celular | o su CLABE."
+   "t": "Paso seis. Escribe el monto, el concepto y la referencia.",
+   "c": "Paso seis. | Escribe el monto, | el concepto | y la referencia."
   },
   {
-   "t": "Escribe su nombre, marca Guardar contacto y ponle un alias, para encontrarlo fácil la próxima vez.",
-   "c": "Escribe su nombre, | marca Guardar contacto | y ponle un alias, | para encontrarlo fácil | la próxima vez."
+   "t": "Paso siete. Toca Confirmar transferencia y valida con tu token.",
+   "c": "Paso siete. | Toca Confirmar transferencia | y valida con tu token."
   },
   {
-   "t": "Fija el límite de transferencia de ese contacto. Después lo puedes editar.",
-   "c": "Fija el límite de transferencia | de ese contacto. | Después lo puedes editar."
-  },
-  {
-   "t": "La app te va a pedir tu token digital. Ingresa tu PIN en ActiPass.",
-   "c": "La app te va a pedir | tu token digital. | Ingresa tu PIN | en ActiPass."
-  },
-  {
-   "t": "Paso tres. Escribe el monto, el concepto y la referencia.",
-   "c": "Paso tres. | Escribe el monto, | el concepto | y la referencia."
-  },
-  {
-   "t": "Si quieres, programa otra fecha. Se realiza a las nueve de la mañana de ese día.",
-   "c": "Si quieres, | programa otra fecha. | Se realiza a las nueve | de la mañana | de ese día."
-  },
-  {
-   "t": "Paso cuatro. Toca Confirmar transferencia y valida con tu token.",
-   "c": "Paso cuatro. | Toca Confirmar transferencia | y valida con tu token."
-  },
-  {
-   "t": "Listo. Puedes compartir tu comprobante.",
-   "c": "Listo. | Puedes compartir | tu comprobante."
+   "t": "Listo. Ya puedes compartir tu comprobante.",
+   "c": "Listo. | Ya puedes compartir | tu comprobante."
   },
   {
    "t": "Revisa bien los datos antes de confirmar. Y si tienes dudas, escríbeme.",
