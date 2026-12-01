@@ -1,0 +1,42 @@
+{
+ "id": "expediente-empleo",
+ "voz": "3",
+ "velocidad": 1.03,
+ "musica_desde": 1,
+ "estructura": "5 · expediente: dos columnas «sí sabemos / no sabemos» con mini cronología (lista confirmada vs pendiente)",
+ "prueba": {
+  "id": "N7",
+  "formato": "Lo que sí sabemos y lo que no",
+  "tipo": "P (previa de la semana: empleo EE.UU. vie 4 dic + Fed 8-9 dic)",
+  "apertura": "carpeta de expediente con sello y fecha: «El viernes sale el empleo de Estados Unidos»",
+  "fondo": "azul petróleo (teal oscuro) con tablero de investigación, carpeta manila y sellos",
+  "duracion_objetivo": "38-46 s",
+  "voz": "3"
+ },
+ "bloques": [
+  {"t": "El viernes sale el empleo de Estados Unidos.",
+   "c": "El viernes | sale el empleo | de Estados Unidos.", "p": 0.2},
+  {"t": "Esto es lo que sí sabemos, y lo que no. Primero, cuándo: viernes cuatro de diciembre, ocho y media, hora de Nueva York. Siete y media aquí.",
+   "c": "Esto es lo que | sí sabemos, | y lo que no. | Primero, cuándo: | viernes cuatro de diciembre, | ocho y media, | hora de Nueva York. | Siete y media aquí.", "p": 0.25},
+  {"t": "Segundo, el dato anterior. En octubre, la nómina subió ciento sesenta y cinco mil empleos, cifra preliminar. El desempleo, cuatro punto uno por ciento.",
+   "c": "Segundo, | el dato anterior. | En octubre, | la nómina subió | ciento sesenta y cinco mil | empleos, cifra preliminar. | El desempleo, | cuatro punto uno | por ciento.", "p": 0.25},
+  {"t": "Tercero, la Fed se reúne la semana siguiente: martes ocho y miércoles nueve de diciembre.",
+   "c": "Tercero, | la Fed se reúne | la semana siguiente: | martes ocho | y miércoles nueve | de diciembre.", "p": 0.25},
+  {"t": "Lo que no sabemos: cuánto saldrá el viernes, ni qué hará la Fed. Quien te lo asegure, adivina.",
+   "c": "Lo que no sabemos: | cuánto saldrá el viernes, | ni qué hará la Fed. | Quien te lo asegure, | adivina.", "p": 0.25},
+  {"t": "Y a tu bolsillo le toca porque estos datos pueden mover el dólar. Ejemplo: mil dólares a dieciocho pesos son dieciocho mil. A dieciocho con veinte, dieciocho mil doscientos.",
+   "c": "Y a tu bolsillo le toca | porque estos datos | pueden mover el dólar. | Ejemplo: | mil dólares a dieciocho pesos | son dieciocho mil. | A dieciocho con veinte, | dieciocho mil doscientos.", "p": 0.28},
+  {"t": "Lo más importante va al final: tres cosas confirmadas, dos sin respuesta. Hasta el viernes, no hay más.",
+   "c": "Lo más importante | va al final: | tres cosas confirmadas, | dos sin respuesta. | Hasta el viernes, | no hay más.", "p": 0.25},
+  {"t": "Porque el viernes sale el empleo de Estados Unidos.",
+   "c": "Porque el viernes | sale el empleo | de Estados Unidos.", "p": 0.0}
+ ],
+ "sfx": [
+  {"tipo": "stamp", "palabra": 1, "dt": -0.06},
+  {"tipo": "ding", "fin_bloque": 1, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 2, "dt": 0.02, "f": 1500, "db": -16},
+  {"tipo": "ding", "fin_bloque": 3, "dt": 0.02, "f": 1760, "db": -15},
+  {"tipo": "riser", "bloque": 6, "dt": -0.22},
+  {"tipo": "impact", "bloque": 6, "dt": 0.02}
+ ]
+}

@@ -91,3 +91,5 @@ Video v1 (12 nov): `guiones/videos-producidos/outlook.md`. Programar por Buffer 
 
 | 2026-11-30 | P (pasada mañana, SEMANA DE PRUEBAS N6) | ISM manufacturero EE.UU. (mar 1 dic, 10:00 ET = 9:00 CDMX; oct 55.5) · Mañana a las HH:MM | n/a (puntajes suspendidos) | APROBADA_AUTOMATICA_PRUEBA · formato Mañana a las HH:MM · Buffer 15:00 CDMX (post 6b0d73d8b4a6658092cfecdf) | pendiente | pendiente | pendiente | pendiente |
 | 2026-11-30 | P (pasada tarde, SEMANA DE PRUEBAS N6) | Sin producción: ya hay noticia programada (ISM, Mañana a las HH:MM, 15:00 CDMX) | n/a | REGISTRO (sin cambios) | — | — | — | — |
+
+| 2026-12-01 | P (pasada mañana, SEMANA DE PRUEBAS N7) | Previa empleo EE.UU. vie 4 dic 8:30 ET + Fed 8-9 dic · Lo que sí sabemos y lo que no | n/a (puntajes suspendidos) | APROBADA_AUTOMATICA_PRUEBA · formato Lo que sí sabemos y lo que no · Buffer 15:00 CDMX (post pendiente de crear) | pendiente | pendiente | pendiente | pendiente |

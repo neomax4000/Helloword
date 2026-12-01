@@ -29,6 +29,7 @@ import {QuincenaMinimoMain, QuincenaMinimoCover, QUINCENA_TOTAL} from './quincen
 import {MarcadorDolarMain, MarcadorDolarCover, MARCADOR_TOTAL} from './marcador-dolar';
 import {AgendaSemanaMain, AgendaSemanaCover, AGENDA_TOTAL} from './agenda-semana';
 import {MananaFabricasMain, MananaFabricasCover, MANANA_TOTAL} from './manana-fabricas';
+import {ExpedienteEmpleoMain, ExpedienteEmpleoCover, EXPEDIENTE_TOTAL} from './expediente-empleo';
 import {TasaRealMain as TasaRealEduMain, TasaRealCover as TasaRealEduCover, TASAR_TOTAL} from './tasa-real';
 import {DeconstruyendoPruebaMain, DECO_TOTAL} from './deconstruyendo-prueba';
 import {DeconstruyendoContinuoMain, DECOC_TOTAL} from './deconstruyendo-continuo';
@@ -888,6 +889,8 @@ export const Root: React.FC = () => (
     <Composition id="AgendaSemanaCover" component={AgendaSemanaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="MananaFabricas" component={MananaFabricasMain} durationInFrames={Math.round(MANANA_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="MananaFabricasCover" component={MananaFabricasCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="ExpedienteEmpleo" component={ExpedienteEmpleoMain} durationInFrames={Math.round(EXPEDIENTE_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="ExpedienteEmpleoCover" component={ExpedienteEmpleoCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PreviaEnoeCover" component={PreviaEnoeCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="UdisCover" component={UdisCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="TasaRealEdu" component={TasaRealEduMain} durationInFrames={Math.round(TASAR_TOTAL * 30)} fps={30} width={1080} height={1920} />
