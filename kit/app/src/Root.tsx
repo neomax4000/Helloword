@@ -15,6 +15,7 @@ import {CetesAntesMain, CetesAntesCover, CET_TOTAL} from './cetes-antes';
 import {EtfCelularMain, EtfCelularCover, ETF_TOTAL} from './etf-celular';
 import {DeudaPapelMain, DeudaPapelCover, DEUDA_PAPEL_TOTAL} from './deuda-papel';
 import {HormigaCafeMain, HormigaCafeCover, HORMIGA_TOTAL} from './hormiga-cafe';
+import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
 import {AhorroDiezMain, AhorroDiezCover, AHORRO_TOTAL} from './ahorro-diez';
 import {TarjetaCalMain, TarjetaCalCover, TCAL_TOTAL} from './tarjeta-calendario';
@@ -873,6 +874,8 @@ export const Root: React.FC = () => (
     <Composition id="TarjetaCalCover" component={TarjetaCalCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="AhorroDiez" component={AhorroDiezMain} durationInFrames={Math.round(AHORRO_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="AhorroDiezCover" component={AhorroDiezCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="BuffettMuere" component={BuffettMain} durationInFrames={Math.round(BUFFETT_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="BuffettCover" component={BuffettCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PoemaAguinaldo" component={PoemaAguinaldoMain} durationInFrames={Math.round(POEMA_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="PoemaAguinaldoCover" component={PoemaAguinaldoCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="HormigaCafeCover" component={HormigaCafeCover} durationInFrames={30} fps={30} width={1080} height={1920} />

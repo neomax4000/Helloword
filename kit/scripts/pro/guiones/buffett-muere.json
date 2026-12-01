@@ -1,0 +1,50 @@
+{
+ "id": "buffett-muere",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cronología (1965 → sept 2026 → 1 dic 2026) + puente al dinero",
+ "tipo": "Noticia R (reacción) urgente, 1 dic 2026 17:42",
+ "fuentes": [
+  "El Financiero 2026-12-01",
+  "Bloomberg Línea 2026-12-01"
+ ],
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Murió Warren Buffett, a los noventa y seis años.",
+   "c": "Murió | Warren Buffett, | a los noventa | y seis años.",
+   "p": 0.25
+  },
+  {
+   "t": "Lo confirmó su familia y Berkshaier Jatauei este martes.",
+   "c": "Lo confirmó | su familia | y Berkshire Hathaway | este martes.",
+   "p": 0.25
+  },
+  {
+   "t": "En mil novecientos sesenta y cinco tomó el control de una textilera en problemas.",
+   "c": "En 1965 | tomó el control | de una textilera | en problemas.",
+   "p": 0.25
+  },
+  {
+   "t": "La volvió un gigante: seguros, energía, ferrocarriles y más.",
+   "c": "La volvió un gigante: | seguros, energía, | ferrocarriles y más.",
+   "p": 0.25
+  },
+  {
+   "t": "Dejó la presidencia en septiembre de este año.",
+   "c": "Dejó la presidencia | en septiembre | de este año.",
+   "p": 0.28
+  },
+  {
+   "t": "Se hizo famoso por comprar buenos negocios y quedarse con ellos por años.",
+   "c": "Se hizo famoso | por comprar | buenos negocios | y quedarse con ellos | por años.",
+   "p": 0.28
+  },
+  {
+   "t": "La lección para tu dinero: piensa en años, no en días.",
+   "c": "La lección | para tu dinero: | piensa en años, | no en días.",
+   "p": 0.0
+  }
+ ],
+ "sfx": []
+}
