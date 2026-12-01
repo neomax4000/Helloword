@@ -1,6 +1,6 @@
 # PREVIA · El viernes sale el empleo de EE.UU. — Noticia N7 (formato «Lo que sí sabemos y lo que no»)
 
-- Fecha: martes 1 dic 2026. Tipo **P (previa de la semana)**. Buffer 15:00 CDMX. Duración 50.5 s. Voz 3 (1.03). Estructura 5 · expediente (verificado vs pendiente).
+- Fecha: martes 1 dic 2026. Tipo **P (previa de la semana)**. Buffer 15:00 CDMX (post 6b0ec593716219449db723b2). Duración 50.5 s. Voz 3 (1.03). Estructura 5 · expediente (verificado vs pendiente).
 - Prueba N7 · fondo azul petróleo con carpeta manila y sellos · distinto a N6 (ember, reloj/semáforo).
 - Por qué P: el ISM de hoy (9:00 CDMX) sale después de producir y no hubo R fresca legible; el dato oficial más relevante verificado es el reporte de empleo del vie 4 dic + Fed 8-9 dic.
 
