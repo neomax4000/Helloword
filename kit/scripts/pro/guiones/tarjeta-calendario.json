@@ -1,0 +1,91 @@
+{
+ "id": "tarjeta-calendario",
+ "voz": "5",
+ "velocidad": 1.03,
+ "estructura": "Cronología en línea del tiempo (día de corte → día límite, ejemplo corte 4 / límite 24)",
+ "prueba": {
+  "id": "T13",
+  "apertura": "Cuenta regresiva / reloj: «20» que baja a 0 sobre el calendario en el primer cuadro",
+  "texto": "medio (etiquetas de día, sellos CORTE y LÍMITE, cifras)",
+  "fondo": "Calendario de pared que se llena día por día (hecho en Remotion)",
+  "duracion_objetivo": "40 s",
+  "voz": "5 (narradora)",
+  "nota_tema": "Tema cambiado de «qué pasa si no pagas tu tarjeta (día 1 a 90)»: los plazos de Buró y cobranza no se pudieron confirmar con fuente oficial (CONDUSEF/CNBV no legibles; BBVA y Nu se contradicen). Se conserva el estilo: cronología + calendario + voz 5 + reloj."
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Tu tarjeta te da unos veinte días para pagar sin intereses.",
+   "c": "Tu tarjeta | te da unos | veinte días | para pagar | sin intereses.",
+   "p": 0.25
+  },
+  {
+   "t": "Pero casi nadie sabe cuándo empiezan a contar.",
+   "c": "Pero casi nadie | sabe cuándo | empiezan a contar.",
+   "p": 0.25
+  },
+  {
+   "t": "Día uno: la fecha de corte. El banco cierra la cuenta de todo lo que compraste.",
+   "c": "Día uno: | la fecha de corte. | El banco cierra | la cuenta de | todo lo que compraste.",
+   "p": 0.25
+  },
+  {
+   "t": "Si tu corte es el día cuatro, tu fecha límite es el veinticuatro.",
+   "c": "Si tu corte | es el día cuatro, | tu fecha límite | es el veinticuatro.",
+   "p": 0.25
+  },
+  {
+   "t": "Si compraste tres mil pesos, tienes hasta el veinticuatro para pagar los tres mil.",
+   "c": "Si compraste | tres mil pesos, | tienes hasta | el veinticuatro | para pagar | los tres mil.",
+   "p": 0.25
+  },
+  {
+   "t": "Eso se llama pago para no generar intereses.",
+   "c": "Eso se llama | pago para no | generar intereses.",
+   "p": 0.25
+  },
+  {
+   "t": "Si pagas solo el mínimo, tu tarjeta sigue al corriente, pero los intereses sí corren.",
+   "c": "Si pagas | solo el mínimo, | tu tarjeta | sigue al corriente, | pero los intereses | sí corren.",
+   "p": 0.25
+  },
+  {
+   "t": "Busca tu fecha límite en tu estado de cuenta y ponla en tu calendario, porque",
+   "c": "Busca tu fecha límite | en tu estado de cuenta | y ponla | en tu calendario, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "ticks",
+   "palabra": 0,
+   "n": 10,
+   "paso": 0.3,
+   "db": -20
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 47,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 61,
+   "dt": 0.1,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 82,
+   "dt": -0.02,
+   "db": -16
+  }
+ ]
+}

@@ -107,6 +107,8 @@ Formato (Estándar Pro desde 2026-11-14, `kit/PRO.md`): gancho con dato concreto
 - [x] T10 Gasto hormiga: café (2026-11-29, `guiones/videos-producidos/hormiga-cafe.md`, portada `capturas/73_HORMIGA_CAFE_portada.png`) — programado 19:00
 - [x] T11 Inflación en tu súper (2026-11-30, `guiones/videos-producidos/super-inflacion.md`, portada `capturas/74_SUPER_INFLACION_portada.png`) — PROGRAMADO Buffer 12:00 (6b0d64ee9a70944e1abc0096). PENDIENTE: `git rm` de `v/super_inflacion.mp4`/.png en publicar-temp cuando salga
 - [x] T12 Fraude: mensaje falso del banco (2026-11-30, `guiones/videos-producidos/fraude-mensaje.md`, portada `capturas/75_FRAUDE_MENSAJE_portada.png`) — PROGRAMADO Buffer 19:00 (6b0d65e493c27e513dfa27c7). PENDIENTE: `git rm` de `v/fraude_mensaje.mp4`/.png en publicar-temp cuando salga
+- [x] T13 Tarjeta: fecha de corte y fecha límite (2026-12-01, `guiones/videos-producidos/tarjeta-calendario.md`, portada `capturas/76_TARJETA_CALENDARIO_portada.png`) — PROGRAMADO Buffer 12:00 (6b0eb745cc8653a46696b576). Tema cambiado: «qué pasa si no pagas tu tarjeta (día 1 a 90)» sigue pendiente (falta fuente oficial legible). PENDIENTE: `git rm` de `v/tarjeta_calendario.mp4`/.png en publicar-temp cuando salga
+- [x] T14 Ahorro: el 10 % de tu sueldo, pareja gemela (2026-12-01, `guiones/videos-producidos/ahorro-diez.md`, portada `capturas/77_AHORRO_DIEZ_portada.png`) — PROGRAMADO Buffer 19:00 (6b0eb7e6d93b98915f08d264). PENDIENTE: `git rm` de `v/ahorro_diez.mp4`/.png en publicar-temp cuando salga
 - [x] T03 Afore: semanas (2026-11-26, `guiones/videos-producidos/afore-semanas.md`, portada `capturas/66_AFORE_SEMANAS_portada.png`) — programado 12:00
 
 ## DECONSTRUYENDO LAS FINANZAS (tipo aparte, proyecto futuro; NO entra al ciclo diario)

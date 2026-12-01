@@ -1,0 +1,76 @@
+{
+ "id": "ahorro-diez",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (12,000 × 10 % × 12 × 3, una sola operación armada paso a paso)",
+ "prueba": {
+  "id": "T14",
+  "apertura": "Resultado primero (la cifra final $43,200 en el primer fotograma)",
+  "texto": "poco (solo números)",
+  "fondo": "Mundo continuo HORIZONTAL: cámara que viaja a la derecha por 36 pilas de monedas, amanecer (variable nueva: fondo; T01 era escalera vertical, T10 panel de datos)",
+  "duracion_objetivo": "25-30 s",
+  "voz": "3 (narrador)",
+  "pareja_de": "T01 reto52 y T10 hormiga-cafe (cuenta en vivo + poco texto, «Se queda»)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Cuarenta y tres mil doscientos pesos en tres años.",
+   "c": "Cuarenta y tres mil | doscientos pesos | en tres años.",
+   "p": 0.25
+  },
+  {
+   "t": "Si ganas doce mil pesos al mes, el diez por ciento son mil doscientos.",
+   "c": "Si ganas | doce mil pesos | al mes, | el diez por ciento | son mil doscientos.",
+   "p": 0.22
+  },
+  {
+   "t": "Mil doscientos por doce meses: catorce mil cuatrocientos.",
+   "c": "Mil doscientos | por doce meses: | catorce mil | cuatrocientos.",
+   "p": 0.22
+  },
+  {
+   "t": "Por tres años: cuarenta y tres mil doscientos.",
+   "c": "Por tres años: | cuarenta y tres mil | doscientos.",
+   "p": 0.25
+  },
+  {
+   "t": "Sin rendimientos, sin trucos. Apártalo el día que cobras, no el día que sobra.",
+   "c": "Sin rendimientos, | sin trucos. | Apártalo el día | que cobras, | no el día | que sobra.",
+   "p": 0.25
+  },
+  {
+   "t": "Haz esta cuenta con tu sueldo, porque",
+   "c": "Haz esta cuenta | con tu sueldo, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 23,
+   "n": 12,
+   "paso": 0.27,
+   "db": -20
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 31,
+   "n": 16,
+   "paso": 0.16,
+   "db": -22
+  },
+  {
+   "tipo": "ding",
+   "palabra": 38,
+   "dt": 0.35,
+   "db": -16
+  }
+ ]
+}
