@@ -339,7 +339,7 @@ export const Dedo: React.FC<{t: number; rect: R; at: number}> = ({t, rect, at}) 
   const press = t >= at ? Math.min(1, (t - at) / 0.5) : 0;
   const vis = t > at - 1.0 && t < at + 0.7 ? 1 : 0;
   const pulse = 0.5 + 0.5 * Math.sin(t * 7);
-  if (t > at + 0.7 || t < 0) return null;
+  if (t > at + 0.7 || t < at - 1.3) return null;
   return (
     <>
       <div style={{position: 'absolute', left: rect.x - 5, top: rect.y - 5, width: rect.w + 10, height: rect.h + 10, borderRadius: (rect.r ?? 12) + 5, border: `3.5px solid ${OCRE}`, boxShadow: `0 0 ${12 + 10 * pulse}px ${OCRE}`, opacity: t < at ? 0.75 + 0.25 * pulse : Math.max(0, 1 - press)}} />
