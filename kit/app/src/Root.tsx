@@ -41,6 +41,7 @@ import {ViernesNegroMain, ViernesNegroCover, VN_TOTAL} from './viernes-negro';
 import {NvidiaSecMain, NvidiaSecCover, NS_TOTAL} from './nvidia-sec';
 import {HuangRegresaMain, HuangRegresaCover, HR_TOTAL} from './huang-regresa';
 import {TutoFondosMain, TutoFondosCover, TF_TOTAL} from './tuto-fondos';
+import {TransfSample1, TransfSample2, TransfCover} from './transf';
 import {TarjetaMain, TarjetaCover, TARJ_TOTAL} from './tarjeta-credito';
 import {SeguroVidaMain, SeguroVidaCover, SEG_TOTAL} from './seguro-vida';
 import {RobotikMain, RobotikCover, ROBO_TOTAL} from './robotik';
@@ -909,6 +910,9 @@ export const Root: React.FC = () => (
     <Composition id="PesoFedCover" component={PesoFedCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="TutoFondos" component={TutoFondosMain} durationInFrames={Math.round(TF_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="TutoFondosCover" component={TutoFondosCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="TransfSample1" component={TransfSample1} durationInFrames={90} fps={30} width={1080} height={1920} />
+    <Composition id="TransfSample2" component={TransfSample2} durationInFrames={90} fps={30} width={1080} height={1920} />
+    <Composition id="TransfCover" component={TransfCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Tarjeta" component={TarjetaMain} durationInFrames={Math.round(TARJ_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="TarjetaCover" component={TarjetaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="SeguroVida" component={SeguroVidaMain} durationInFrames={Math.round(SEG_TOTAL * 30)} fps={30} width={1080} height={1920} />

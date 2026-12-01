@@ -1,3 +1,4 @@
 node_modules/
 __pycache__/
 kit/app/public/*/*.wav
+kit/app/public/transf/
