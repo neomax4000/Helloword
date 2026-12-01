@@ -42,6 +42,7 @@ import {NvidiaSecMain, NvidiaSecCover, NS_TOTAL} from './nvidia-sec';
 import {HuangRegresaMain, HuangRegresaCover, HR_TOTAL} from './huang-regresa';
 import {TutoFondosMain, TutoFondosCover, TF_TOTAL} from './tuto-fondos';
 import {Transferencias, TransfCover, TRANSF_TOTAL} from './transf';
+import {AppSample1, AppSample2, AppSample3, AppSample4, AppSample5, AppSample6} from './transf_samples';
 import {TarjetaMain, TarjetaCover, TARJ_TOTAL} from './tarjeta-credito';
 import {SeguroVidaMain, SeguroVidaCover, SEG_TOTAL} from './seguro-vida';
 import {RobotikMain, RobotikCover, ROBO_TOTAL} from './robotik';
@@ -911,6 +912,12 @@ export const Root: React.FC = () => (
     <Composition id="TutoFondos" component={TutoFondosMain} durationInFrames={Math.round(TF_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="TutoFondosCover" component={TutoFondosCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Transferencias" component={Transferencias} durationInFrames={Math.round(TRANSF_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample1" component={AppSample1} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample2" component={AppSample2} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample3" component={AppSample3} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample4" component={AppSample4} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample5" component={AppSample5} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="AppSample6" component={AppSample6} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="TransfCover" component={TransfCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Tarjeta" component={TarjetaMain} durationInFrames={Math.round(TARJ_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="TarjetaCover" component={TarjetaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
