@@ -113,3 +113,14 @@ Formato (Estándar Pro desde 2026-11-14, `kit/PRO.md`): gancho con dato concreto
 
 ## DECONSTRUYENDO LAS FINANZAS (tipo aparte, proyecto futuro; NO entra al ciclo diario)
 Reglas, temas planeados y guion 1 (fondos de inversión, terminado) en `guiones/deconstruyendo-las-finanzas.md`. Todavía no se produce ningún video de este tipo; esperar la instrucción de Brandon.
+
+## RANKING / TIER LIST (idea de Brandon, 2 dic 2026: lo vio en un video de ranking de cafeteras; TODOS VAN a producción)
+Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cuenta en vivo»; 100 % animado, sin cara). Niveles con nombres propios de la serie (p. ej. Aliado / Aceptable / Cuidado / Evítalo, o «Más barata → Más cara»). Reglas: se ordenan categorías con un criterio objetivo (costo, liquidez, impacto, cuánto sube, cuánto se deduce), NUNCA «el mejor fondo/producto» ni rendimientos; sin marca ni productos de Actinver; cada cifra con dos fuentes y fecha; pregunta escrita al final («¿en qué nivel pondrías…?»). Primera prueba propuesta: sustituir S07 de `pruebas/semana-2026-12-03.md` por el ranking 2 (pendiente OK de Brandon). Si rinde, más lugar en la semana 3.
+- [ ] R1 · Deudas de la más cara a la más barata (familia D). Tarjeta, departamentales, crédito personal, nómina, auto, hipoteca por CAT. Fuente: Banxico / CONDUSEF (VERIFICAR cifras vigentes).
+- [ ] R2 · Productos del súper que más subieron (familia D). Fuente: INEGI INPC genéricos (VERIFICAR periodo). Candidato a S07.
+- [ ] R3 · Dónde puede estar tu dinero, por qué tan rápido lo recuperas (familia C). Efectivo, cuenta, Cetes, pagaré, fondos; criterio liquidez y plazo, NO rendimiento.
+- [ ] R4 · Seguros por «qué pasa si no lo tienes» (vida, gastos médicos, auto, hogar, mascotas); criterio impacto en el bolsillo; educativo, sin vender ni marcas.
+- [ ] R5 · Gastos hormiga y suscripciones que más se comen tu quincena (familia A).
+- [ ] R6 · Frases de dinero de la familia: cierto / medio cierto / mito (familia A o B).
+- [ ] R7 · La noticia del día por cuánto te pega (gasolina, tarjeta, ahorro, súper); para el video de las 19:00.
+- [ ] R8 · Mejores deducciones personales para sueldos y salarios (SAT). Dos versiones del criterio: «cuál deduce más» y «cuál es más fácil de deducir». Candidatas: gastos médicos y dentales, primas de gastos médicos mayores, intereses reales de hipoteca, donativos, aportaciones complementarias de retiro, colegiaturas (con tope por nivel), transporte escolar, gastos funerarios. VERIFICAR TODO en SAT/LISR: tope global (el menor entre 5 UMA anuales y 15 % de los ingresos), UMA vigente, requisitos (CFDI, pago no en efectivo), qué sí y qué no entra, fecha de la declaración anual. Sin asesoría fiscal personal: «consulta tu caso con un contador». Temporada fuerte: dic–abr (cierre de año y declaración anual); conviene producirlo en diciembre.
