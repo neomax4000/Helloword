@@ -206,7 +206,7 @@ export const Captions: React.FC<{groups: Group[]; keys?: string[]; y?: number}> 
   const pin = spr(f, g.a, 14, 240, 0.5);
   const clean = (s: string) => s.replace(/[.,:;]/g, '').toUpperCase();
   return (
-    <div style={{position: 'absolute', left: 60, right: 60, top: y, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '0 28px', transform: `translateY(${(1 - pin) * 26}px) scale(${lerp(0.9, 1, pin)})`, opacity: cl(pin * 2)}}>
+    <div style={{position: 'absolute', left: 90, width: 810, top: y, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '0 28px', transform: `translateY(${(1 - pin) * 26}px) scale(${lerp(0.9, 1, pin)})`, opacity: cl(pin * 2)}}>
       {g.ws.map((w, wi) => {
         const on = t >= w.s - 0.04;
         const nx = g.ws[wi + 1];
@@ -240,7 +240,21 @@ export const Captions: React.FC<{groups: Group[]; keys?: string[]; y?: number}> 
 };
 
 /* ---------------- marco fijo: serie, progreso, nota legal ---------------- */
-export const Frame: React.FC<{serie: string; total: number; nota: string; pasos?: {at: number; label: string}[]}> = ({serie, total, nota, pasos}) => {
+export const BranMark: React.FC<{size?: number}> = ({size = 64}) => (
+  <div style={{display: 'flex', alignItems: 'center', gap: 16}}>
+    <svg width={size} height={size} viewBox="0 0 120 120">
+      <circle cx={60} cy={70} r={44} fill="#E8C468" />
+      <circle cx={60} cy={70} r={36} fill="none" stroke="#14110A" strokeWidth={2.5} opacity={0.45} />
+      <text x={60} y={84} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={38} fill="#14110A" letterSpacing={-2}>BF</text>
+      <path d="M60,26 C60,18 60,14 60,10" stroke="#E8C468" strokeWidth={5} strokeLinecap="round" fill="none" />
+      <path d="M60,20 C48,22 40,14 38,6 C50,4 58,10 60,20 Z" fill="#E8C468" />
+      <path d="M60,16 C72,18 80,10 82,2 C70,0 62,6 60,16 Z" fill="#E8C468" />
+    </svg>
+    <span style={{fontFamily: FONT, fontWeight: 700, fontSize: Math.round(size * 0.56), color: '#E8C468', whiteSpace: 'nowrap', textShadow: '0 3px 0 rgba(0,0,0,0.5)'}}>Bran | Finanzas</span>
+  </div>
+);
+
+export const Frame: React.FC<{serie: string; total: number; nota: string; pasos?: {at: number; label: string}[]; marca?: boolean}> = ({serie, total, nota, pasos, marca = true}) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const br = useBrand();
@@ -251,7 +265,7 @@ export const Frame: React.FC<{serie: string; total: number; nota: string; pasos?
   return (
     <>
       <div style={{position: 'absolute', left: 0, top: 0, height: 10, width: `${(t / total) * 100}%`, background: `linear-gradient(90deg, ${br.accentDeep}, ${br.accent})`, borderRadius: '0 8px 8px 0'}} />
-      <div style={{position: 'absolute', top: 96, left: 70, right: 70, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+      <div style={{position: 'absolute', top: 250, left: 70, right: 70, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 14, fontFamily: FONT, fontWeight: 700, fontSize: 30, letterSpacing: '0.2em', color: P.mute}}>
           <span style={{width: 16, height: 16, borderRadius: 99, background: br.accent, display: 'inline-block'}} />
           {serie}
@@ -263,7 +277,12 @@ export const Frame: React.FC<{serie: string; total: number; nota: string; pasos?
         ) : null}
       </div>
       {br.logo && paso && (
-        <div style={{position: 'absolute', top: 166, right: 70, fontFamily: FONT, fontWeight: 700, fontSize: 28, letterSpacing: '0.14em', color: P.ink, background: br.accent, borderRadius: 999, padding: '7px 24px'}}>{paso}</div>
+        <div style={{position: 'absolute', top: 320, right: 70, fontFamily: FONT, fontWeight: 700, fontSize: 28, letterSpacing: '0.14em', color: P.ink, background: br.accent, borderRadius: 999, padding: '7px 24px'}}>{paso}</div>
+      )}
+      {marca && (
+        <div style={{position: 'absolute', left: 70, top: 1450, maxWidth: 640}}>
+          <BranMark size={64} />
+        </div>
       )}
       <div style={{position: 'absolute', left: 70, right: 200, top: 1532, fontFamily: FONT, fontWeight: 400, fontSize: 23, lineHeight: 1.3, color: 'rgba(255,255,255,0.5)'}}>{nota}</div>
     </>
