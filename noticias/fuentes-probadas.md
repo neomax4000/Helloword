@@ -28,3 +28,4 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 | 2026-11-29 | BLS/Fed/Banxico (web-fetch) | FALLA | PROVENANCE_REQUIRED |
 
 | 2026-12-01 | PENDIENTE DE PROBAR (EE.UU., ver protocolo §9b): Reuters, Bloomberg, AP, WSJ, FT, CNBC, Barron's, MarketWatch, Yahoo Finance, Axios, Politico, NYT, WaPo; revistas Forbes, Fortune, Business Insider, Fast Company, Inc., Wired, Time, HBR; primarias whitehouse.gov, Federal Register, USTR, Tesoro, Commerce, BEA | — | probar con WebSearch `allowed_domains` y anotar LEE/FALLA |
+- 2026-12-02: FALLA (PROVENANCE_REQUIRED) Fed/BLS/SEC feeds, Trends, CNBC, AP, Infobae, Milenio, El Financiero, Bloomberg Línea, Yahoo, Reuters. LEE: PDF calendario INEGI 2026.
