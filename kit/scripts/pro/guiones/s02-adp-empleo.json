@@ -1,0 +1,120 @@
+{
+ "id": "s02-adp-empleo",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (ADP noviembre 2026: 76,000 real vs 80,000 esperado = −4,000; octubre 86,000 → 67,000 = −19,000)",
+ "prueba": {
+  "id": "S02",
+  "estructura": "cuenta en vivo",
+  "familia": "noticia (EE.UU.: empleo) con puente al dólar y las tasas",
+  "noticia": "sí: reporte ADP de empleo privado de EE.UU., 2 dic 2026 (Reuters, Fox Business)",
+  "tema": "Empleo ADP noviembre 2026",
+  "duracion_objetivo": "30 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Estados Unidos sumó setenta y seis mil empleos privados en noviembre.",
+   "c": "Estados Unidos sumó | setenta y seis mil | empleos privados | en noviembre.",
+   "p": 0.22
+  },
+  {
+   "t": "Se esperaban ochenta mil. Faltaron cuatro mil.",
+   "c": "Se esperaban | ochenta mil. | Faltaron | cuatro mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Y octubre se corrigió: de ochenta y seis mil, a sesenta y siete mil.",
+   "c": "Y octubre | se corrigió: | de ochenta y seis mil, | a sesenta y siete mil.",
+   "p": 0.2
+  },
+  {
+   "t": "Son diecinueve mil empleos menos de lo que se creía.",
+   "c": "Son diecinueve mil | empleos menos | de lo que se creía.",
+   "p": 0.25
+  },
+  {
+   "t": "El viernes sale el reporte oficial: se esperan noventa mil.",
+   "c": "El viernes | sale el reporte oficial: | se esperan | noventa mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Y el nueve de diciembre decide la Fed.",
+   "c": "Y el nueve de diciembre | decide la Fed.",
+   "p": 0.22
+  },
+  {
+   "t": "Esa decisión mueve el dólar y las tasas.",
+   "c": "Esa decisión | mueve el dólar | y las tasas.",
+   "p": 0.25
+  },
+  {
+   "t": "Mira el viernes, porque",
+   "c": "Mira el viernes, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 3,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "click",
+   "palabra": 13,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 16,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "click",
+   "palabra": 22,
+   "dt": 0.0,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 33,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 42,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 52,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 68,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

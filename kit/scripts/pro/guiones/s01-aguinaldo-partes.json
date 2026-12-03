@@ -1,0 +1,103 @@
+{
+ "id": "s01-aguinaldo-partes",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (aguinaldo de 6,000 que se va por partes: 6,000 − 2,000 − 1,500 − 1,000 = 1,500)",
+ "prueba": {
+  "id": "S01",
+  "estructura": "cuenta en vivo",
+  "familia": "A ahorro y hábitos",
+  "noticia": "no",
+  "tema": "Aguinaldo: cuánto queda si lo gastas por partes",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Seis mil pesos de aguinaldo se van por partes.",
+   "c": "Seis mil pesos | de aguinaldo | se van por partes.",
+   "p": 0.22
+  },
+  {
+   "t": "Quince días de sueldo: seis mil.",
+   "c": "Quince días | de sueldo: | seis mil.",
+   "p": 0.2
+  },
+  {
+   "t": "Regalos: dos mil. Quedan cuatro mil.",
+   "c": "Regalos: dos mil. | Quedan | cuatro mil.",
+   "p": 0.2
+  },
+  {
+   "t": "Cenas y salidas: mil quinientos. Quedan dos mil quinientos.",
+   "c": "Cenas y salidas: | mil quinientos. | Quedan | dos mil quinientos.",
+   "p": 0.2
+  },
+  {
+   "t": "Antojos y compras: mil. Quedan mil quinientos.",
+   "c": "Antojos y compras: | mil. Quedan | mil quinientos.",
+   "p": 0.25
+  },
+  {
+   "t": "Una cuarta parte llegó a enero.",
+   "c": "Una cuarta parte | llegó a enero.",
+   "p": 0.25
+  },
+  {
+   "t": "Haz tu cuenta, porque",
+   "c": "Haz tu cuenta, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 13,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "click",
+   "palabra": 16,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 23,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 32,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 37,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 43,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

@@ -17,6 +17,8 @@ import {DeudaPapelMain, DeudaPapelCover, DEUDA_PAPEL_TOTAL} from './deuda-papel'
 import {HormigaCafeMain, HormigaCafeCover, HORMIGA_TOTAL} from './hormiga-cafe';
 import {LogoOpciones, LogoUbicacion} from './logo-opciones';
 import {BuffettFrasesPortada} from './brand-cover';
+import {S01Main, S01Cover, S01_TOTAL} from './s01-aguinaldo-partes';
+import {S02Main, S02Cover, S02_TOTAL} from './s02-adp-empleo';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
 import {AhorroDiezMain, AhorroDiezCover, AHORRO_TOTAL} from './ahorro-diez';
@@ -879,6 +881,10 @@ export const Root: React.FC = () => (
     <Composition id="LogoOpciones" component={LogoOpciones} durationInFrames={1} fps={30} width={1080} height={1350} />
     <Composition id="LogoUbicacion" component={LogoUbicacion} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="BuffettFrasesPortada" component={BuffettFrasesPortada} durationInFrames={1} fps={30} width={1080} height={1350} />
+    <Composition id="S01Aguinaldo" component={S01Main} durationInFrames={Math.round(S01_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S01Cover" component={S01Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S02Adp" component={S02Main} durationInFrames={Math.round(S02_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S02Cover" component={S02Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BuffettMuere" component={BuffettMain} durationInFrames={Math.round(BUFFETT_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="BuffettCover" component={BuffettCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PoemaAguinaldo" component={PoemaAguinaldoMain} durationInFrames={Math.round(POEMA_TOTAL * 30)} fps={30} width={1080} height={1920} />

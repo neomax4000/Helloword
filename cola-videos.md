@@ -124,3 +124,8 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - [ ] R6 · Frases de dinero de la familia: cierto / medio cierto / mito (familia A o B).
 - [ ] R7 · La noticia del día por cuánto te pega (gasolina, tarjeta, ahorro, súper); para el video de las 19:00.
 - [ ] R8 · Mejores deducciones personales para sueldos y salarios (SAT). Dos versiones del criterio: «cuál deduce más» y «cuál es más fácil de deducir». Candidatas: gastos médicos y dentales, primas de gastos médicos mayores, intereses reales de hipoteca, donativos, aportaciones complementarias de retiro, colegiaturas (con tope por nivel), transporte escolar, gastos funerarios. VERIFICAR TODO en SAT/LISR: tope global (el menor entre 5 UMA anuales y 15 % de los ingresos), UMA vigente, requisitos (CFDI, pago no en efectivo), qué sí y qué no entra, fecha de la declaración anual. Sin asesoría fiscal personal: «consulta tu caso con un contador». Temporada fuerte: dic–abr (cierre de año y declaración anual); conviene producirlo en diciembre.
+
+
+## Semana de pruebas 2 (3–9 dic 2026)
+- S01 `s01-aguinaldo-partes` · PROGRAMADO jue 3 dic 12:00 (Buffer 6b11593266568a95aa84e856)
+- S02 `s02-adp-empleo` · PROGRAMADO jue 3 dic 19:00 (Buffer 6b115a2fec8c28dede8f1a7b)
