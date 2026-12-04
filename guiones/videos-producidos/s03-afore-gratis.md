@@ -1,6 +1,6 @@
 # S03 · Mito: cambiarte de Afore cuesta dinero (es gratuito) — 13.3 s
 Producido 2026-12-04 (semana de pruebas 2) · Código `kit/app/src/s03-afore-gratis.tsx` (Root: `S03Afore` / `S03Cover`) · Guion `kit/scripts/pro/guiones/s03-afore-gratis.json` · Voz 3, 1.03 (Whisper; 1 de 36 palabras interpolada) · Mezcla −13.9 LUFS · Portada `capturas/S03_afore_gratis_portada.png`
-Programado: Buffer, vie 4 dic 12:00 CDMX. MP4 en `publicar-temp/v/` hasta que salga.
+Programado: Buffer, vie 4 dic 12:00 CDMX (post 6b12aa8f1aff23c60e6ca842). MP4 en `publicar-temp/v/` hasta que salga.
 
 ## Etiquetas de la prueba
 Estructura: mito vs realidad · Familia: B Afore y Buró · Sin noticia · Duración objetivo 13 s (real 13.3 s; piso 12 s, la primera versión de 10.1 s se alargó con una línea de valor) · Voz 3 · Marca «Bran | Finanzas» (Frame) · Sistema Pro, mood navy→forest→navy.

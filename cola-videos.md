@@ -129,4 +129,4 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 ## Semana de pruebas 2 (3–9 dic 2026)
 - S01 `s01-aguinaldo-partes` · PROGRAMADO jue 3 dic 12:00 (Buffer 6b11593266568a95aa84e856)
 - S02 `s02-adp-empleo` · PROGRAMADO jue 3 dic 19:00 (Buffer 6b115a2fec8c28dede8f1a7b)
-- S03 `s03-afore-gratis` · PRODUCIDO vie 4 dic 12:00 (mito Afore gratuito; programar en Buffer)
+- S03 `s03-afore-gratis` · PROGRAMADO vie 4 dic 12:00 (Buffer 6b12aa8f1aff23c60e6ca842)
