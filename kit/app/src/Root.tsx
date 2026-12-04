@@ -19,6 +19,7 @@ import {LogoOpciones, LogoUbicacion} from './logo-opciones';
 import {BuffettFrasesPortada} from './brand-cover';
 import {S01Main, S01Cover, S01_TOTAL} from './s01-aguinaldo-partes';
 import {S02Main, S02Cover, S02_TOTAL} from './s02-adp-empleo';
+import {S03Main, S03Cover, S03_TOTAL} from './s03-afore-gratis';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
 import {AhorroDiezMain, AhorroDiezCover, AHORRO_TOTAL} from './ahorro-diez';
@@ -885,6 +886,8 @@ export const Root: React.FC = () => (
     <Composition id="S01Cover" component={S01Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S02Adp" component={S02Main} durationInFrames={Math.round(S02_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S02Cover" component={S02Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S03Afore" component={S03Main} durationInFrames={Math.round(S03_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S03Cover" component={S03Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BuffettMuere" component={BuffettMain} durationInFrames={Math.round(BUFFETT_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="BuffettCover" component={BuffettCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PoemaAguinaldo" component={PoemaAguinaldoMain} durationInFrames={Math.round(POEMA_TOTAL * 30)} fps={30} width={1080} height={1920} />

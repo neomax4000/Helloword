@@ -1,0 +1,69 @@
+{
+ "id": "s03-afore-gratis",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: cambiarte de Afore cuesta dinero; realidad: el trámite es gratuito, $0)",
+ "prueba": {
+  "id": "S03",
+  "estructura": "mito vs realidad",
+  "familia": "B Afore y Buró",
+  "noticia": "no",
+  "tema": "Mito: cambiarte de Afore cuesta dinero (es gratuito)",
+  "duracion_objetivo": "13 s (piso 12 s)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Cambiarte de Afore cuesta dinero.",
+   "c": "Cambiarte de Afore | cuesta dinero.",
+   "p": 0.22
+  },
+  {
+   "t": "Falso. El trámite cuesta cero pesos.",
+   "c": "Falso. | El trámite cuesta | cero pesos.",
+   "p": 0.2
+  },
+  {
+   "t": "Si alguien te cobra por cambiarte, algo no cuadra.",
+   "c": "Si alguien te cobra | por cambiarte, | algo no cuadra.",
+   "p": 0.22
+  },
+  {
+   "t": "Compara y, si te conviene, cambias sin pagar.",
+   "c": "Compara y, | si te conviene, | cambias sin pagar.",
+   "p": 0.22
+  },
+  {
+   "t": "No te quedes en tu Afore pensando que",
+   "c": "No te quedes | en tu Afore | pensando que",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 5,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "ding",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 28,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}
