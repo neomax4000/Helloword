@@ -1,0 +1,115 @@
+{
+ "id": "s04-empleo-bls",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (nóminas EE.UU. noviembre 2026: −6,000 real vs ~80,000 esperado; sept 60,000→3,000 y oct 165,000→144,000 = −78,000; desempleo 4.1%→4.0%)",
+ "prueba": {
+  "id": "S04",
+  "estructura": "cuenta en vivo",
+  "familia": "noticia (EE.UU.: empleo oficial BLS) con puente al dólar y las tasas",
+  "noticia": "sí: reporte de empleo BLS de noviembre 2026, publicado el 4 dic 2026 8:30 ET (Unusual Whales, Thursday Times citando BLS, Breitbart)",
+  "tema": "Empleo oficial EE.UU. noviembre 2026",
+  "duracion_objetivo": "30 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Estados Unidos perdió seis mil empleos en noviembre.",
+   "c": "Estados Unidos perdió | seis mil | empleos | en noviembre.",
+   "p": 0.22
+  },
+  {
+   "t": "Se esperaban unos ochenta mil. La diferencia: más de ochenta mil.",
+   "c": "Se esperaban | unos ochenta mil. | La diferencia: | más de ochenta mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Además, septiembre y octubre se corrigieron: setenta y ocho mil empleos menos.",
+   "c": "Además, septiembre | y octubre se corrigieron: | setenta y ocho mil | empleos menos.",
+   "p": 0.22
+  },
+  {
+   "t": "Pero el desempleo bajó: de cuatro punto uno, a cuatro por ciento.",
+   "c": "Pero el desempleo bajó: | de cuatro punto uno, | a cuatro por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "Señales mixtas. Y el nueve de diciembre decide la Fed.",
+   "c": "Señales mixtas. | Y el nueve de diciembre | decide la Fed.",
+   "p": 0.22
+  },
+  {
+   "t": "Esa decisión puede mover el dólar y las tasas.",
+   "c": "Esa decisión | puede mover el dólar | y las tasas.",
+   "p": 0.25
+  },
+  {
+   "t": "Por eso importa este número, porque",
+   "c": "Por eso importa | este número, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 3,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "ding",
+   "palabra": 15,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "click",
+   "palabra": 20,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 22,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "click",
+   "palabra": 38,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 40,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 47,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 62,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}
