@@ -1,0 +1,115 @@
+{
+ "id": "s04-empleo-eeuu",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (3 meses de empleo EE.UU.: 3,000 + 144,000 − 6,000 = 141,000 vs 201,000 al ritmo del año) con puente a México (+36.8% exportaciones no petroleras a EE.UU.)",
+ "prueba": {
+  "id": "S04",
+  "estructura": "cuenta en vivo",
+  "familia": "Noticia EE.UU. (reporte de empleo de noviembre, BLS) con puente a su dinero",
+  "noticia": "si",
+  "tema": "Reporte de empleo EE.UU. noviembre 2026: -6,000 empleos y revisiones",
+  "duracion_objetivo": "30 s (cuenta en vivo con noticia)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Estados Unidos perdió seis mil empleos en noviembre.",
+   "c": "Estados Unidos | perdió seis mil empleos | en noviembre.",
+   "p": 0.25
+  },
+  {
+   "t": "Septiembre: tres mil. Octubre: ciento cuarenta y cuatro mil.",
+   "c": "Septiembre: tres mil. | Octubre: | ciento cuarenta y cuatro mil.",
+   "p": 0.2
+  },
+  {
+   "t": "Noviembre: menos seis mil. Suman ciento cuarenta y un mil.",
+   "c": "Noviembre: menos seis mil. | Suman | ciento cuarenta y un mil.",
+   "p": 0.22
+  },
+  {
+   "t": "El ritmo del último año, sesenta y siete mil al mes, daría doscientos un mil.",
+   "c": "El ritmo del último año, | sesenta y siete mil al mes, | daría doscientos un mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Además, esos dos meses se recortaron setenta y ocho mil.",
+   "c": "Además, esos dos meses | se recortaron | setenta y ocho mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Las ventas no petroleras de México a Estados Unidos subieron treinta y seis punto ocho por ciento en octubre.",
+   "c": "Las ventas no petroleras | de México a Estados Unidos | subieron treinta y seis punto ocho | por ciento en octubre.",
+   "p": 0.22
+  },
+  {
+   "t": "Por eso importa que",
+   "c": "Por eso | importa que",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "click",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 12,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 18,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 22,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "click",
+   "palabra": 32,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 39,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 48,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "ding",
+   "palabra": 62,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 71,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}
