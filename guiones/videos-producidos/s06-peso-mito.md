@@ -1,4 +1,5 @@
 # S06 · Noticia: el dólar cerró en 19.81 — titular vs dato (mito vs realidad) — 24.4 s
+Programado: Buffer, sáb 5 dic 19:00 CDMX (post 6b13fdeaf3705dcc30da7cbb); MP4 en `publicar-temp/v/` hasta que salga.
 Producido 2026-12-05 (semana de pruebas 2) · Código `kit/app/src/s06-peso-mito.tsx` (Root: `S06Peso` / `S06Cover`) · Guion `kit/scripts/pro/guiones/s06-peso-mito.json` · Voz 3, 1.03 (Whisper; 19 de 74 palabras interpoladas) · Mezcla −14.0 LUFS · Portada `capturas/S06_peso_mito_portada.png`
 
 ## Etiquetas de la prueba

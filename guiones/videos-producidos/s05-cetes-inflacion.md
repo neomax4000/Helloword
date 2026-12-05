@@ -1,4 +1,5 @@
 # S05 · Duelo: diez mil pesos quietos vs en Cetes, frente a la inflación — 27.5 s
+Programado: Buffer, sáb 5 dic 12:00 CDMX (post 6b13fde94720f928013888ba); MP4 en `publicar-temp/v/` hasta que salga.
 Producido 2026-12-05 (semana de pruebas 2) · Código `kit/app/src/s05-cetes-inflacion.tsx` (Root: `S05Cetes` / `S05Cover`) · Guion `kit/scripts/pro/guiones/s05-cetes-inflacion.json` · Voz 3, 1.03 (Whisper; 36 de 75 palabras interpoladas) · Mezcla −14.0 LUFS · Portada `capturas/S05_cetes_inflacion_portada.png`
 
 ## Etiquetas de la prueba
