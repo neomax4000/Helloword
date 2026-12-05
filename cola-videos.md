@@ -131,3 +131,5 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S02 `s02-adp-empleo` · PROGRAMADO jue 3 dic 19:00 (Buffer 6b115a2fec8c28dede8f1a7b)
 - S03 `s03-afore-gratis` · PROGRAMADO vie 4 dic 12:00 (Buffer 6b12aa8f1aff23c60e6ca842)
 - S04 `s04-empleo-eeuu` · PRODUCIDO vie 4 dic 19:00 (reacción empleo EE.UU.)
+- S05 `s05-cetes-inflacion` · PRODUCIDO sáb 5 dic 12:00 (duelo Cetes vs inflación)
+- S06 `s06-peso-mito` · PRODUCIDO sáb 5 dic 19:00 (noticia: cierre del peso)

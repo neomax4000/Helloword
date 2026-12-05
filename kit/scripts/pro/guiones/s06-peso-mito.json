@@ -1,0 +1,86 @@
+{
+ "id": "s06-peso-mito",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (titular: el peso en su nivel más bajo del año; dato: siete pesos por cada cien dólares en un día)",
+ "prueba": {
+  "id": "S06",
+  "estructura": "mito vs realidad",
+  "familia": "noticia (puente: dólar y compras en dólares)",
+  "noticia": "sí: cierre del peso 4 dic 2026",
+  "tema": "Peso 19.81 por dólar: titular vs dato",
+  "duracion_objetivo": "25 s (noticia, más corta que 35 s)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "El viernes el dólar cerró en diecinueve pesos con ochenta y uno.",
+   "c": "El viernes | el dólar cerró | en diecinueve pesos | con ochenta y uno.",
+   "p": 0.22
+  },
+  {
+   "t": "Titular: el peso, en su nivel más bajo del año. Mito: tu dinero ya vale mucho menos.",
+   "c": "Titular: el peso, | en su nivel | más bajo del año. | Mito: tu dinero | ya vale mucho menos.",
+   "p": 0.22
+  },
+  {
+   "t": "Realidad: en un día, cien dólares costaron siete pesos más.",
+   "c": "Realidad: | en un día, | cien dólares costaron | siete pesos más.",
+   "p": 0.2
+  },
+  {
+   "t": "De mil novecientos setenta y cuatro, a mil novecientos ochenta y uno.",
+   "c": "De mil novecientos | setenta y cuatro, | a mil novecientos | ochenta y uno.",
+   "p": 0.2
+  },
+  {
+   "t": "En la semana perdió menos de uno por ciento. Se nota en lo que compras en dólares.",
+   "c": "En la semana | perdió menos | de uno por ciento. | Se nota en lo que | compras en dólares.",
+   "p": 0.22
+  },
+  {
+   "t": "Antes de asustarte, mira el dato:",
+   "c": "Antes de asustarte, | mira el dato:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 22,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 29,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ding",
+   "palabra": 36,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 51,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 68,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

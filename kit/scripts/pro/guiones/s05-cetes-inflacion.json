@@ -1,0 +1,86 @@
+{
+ "id": "s05-cetes-inflacion",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (colchón vs Cetes 28 días, con la inflación de octubre)",
+ "prueba": {
+  "id": "S05",
+  "estructura": "duelo A vs B",
+  "familia": "C Cetes e interés compuesto",
+  "noticia": "no",
+  "tema": "Diez mil pesos quietos vs en Cetes frente a la inflación",
+  "duracion_objetivo": "25 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Diez mil pesos quietos pierden trescientos sesenta y uno.",
+   "c": "Diez mil pesos quietos | pierden | trescientos sesenta y uno.",
+   "p": 0.22
+  },
+  {
+   "t": "Opción A, el colchón: con inflación de tres punto setenta y cinco por ciento, valen nueve mil seiscientos treinta y nueve.",
+   "c": "Opción A, el colchón: | con inflación de | tres punto setenta y cinco por ciento, | valen nueve mil | seiscientos treinta y nueve.",
+   "p": 0.2
+  },
+  {
+   "t": "Opción B, Cetes a veintiocho días, seis punto veinte: en un año, diez mil seiscientos veinte.",
+   "c": "Opción B, Cetes a veintiocho días, | seis punto veinte: | en un año, | diez mil seiscientos veinte.",
+   "p": 0.2
+  },
+  {
+   "t": "Ya descontada la inflación: diez mil doscientos treinta y seis.",
+   "c": "Ya descontada la inflación: | diez mil | doscientos treinta y seis.",
+   "p": 0.22
+  },
+  {
+   "t": "Gana la B mientras la tasa supere la inflación. Y cambia cada semana.",
+   "c": "Gana la B | mientras la tasa | supere la inflación. | Y cambia | cada semana.",
+   "p": 0.22
+  },
+  {
+   "t": "Antes de dejarlo quieto, recuerda que",
+   "c": "Antes de dejarlo quieto, | recuerda que",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 5,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ding",
+   "palabra": 23,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 42,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 56,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 69,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

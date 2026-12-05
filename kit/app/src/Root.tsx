@@ -21,7 +21,9 @@ import {S01Main, S01Cover, S01_TOTAL} from './s01-aguinaldo-partes';
 import {S02Main, S02Cover, S02_TOTAL} from './s02-adp-empleo';
 import {S04Main, S04Cover, S04_TOTAL} from './s04-empleo-bls';
 import {S03Main, S03Cover, S03_TOTAL} from './s03-afore-gratis';
-import {S04Main, S04Cover, S04_TOTAL} from './s04-empleo-eeuu';
+import {S04Main as S04AltMain, S04Cover as S04AltCover, S04_TOTAL as S04ALT_TOTAL} from './s04-empleo-eeuu';
+import {S05Main, S05Cover, S05_TOTAL} from './s05-cetes-inflacion';
+import {S06Main, S06Cover, S06_TOTAL} from './s06-peso-mito';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
 import {AhorroDiezMain, AhorroDiezCover, AHORRO_TOTAL} from './ahorro-diez';
@@ -892,8 +894,12 @@ export const Root: React.FC = () => (
     <Composition id="S04Cover" component={S04Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S03Afore" component={S03Main} durationInFrames={Math.round(S03_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S03Cover" component={S03Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
-    <Composition id="S04Empleo" component={S04Main} durationInFrames={Math.round(S04_TOTAL * 30)} fps={30} width={1080} height={1920} />
-    <Composition id="S04Cover" component={S04Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S04AltEmpleo" component={S04AltMain} durationInFrames={Math.round(S04ALT_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S04AltCover" component={S04AltCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S05Cetes" component={S05Main} durationInFrames={Math.round(S05_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S05Cover" component={S05Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BuffettMuere" component={BuffettMain} durationInFrames={Math.round(BUFFETT_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="BuffettCover" component={BuffettCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PoemaAguinaldo" component={PoemaAguinaldoMain} durationInFrames={Math.round(POEMA_TOTAL * 30)} fps={30} width={1080} height={1920} />
