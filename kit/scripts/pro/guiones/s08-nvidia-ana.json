@@ -1,0 +1,97 @@
+{
+ "id": "s08-nvidia-ana",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje (Ana, hipotética) + noticia: Nvidia avisa a la SEC que retrasa su 10-Q y la acción cae casi 8 % (vie 4 dic 2026)",
+ "prueba": {
+  "id": "S08",
+  "estructura": "caso con personaje",
+  "familia": "noticia con puente al dinero (bolsa de EE.UU. en Afore y fondos)",
+  "noticia": "si",
+  "tema": "Nvidia retrasa su informe trimestral ante la SEC; qué revisar en tu Afore",
+  "duracion_objetivo": "31-35 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Nvidia cayó casi ocho por ciento el viernes.",
+   "c": "Nvidia cayó | casi ocho | por ciento | el viernes.",
+   "p": 0.22
+  },
+  {
+   "t": "Avisó al regulador de bolsa de Estados Unidos que no entregará a tiempo su informe trimestral.",
+   "c": "Avisó al regulador | de bolsa de Estados Unidos | que no entregará | a tiempo | su informe trimestral.",
+   "p": 0.25
+  },
+  {
+   "t": "Ana tiene treinta y cuatro años y una Afore.",
+   "c": "Ana tiene | treinta y cuatro años | y una Afore.",
+   "p": 0.2
+  },
+  {
+   "t": "Lee la noticia y no sabe si tiene algo de Nvidia.",
+   "c": "Lee la noticia | y no sabe | si tiene algo | de Nvidia.",
+   "p": 0.22
+  },
+  {
+   "t": "Abre su estado de cuenta. Las Afores y los fondos pueden tener bolsa de Estados Unidos.",
+   "c": "Abre su estado de cuenta. | Las Afores y los fondos | pueden tener | bolsa de Estados Unidos.",
+   "p": 0.25
+  },
+  {
+   "t": "Una caída de un día no es un pronóstico. El valor puede subir o bajar.",
+   "c": "Una caída de un día | no es un pronóstico. | El valor | puede subir o bajar.",
+   "p": 0.25
+  },
+  {
+   "t": "Antes de asustarte, revisa tu cuenta, porque",
+   "c": "Antes de asustarte, | revisa tu cuenta, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 1,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 18,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "click",
+   "palabra": 35,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 56,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 65,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 78,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

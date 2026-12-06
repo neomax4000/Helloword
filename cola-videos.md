@@ -133,3 +133,5 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S04 `s04-empleo-eeuu` · PRODUCIDO vie 4 dic 19:00 (reacción empleo EE.UU.)
 - S05 `s05-cetes-inflacion` · PROGRAMADO sáb 5 dic 12:00 (Buffer 6b13fde94720f928013888ba)
 - S06 `s06-peso-mito` · PROGRAMADO sáb 5 dic 19:00 (Buffer 6b13fdeaf3705dcc30da7cbb)
+- S07 `s07-super-ranking` · PROGRAMADO dom 6 dic 12:00 (Buffer 6b154e1f1835e1e9e946a41a); `git rm` de `v/s07_super_ranking.*` en publicar-temp cuando salga
+- S08 `s08-nvidia-ana` · PROGRAMADO dom 6 dic 19:00 (Buffer 6b154f381835e1e9e947e03b); `git rm` de `v/s08_nvidia_ana.*` en publicar-temp cuando salga

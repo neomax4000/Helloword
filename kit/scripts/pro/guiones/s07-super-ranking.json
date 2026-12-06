@@ -1,0 +1,88 @@
+{
+ "id": "s07-super-ranking",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo, variante RANKING / tier list: productos del súper en una quincena, cada uno cae a su nivel (criterio objetivo: cuánto cambió su precio; INEGI 1a qna nov 2026)",
+ "prueba": {
+  "id": "S07",
+  "estructura": "cuenta en vivo (variante ranking)",
+  "familia": "D inflación y costo de vida",
+  "noticia": "no",
+  "tema": "Productos del súper que más subieron en una quincena (ranking)",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)",
+  "etiqueta": "ranking"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "El tomate verde subió treinta y nueve por ciento en una quincena.",
+   "c": "El tomate verde | subió treinta y nueve | por ciento | en una quincena.",
+   "p": 0.22
+  },
+  {
+   "t": "El jitomate, veintinueve. El chile poblano, veintisiete.",
+   "c": "El jitomate, | veintinueve. | El chile poblano, | veintisiete.",
+   "p": 0.2
+  },
+  {
+   "t": "El chile serrano, diecisiete. El huevo, siete.",
+   "c": "El chile serrano, | diecisiete. | El huevo, | siete.",
+   "p": 0.2
+  },
+  {
+   "t": "Y la cebolla bajó diecisiete.",
+   "c": "Y la cebolla | bajó diecisiete.",
+   "p": 0.25
+  },
+  {
+   "t": "Revisa tu ticket, porque",
+   "c": "Revisa | tu ticket, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 13,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 16,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 20,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 33,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}

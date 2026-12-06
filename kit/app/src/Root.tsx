@@ -18,6 +18,8 @@ import {HormigaCafeMain, HormigaCafeCover, HORMIGA_TOTAL} from './hormiga-cafe';
 import {LogoOpciones, LogoUbicacion} from './logo-opciones';
 import {BuffettFrasesPortada} from './brand-cover';
 import {S01Main, S01Cover, S01_TOTAL} from './s01-aguinaldo-partes';
+import {S07Main, S07Cover, S07_TOTAL} from './s07-super-ranking';
+import {S08Main, S08Cover, S08_TOTAL} from './s08-nvidia-ana';
 import {S02Main, S02Cover, S02_TOTAL} from './s02-adp-empleo';
 import {S04Main, S04Cover, S04_TOTAL} from './s04-empleo-bls';
 import {S03Main, S03Cover, S03_TOTAL} from './s03-afore-gratis';
@@ -888,6 +890,10 @@ export const Root: React.FC = () => (
     <Composition id="BuffettFrasesPortada" component={BuffettFrasesPortada} durationInFrames={1} fps={30} width={1080} height={1350} />
     <Composition id="S01Aguinaldo" component={S01Main} durationInFrames={Math.round(S01_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S01Cover" component={S01Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S07Super" component={S07Main} durationInFrames={Math.round(S07_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S07Cover" component={S07Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S08Nvidia" component={S08Main} durationInFrames={Math.round(S08_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S08Cover" component={S08Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S02Adp" component={S02Main} durationInFrames={Math.round(S02_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S02Cover" component={S02Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S04Empleo" component={S04Main} durationInFrames={Math.round(S04_TOTAL * 30)} fps={30} width={1080} height={1920} />
