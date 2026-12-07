@@ -1,0 +1,85 @@
+{
+ "id": "s10-umich-esperan",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo CON noticia (inflación esperada a 1 año de consumidores de EE.UU., UMich dic 2026: 3.5 % vs 3.7 %; $100 → $103.50; $1,000 → +$35)",
+ "prueba": {
+  "id": "S10",
+  "estructura": "cuenta en vivo",
+  "familia": "noticia (D inflación y costo de vida)",
+  "noticia": "si: encuesta de consumidores UMich, preliminar dic 2026 (EE.UU.)",
+  "tema": "Consumidores de EE.UU. esperan precios 3.5 % más altos en un año",
+  "duracion_objetivo": "30 s (noticia en cuenta en vivo)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Tres punto cinco por ciento: así esperan que suban los precios.",
+   "c": "Tres punto cinco | por ciento: | así esperan | que suban los precios.",
+   "p": 0.22
+  },
+  {
+   "t": "Lo dicen los consumidores de Estados Unidos, en la encuesta de la Universidad de Mishigan.",
+   "c": "Lo dicen los consumidores | de Estados Unidos, | en la encuesta de la | Universidad de Mishigan.",
+   "p": 0.22
+  },
+  {
+   "t": "En noviembre esperaban tres punto siete. Y su ánimo subió de cincuenta y uno punto cinco a cincuenta y cinco punto siete.",
+   "c": "En noviembre | esperaban tres punto siete. | Y su ánimo subió | de cincuenta y uno punto cinco | a cincuenta y cinco punto siete.",
+   "p": 0.22
+  },
+  {
+   "t": "Haz la cuenta: cien dólares de hoy serían ciento tres con cincuenta en un año.",
+   "c": "Haz la cuenta: | cien dólares de hoy | serían ciento tres | con cincuenta en un año.",
+   "p": 0.2
+  },
+  {
+   "t": "O mil pesos de súper serían treinta y cinco pesos más.",
+   "c": "O mil pesos de súper | serían treinta y cinco | pesos más.",
+   "p": 0.22
+  },
+  {
+   "t": "Es lo que esperan ellos, no un pronóstico.",
+   "c": "Es lo que esperan ellos, | no un pronóstico.",
+   "p": 0.22
+  },
+  {
+   "t": "Revisa tu súper de este mes, porque",
+   "c": "Revisa tu súper | de este mes, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 31,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 59,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 71,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 74,
+   "dt": -0.05,
+   "db": -14
+  }
+ ]
+}
