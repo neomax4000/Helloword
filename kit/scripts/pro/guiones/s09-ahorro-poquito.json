@@ -1,0 +1,29 @@
+{
+ "id": "s09-ahorro-poquito",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: ahorrar poquito no sirve; realidad: 200 pesos a la quincena son 4,800 al año)",
+ "prueba": {
+  "id": "S09",
+  "estructura": "mito vs realidad",
+  "familia": "A ahorro y hábitos",
+  "noticia": "no",
+  "tema": "Mito: ahorrar poquito no sirve (200 por quincena = 4,800 al año)",
+  "duracion_objetivo": "13 s (piso 12 s)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {"t": "Guardar poquito no sirve.", "c": "Guardar poquito | no sirve.", "p": 0.22},
+  {"t": "Falso. Doscientos pesos a la quincena son cuatro mil ochocientos al año.", "c": "Falso. | Doscientos pesos | a la quincena | son cuatro mil | ochocientos al año.", "p": 0.2},
+  {"t": "En cinco años, veinticuatro mil, sin contar intereses.", "c": "En cinco años, | veinticuatro mil, | sin contar intereses.", "p": 0.22},
+  {"t": "Lo que cuenta es la constancia, no el monto.", "c": "Lo que cuenta | es la constancia, | no el monto.", "p": 0.22},
+  {"t": "No lo dejes para después pensando que", "c": "No lo dejes | para después | pensando que", "p": 0.0}
+ ],
+ "sfx": [
+  {"tipo": "pop", "palabra": 0, "dt": 0.0, "db": -18},
+  {"tipo": "stamp", "palabra": 4, "dt": -0.05, "db": -13},
+  {"tipo": "ding", "palabra": 11, "dt": -0.05, "db": -16},
+  {"tipo": "pop", "palabra": 28, "dt": 0.0, "db": -18}
+ ]
+}
