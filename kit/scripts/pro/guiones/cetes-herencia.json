@@ -1,0 +1,88 @@
+{
+ "id": "cetes-herencia",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "caso con personaje + cuenta en vivo",
+ "sin_whoosh": [
+  3,
+  4,
+  5
+ ],
+ "bloques": [
+  {
+   "t": "Diez mil pesos el día que naciste.",
+   "c": "Diez mil pesos | el día | que naciste.",
+   "p": 0.22
+  },
+  {
+   "t": "Con una tasa supuesta de siete por ciento al año.",
+   "c": "Con una tasa supuesta | de siete por ciento | al año.",
+   "p": 0.25
+  },
+  {
+   "t": "A los cinco años: catorce mil.",
+   "c": "A los cinco años: | catorce mil.",
+   "p": 0.15
+  },
+  {
+   "t": "A los diez: casi veinte mil.",
+   "c": "A los diez: | casi veinte mil.",
+   "p": 0.15
+  },
+  {
+   "t": "A los veinte: casi treinta y nueve mil.",
+   "c": "A los veinte: | casi treinta | y nueve mil.",
+   "p": 0.15
+  },
+  {
+   "t": "A los cuarenta: casi ciento cincuenta mil.",
+   "c": "A los cuarenta: | casi ciento | cincuenta mil.",
+   "p": 0.2
+  },
+  {
+   "t": "Y a los sesenta y cinco: más de ochocientos mil.",
+   "c": "Y a los sesenta y cinco: | más de | ochocientos mil.",
+   "p": 0.3
+  },
+  {
+   "t": "Quizá nadie hizo esto por ti.",
+   "c": "Quizá nadie | hizo esto | por ti.",
+   "p": 0.3
+  },
+  {
+   "t": "Pero tú puedes hacerlo por ti.",
+   "c": "Pero tú | puedes hacerlo | por ti.",
+   "p": 0.3
+  },
+  {
+   "t": "Se llaman Cetes: le prestas al gobierno, compras con descuento y al vencer te pagan el valor completo.",
+   "c": "Se llaman Cetes: | le prestas al gobierno, | compras con descuento | y al vencer | te pagan | el valor completo.",
+   "p": 0.25
+  },
+  {
+   "t": "Empieza hoy.",
+   "c": "Empieza hoy.",
+   "p": 0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "ding",
+   "bloque": 2,
+   "dt": 0.0,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "bloque": 6,
+   "dt": 0.0,
+   "db": -14
+  },
+  {
+   "tipo": "impact",
+   "bloque": 7,
+   "dt": -0.2,
+   "db": -14
+  }
+ ]
+}
