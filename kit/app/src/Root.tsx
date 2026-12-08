@@ -12,6 +12,7 @@ import {DividendoMain, DividendoCover, DIV_TOTAL} from './dividendo';
 import {DemoPiezas} from './piezas/Demo';
 import {PortadaTitular} from './piezas/PortadaTitular';
 import {CetesAntesMain, CetesAntesCover, CET_TOTAL} from './cetes-antes';
+import {CetesMangaMain, CetesMangaCover, CMAN_TOTAL} from './cetes-manga';
 import {CetesComicMain, CetesComicCover, CCOM_TOTAL} from './cetes-comic';
 import {EtfCelularMain, EtfCelularCover, ETF_TOTAL} from './etf-celular';
 import {DeudaPapelMain, DeudaPapelCover, DEUDA_PAPEL_TOTAL} from './deuda-papel';
@@ -872,6 +873,8 @@ export const Root: React.FC = () => (
     <Composition id="Dividendo" component={DividendoMain} durationInFrames={Math.round(DIV_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Minimo" component={MinimoMain} durationInFrames={Math.round(MIN_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="MinimoCover" component={MinimoCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="CetesManga" component={CetesMangaMain} durationInFrames={Math.round(CMAN_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="CetesMangaCover" component={CetesMangaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CetesComic" component={CetesComicMain} durationInFrames={Math.round(CCOM_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="CetesComicCover" component={CetesComicCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CetesAntes" component={CetesAntesMain} durationInFrames={Math.round(CET_TOTAL * 30)} fps={30} width={1080} height={1920} />

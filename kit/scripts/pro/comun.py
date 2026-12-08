@@ -19,6 +19,7 @@ SR = 48000
 VOCES = {
     '3': {'em_alex': 0.6, 'im_nicola': 0.4},                 # narrador masculino (por defecto)
     '5': {'ef_dora': 0.7, 'if_sara': 0.3},                   # narradora (Ana)
+    'H': {'em_santa': 1.0},                                   # Ren (cetes-manga)
     'D': {'em_santa': 0.5, 'em_alex': 0.25, 'im_nicola': 0.25},  # voz del glosario
 }
 

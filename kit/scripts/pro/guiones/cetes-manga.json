@@ -1,0 +1,134 @@
+{
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "manga a 3 voces (narrador, Hana, Ren)",
+ "bloques": [
+  {
+   "t": "Ren cree que prestarle dinero al gobierno es cosa de millonarios.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Ren, te va a sorprender lo fácil que es.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Pero Hana ya sabe cómo funciona.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Se llaman Cetes. Los compras con descuento.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Y al vencer, te pagan el valor completo.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "¿En serio?",
+   "voz": "H",
+   "p": 0.18
+  },
+  {
+   "t": "Ren parpadea. Dos veces.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Curioso, quiere saber cuánto tendrá que esperar.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Hay plazos cortos y largos. Tú eliges.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Y Hana saca la pizarra.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Puedes empezar con poco.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Ren se emociona, pero Hana levanta el dedo.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Ojo: si vendes antes de tiempo, el precio puede bajar.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Hana se pone seria.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Por eso, la clave es la paciencia.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "Y entonces, el foco se enciende.",
+   "voz": "3",
+   "p": 0.18
+  },
+  {
+   "t": "Así de simple.",
+   "voz": "5",
+   "p": 0.18
+  },
+  {
+   "t": "¡Lo entendí!",
+   "voz": "H",
+   "p": 0.18
+  },
+  {
+   "t": "Cetes: le prestas al gobierno y te pagan al vencer.",
+   "voz": "3",
+   "p": 0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "bloque": 7,
+   "dt": -0.25,
+   "db": -14
+  },
+  {
+   "tipo": "impact",
+   "bloque": 13,
+   "dt": -0.25,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "bloque": 15,
+   "dt": -0.05,
+   "db": -16
+  }
+ ],
+ "sin_whoosh": [
+  1,
+  4,
+  5,
+  8,
+  10,
+  12,
+  14,
+  16,
+  17,
+  18
+ ]
+}
