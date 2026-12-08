@@ -10,7 +10,7 @@ const blocks = data.blocks as {s: number; e: number}[];
 export const NANT_TOTAL = blocks[blocks.length - 1].e + 0.35;
 const A = blocks.map((b, i) => (i === 0 ? 0 : b.s - 0.1));
 const groups = buildGroups(words, blocks);
-const KEYS = ['CAPITAL', 'CIEN', 'RENDIMIENTO', 'REBATE', 'VENCIMIENTO', 'EMISOR', 'MODERADAS', 'ESTRUCTURADAS', 'ESCRÍBEME'];
+const KEYS = ['CAPITAL', 'CIEN', 'RENDIMIENTO', 'REBATE', 'VENCIMIENTO', 'EMISOR', 'MODERADAS', 'ESTRUCTURADAS', 'MERCADO', 'NOTA'];
 const NOTA = 'Aviso: las condiciones anteriores son indicativas y están sujetas a cambios de mercado hasta el momento de la contratación. Consulte a su asesor Actinver antes de invertir. Documento informativo. Sujeto a condiciones de mercado. No constituye una recomendación de inversión. Consulta términos y condiciones de los productos en actinver.com.';
 
 const CREAM = '#F5F3EE';
@@ -207,24 +207,44 @@ const S4: React.FC = () => {
   );
 };
 
-/* ---------- 5 · cierre ---------- */
+/* ---------- 5 · resumen ---------- */
 const S5: React.FC = () => (
-  <Scene a={A[9]} b={NANT_TOTAL} kind="up" out="none">
+  <Scene a={A[9]} b={A[10]} kind="up" out="up">
     {() => (
       <AbsoluteFill>
         <VLine />
-        <Rise at={A[9] + 0.1} dy={30} style={{position: 'absolute', left: 100, top: 440}}>
-          <div style={txt(150, 300, CREAM, -0.03)}>Escríbeme</div>
+        <div style={{position: 'absolute', left: 100, top: 322, ...txt(34, 600, OCRE, 0.18)}}>EN RESUMEN</div>
+        <Rise at={A[9] + 0.15} dy={30} style={{position: 'absolute', left: 100, top: 450, right: 190}}>
+          <div style={txt(76, 300, CREAM, -0.02)}>Una buena manera de</div>
+          <div style={{...txt(92, 700, OCRE, -0.02), marginTop: 6}}>participar en el mercado</div>
         </Rise>
-        <Rise at={A[9] + 0.5} dy={30} style={{position: 'absolute', left: 100, top: 640}}>
-          <div style={{...txt(46, 400, CREAM)}}>y revisamos si encaja</div>
-          <div style={{...txt(46, 700, OCRE), marginTop: 8}}>con tu portafolio.</div>
-        </Rise>
-        <Rise at={A[9] + 0.9} dy={30} style={{position: 'absolute', left: 100, top: 900}}>
-          <div style={{...card, padding: '26px 36px', display: 'inline-block'}}>
-            <div style={txt(40, 700, CREAM)}>Brandon Ramírez Salas</div>
-            <div style={{...txt(30, 400, OCRE, 0.12), marginTop: 8}}>BANQUERO PATRIMONIAL</div>
+        <Rise at={A[9] + 1.6} dy={30} style={{position: 'absolute', left: 70, right: 190, top: 880}}>
+          <div style={{...card, padding: '30px 44px', borderColor: OCRE_D, background: 'rgba(179,163,105,0.14)'}}>
+            <div style={txt(34, 600, OCRE, 0.14)}>CAPITAL PROTEGIDO</div>
+            <div style={{...txt(110, 700, CREAM, -0.02), marginTop: 6}}>100 %</div>
+            <div style={{...txt(30, 400, 'rgba(245,243,238,0.75)'), marginTop: 6}}>a vencimiento, sujeto al riesgo del emisor</div>
           </div>
+        </Rise>
+      </AbsoluteFill>
+    )}
+  </Scene>
+);
+
+/* ---------- 6 · llamada a la acción genérica ---------- */
+const S6: React.FC = () => (
+  <Scene a={A[10]} b={NANT_TOTAL} kind="up" out="none">
+    {() => (
+      <AbsoluteFill>
+        <VLine />
+        <Rise at={A[10] + 0.1} dy={30} style={{position: 'absolute', left: 100, top: 470}}>
+          <div style={txt(110, 300, CREAM, -0.02)}>Escribe</div>
+        </Rise>
+        <Rise at={A[10] + 0.3} dy={30} style={{position: 'absolute', left: 100, top: 610}}>
+          <div style={{...txt(190, 700, NAVY, -0.02), background: OCRE, padding: '8px 52px 4px', borderRadius: 18, display: 'inline-block'}}>NOTA</div>
+        </Rise>
+        <Rise at={A[10] + 0.7} dy={30} style={{position: 'absolute', left: 100, top: 880}}>
+          <div style={txt(48, 400, CREAM)}>para recibir más información</div>
+          <div style={{...txt(48, 700, OCRE), marginTop: 8}}>sobre esta nota estructurada.</div>
         </Rise>
       </AbsoluteFill>
     )}
@@ -241,8 +261,9 @@ export const NotaAntMain: React.FC<{audio?: boolean}> = ({audio = true}) => (
       <S3 />
       <S4 />
       <S5 />
+      <S6 />
       <Grain />
-      <Frame serie="NOTAS ESTRUCTURADAS" total={NANT_TOTAL} nota={NOTA} />
+      <Frame serie="NOTAS ESTRUCTURADAS" total={NANT_TOTAL} nota={NOTA} marca={false} />
       <Captions groups={groups} keys={KEYS} y={1290} />
       {audio && <Audio src={staticFile('nota-ant/voz_mix.wav')} />}
     </AbsoluteFill>

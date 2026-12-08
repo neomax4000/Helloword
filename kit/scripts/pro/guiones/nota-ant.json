@@ -1,6 +1,6 @@
 {
  "id": "nota-ant",
- "voz": "3",
+ "voz": "ElevenLabs · José (Deep Narrator) · eleven_v4",
  "velocidad": 1.0,
  "estructura": "producto institucional · nota estructurada Call KO + Rebate",
  "sin_whoosh": [
@@ -13,7 +13,8 @@
   6,
   7,
   8,
-  9
+  9,
+  10
  ],
  "bloques": [
   {
@@ -27,7 +28,7 @@
    "p": 0.35
   },
   {
-   "t": "Esta es una nota col kao con rebate, sobre Antropik, a doce meses.",
+   "t": "Esta es una nota Call KO con rebate, sobre Anthropic, a doce meses.",
    "c": "Esta es una nota | Call KO con rebate, | sobre Anthropic, | a doce meses.",
    "p": 0.4
   },
@@ -62,8 +63,13 @@
    "p": 0.4
   },
   {
-   "t": "Escríbeme y revisamos si encaja con tu portafolio.",
-   "c": "Escríbeme y revisamos | si encaja | con tu portafolio.",
+   "t": "En resumen: es una buena manera de participar en el mercado, con tu capital protegido al cien por ciento a vencimiento.",
+   "c": "En resumen: | es una buena manera | de participar en el mercado, | con tu capital protegido | al cien por ciento | a vencimiento.",
+   "p": 0.3
+  },
+  {
+   "t": "Escribe Nota para recibir más información.",
+   "c": "Escribe Nota | para recibir | más información.",
    "p": 0
   }
  ],
