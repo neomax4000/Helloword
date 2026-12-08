@@ -1,0 +1,71 @@
+{
+ "id": "nota-ant",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto institucional · nota estructurada Call KO + Rebate",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "bloques": [
+  {
+   "t": "Hay inversionistas que quieren participar en las alzas, sin cargar con las caídas.",
+   "c": "Hay inversionistas | que quieren participar | en las alzas, | sin cargar | con las caídas.",
+   "p": 0.3
+  },
+  {
+   "t": "Entre deuda y acciones, existe una tercera vía: las notas estructuradas.",
+   "c": "Entre deuda y acciones, | existe una tercera vía: | las notas estructuradas.",
+   "p": 0.35
+  },
+  {
+   "t": "Esta es una nota col kao con rebate, sobre Antropik, a doce meses.",
+   "c": "Esta es una nota | Call KO con rebate, | sobre Anthropic, | a doce meses.",
+   "p": 0.4
+  },
+  {
+   "t": "Uno: tu capital está protegido al cien por ciento a vencimiento.",
+   "c": "Uno: tu capital | está protegido | al cien por ciento | a vencimiento.",
+   "p": 0.3
+  },
+  {
+   "t": "Si el subyacente baja o queda igual, recibes tu capital, sin rendimiento.",
+   "c": "Si el subyacente baja | o queda igual, | recibes tu capital, | sin rendimiento.",
+   "p": 0.4
+  },
+  {
+   "t": "Dos: si sube, participas uno a uno, hasta diecisiete punto cinco por ciento.",
+   "c": "Dos: si sube, | participas uno a uno, | hasta diecisiete punto | cinco por ciento.",
+   "p": 0.4
+  },
+  {
+   "t": "Tres: si al vencimiento llega a ciento diecisiete punto cinco por ciento del precio inicial, la opción se extingue y se paga un rebate de cinco punto ocho.",
+   "c": "Tres: si al vencimiento | llega a ciento diecisiete | punto cinco por ciento | del precio inicial, | la opción se extingue | y se paga un rebate | de cinco punto ocho.",
+   "p": 0.45
+  },
+  {
+   "t": "Por eso, está pensada para quien espera alzas moderadas, no extremas.",
+   "c": "Por eso, está pensada | para quien espera | alzas moderadas, | no extremas.",
+   "p": 0.4
+  },
+  {
+   "t": "La protección es a vencimiento y depende del emisor.",
+   "c": "La protección | es a vencimiento | y depende del emisor.",
+   "p": 0.4
+  },
+  {
+   "t": "Escríbeme y revisamos si encaja con tu portafolio.",
+   "c": "Escríbeme y revisamos | si encaja | con tu portafolio.",
+   "p": 0
+  }
+ ],
+ "sfx": []
+}

@@ -12,6 +12,7 @@ import {DividendoMain, DividendoCover, DIV_TOTAL} from './dividendo';
 import {DemoPiezas} from './piezas/Demo';
 import {PortadaTitular} from './piezas/PortadaTitular';
 import {CetesAntesMain, CetesAntesCover, CET_TOTAL} from './cetes-antes';
+import {NotaAntMain, NotaAntCover, NANT_TOTAL} from './nota-ant';
 import {CetesHerenciaMain, CetesHerenciaCover, HER_TOTAL} from './cetes-herencia';
 import {CetesMangaMain, CetesMangaCover, CMAN_TOTAL} from './cetes-manga';
 import {CetesComicMain, CetesComicCover, CCOM_TOTAL} from './cetes-comic';
@@ -876,6 +877,8 @@ export const Root: React.FC = () => (
     <Composition id="Dividendo" component={DividendoMain} durationInFrames={Math.round(DIV_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Minimo" component={MinimoMain} durationInFrames={Math.round(MIN_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="MinimoCover" component={MinimoCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="NotaAnt" component={NotaAntMain} durationInFrames={Math.round(NANT_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="NotaAntCover" component={NotaAntCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CetesHerencia" component={CetesHerenciaMain} durationInFrames={Math.round(HER_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="CetesHerenciaCover" component={CetesHerenciaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CetesManga" component={CetesMangaMain} durationInFrames={Math.round(CMAN_TOTAL * 30)} fps={30} width={1080} height={1920} />
