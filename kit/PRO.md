@@ -72,3 +72,7 @@ Reglas: nunca la misma estructura dos videos seguidos del mismo tipo (revisa el 
 - [ ] Mezcla −14 LUFS ±1, pico < −1 dBTP
 - [ ] Cada cifra con dos fuentes en el .md del video
 - [ ] Último fotograma enlaza con el primero
+
+## Lección del Cetes en manga/cómic (7 dic 2026, observación de Brandon)
+- Las imágenes ocupan poco del marco del celular: en videos con páginas o viñetas, la pieza activa debe llenar casi todo el ancho útil (x 70–900) y la mayor parte del alto (y 300–1440), sin franjas vacías.
+- En diseño de carrusel, la tarjeta que asoma para deslizar debe ser casi del mismo tamaño que la activa (solo desplazada y recortada por el borde), no una miniatura.
