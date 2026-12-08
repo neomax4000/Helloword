@@ -1,0 +1,110 @@
+{
+ "id": "s12-fed-duelo",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B con noticia (previa P): decisión de la Fed del 9 dic; escenario A la deja igual vs B la mueve; veredicto: depende, no es pronóstico",
+ "prueba": {
+  "id": "S12",
+  "estructura": "duelo A vs B",
+  "familia": "noticia con puente al dinero (tasa de EE.UU., dólar y créditos en México)",
+  "noticia": "si",
+  "tema": "Previa: la Fed decide su tasa el mié 9 dic a las 13:00 CDMX (hoy 3.75–4 %)",
+  "duracion_objetivo": "25 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mañana a la una, la Fed decide su tasa.",
+   "c": "Mañana a la una, | la Fed decide su tasa.",
+   "p": 0.22
+  },
+  {
+   "t": "Hoy está entre tres punto setenta y cinco y cuatro por ciento. En octubre, diez votaron por dejarla y dos por subirla.",
+   "c": "Hoy está entre | tres punto setenta y cinco | y cuatro por ciento. | En octubre, | diez votaron por dejarla | y dos por subirla.",
+   "p": 0.22
+  },
+  {
+   "t": "Escenario A: la deja igual, como en octubre.",
+   "c": "Escenario A: | la deja igual, | como en octubre.",
+   "p": 0.2
+  },
+  {
+   "t": "Escenario B: la mueve. Eso puede mover el dólar y las tasas de crédito en México.",
+   "c": "Escenario B: | la mueve. | Eso puede mover | el dólar | y las tasas de crédito | en México.",
+   "p": 0.22
+  },
+  {
+   "t": "No es pronóstico: depende de lo que anuncie. Si vas a comprar dólares o pedir un crédito, revisa después de la una.",
+   "c": "No es pronóstico: | depende de lo que anuncie. | Si vas a comprar dólares | o pedir un crédito, | revisa después | de la una.",
+   "p": 0.22
+  },
+  {
+   "t": "Pon una alarma, porque",
+   "c": "Pon una alarma, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 5,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 12,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 23,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "click",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 31,
+   "dt": 0,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 39,
+   "dt": 0,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 55,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ding",
+   "palabra": 72,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 79,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

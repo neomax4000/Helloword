@@ -1,0 +1,109 @@
+{
+ "id": "s11-buro-luis",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje (Luis, hipotético): pagó su deuda y sigue en Buró; plazos de borrado por monto en UDIS",
+ "prueba": {
+  "id": "S11",
+  "estructura": "caso con personaje",
+  "familia": "B Afore y Buró",
+  "noticia": "no",
+  "tema": "Pagar no borra el atraso del Buró de Crédito; plazos de 1 a 6 años según el monto",
+  "duracion_objetivo": "31 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Luis pagó su deuda y sigue en Buró.",
+   "c": "Luis pagó su deuda | y sigue en Buró.",
+   "p": 0.22
+  },
+  {
+   "t": "Debía ocho mil pesos en una tarjeta y se atrasó tres meses.",
+   "c": "Debía ocho mil pesos | en una tarjeta | y se atrasó | tres meses.",
+   "p": 0.2
+  },
+  {
+   "t": "Hace un mes la liquidó completa. Pidió un crédito y se lo negaron.",
+   "c": "Hace un mes | la liquidó completa. | Pidió un crédito | y se lo negaron.",
+   "p": 0.22
+  },
+  {
+   "t": "Pagar no borra el atraso. Su historial dice que la pagó, pero el retraso sigue visible.",
+   "c": "Pagar no borra | el atraso. | Su historial dice | que la pagó, | pero el retraso | sigue visible.",
+   "p": 0.22
+  },
+  {
+   "t": "Una deuda como la suya, entre quinientas y mil UDIS, se borra a los cuatro años. Arriba de mil, a los seis.",
+   "c": "Una deuda como la suya, | entre quinientas y mil UDIS, | se borra | a los cuatro años. | Arriba de mil, | a los seis.",
+   "p": 0.22
+  },
+  {
+   "t": "Nadie puede borrarla antes. Si alguien te cobra por sacarte, desconfía.",
+   "c": "Nadie puede | borrarla antes. | Si alguien te cobra | por sacarte, | desconfía.",
+   "p": 0.22
+  },
+  {
+   "t": "Por eso, antes de atrasarte, recuerda que",
+   "c": "Por eso, | antes de atrasarte, | recuerda que",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 4,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "click",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "click",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "impact",
+   "palabra": 33,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 43,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 63,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 71,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 86,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

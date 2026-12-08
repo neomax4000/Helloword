@@ -30,6 +30,8 @@ import {S09Main, S09Cover, S09_TOTAL} from './s09-ahorro-poquito';
 import {S10Main, S10Cover, S10_TOTAL} from './s10-umich-esperan';
 import {S04Main as S04AltMain, S04Cover as S04AltCover, S04_TOTAL as S04ALT_TOTAL} from './s04-empleo-eeuu';
 import {S05Main, S05Cover, S05_TOTAL} from './s05-cetes-inflacion';
+import {S11Main, S11Cover, S11_TOTAL} from './s11-buro-luis';
+import {S12Main, S12Cover, S12_TOTAL} from './s12-fed-duelo';
 import {S06Main, S06Cover, S06_TOTAL} from './s06-peso-mito';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
@@ -919,6 +921,10 @@ export const Root: React.FC = () => (
     <Composition id="S04AltCover" component={S04AltCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S05Cetes" component={S05Main} durationInFrames={Math.round(S05_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S05Cover" component={S05Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S11Buro" component={S11Main} durationInFrames={Math.round(S11_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S11Cover" component={S11Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S12Fed" component={S12Main} durationInFrames={Math.round(S12_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S12Cover" component={S12Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BuffettMuere" component={BuffettMain} durationInFrames={Math.round(BUFFETT_TOTAL * 30)} fps={30} width={1080} height={1920} />
