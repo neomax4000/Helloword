@@ -1,0 +1,87 @@
+{
+ "id": "s13-tiempo-dinero",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (10,000 pesos a una tasa de ejemplo del 8 % anual: año 1, 10 y 20)",
+ "prueba": {
+  "id": "S13",
+  "estructura": "cuenta en vivo",
+  "familia": "C Cetes e interés compuesto",
+  "noticia": "no",
+  "tema": "El efecto del tiempo en el dinero: $10,000 a una tasa de ejemplo del 8 % anual (hipotético, sin prometer rendimiento)",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Diez mil pesos se duplican en nueve años.",
+   "c": "Diez mil pesos | se duplican | en nueve años.",
+   "p": 0.22
+  },
+  {
+   "t": "Con una tasa de ejemplo: ocho por ciento al año.",
+   "c": "Con una tasa de ejemplo: | ocho por ciento | al año.",
+   "p": 0.2
+  },
+  {
+   "t": "Año uno: diez mil ochocientos. Año diez: veintiún mil quinientos ochenta y nueve.",
+   "c": "Año uno: | diez mil ochocientos. | Año diez: | veintiún mil | quinientos ochenta y nueve.",
+   "p": 0.22
+  },
+  {
+   "t": "Año veinte: cuarenta y seis mil seiscientos diez.",
+   "c": "Año veinte: | cuarenta y seis mil | seiscientos diez.",
+   "p": 0.25
+  },
+  {
+   "t": "Pesa más el tiempo que el monto. Cada año que esperas cuenta, porque",
+   "c": "Pesa más el tiempo | que el monto. | Cada año que esperas | cuenta, porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 7,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 8,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 22,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 30,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 38,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 46,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

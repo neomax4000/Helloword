@@ -137,3 +137,4 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S08 `s08-nvidia-ana` · PROGRAMADO dom 6 dic 19:00 (Buffer 6b154f381835e1e9e947e03b); `git rm` de `v/s08_nvidia_ana.*` en publicar-temp cuando salga
 - S11 `s11-buro-luis` · PROGRAMADO mar 8 dic 12:00 (Buffer 6b17f33133f1c4451dc8b6c7); `git rm` de `v/s11_buro_luis.*` en publicar-temp cuando salga
 - S12 `s12-fed-duelo` · PROGRAMADO mar 8 dic 19:00 (Buffer 6b17f3329aa0706b3695303c); `git rm` de `v/s12_fed_duelo.*` en publicar-temp cuando salga
+- S13 `s13-tiempo-dinero` · PROGRAMADO mié 9 dic 12:00 (Buffer 6b19418e73ef17ce773907ae); `git rm` de `v/s13-tiempo-dinero.*` en publicar-temp cuando salga
