@@ -1,0 +1,86 @@
+{
+ "id": "s14-fed-sube",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: la tasa de EE.UU. no llega a tu bolsillo; realidad: puede mover el dólar y tus créditos)",
+ "prueba": {
+  "id": "S14",
+  "estructura": "mito vs realidad",
+  "familia": "noticia EE.UU. (puente: dólar y créditos)",
+  "noticia": "sí: decisión de la Fed 9 dic 2026",
+  "tema": "Fed sube tasa a 4–4.25 %",
+  "duracion_objetivo": "25 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "La Fed subió hoy su tasa: ahora está entre cuatro y cuatro punto veinticinco por ciento.",
+   "c": "La Fed | subió hoy su tasa: | ahora está entre | cuatro y cuatro | punto veinticinco | por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "Mito: la tasa de Estados Unidos no llega a tu bolsillo en México.",
+   "c": "Mito: la tasa | de Estados Unidos | no llega a tu bolsillo | en México.",
+   "p": 0.22
+  },
+  {
+   "t": "Realidad: puede mover el dólar y las tasas de tus créditos.",
+   "c": "Realidad: | puede mover el dólar | y las tasas | de tus créditos.",
+   "p": 0.2
+  },
+  {
+   "t": "En septiembre estaba entre tres punto setenta y cinco y cuatro. Van dos alzas de un cuarto de punto.",
+   "c": "En septiembre estaba | entre tres punto setenta y cinco | y cuatro. | Van dos alzas | de un cuarto de punto.",
+   "p": 0.2
+  },
+  {
+   "t": "Si compras dólares o pides un crédito, revisa precios esta semana.",
+   "c": "Si compras dólares | o pides un crédito, | revisa precios | esta semana.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso, hoy:",
+   "c": "Y por eso, | hoy:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 16,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 29,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ding",
+   "palabra": 51,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 59,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 70,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}
