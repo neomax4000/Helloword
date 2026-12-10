@@ -1,0 +1,25 @@
+{
+ "id": "cpi-eeuu-10dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cronología (7): hoy EE.UU. → ayer México → el jueves 17 Banxico",
+ "noticia": {"tipo": "R", "hecho": "CPI de EE.UU. de noviembre (BLS, 10 dic 2026, 7:30 CDMX)", "puntaje": 75},
+ "musica_desde": 1,
+ "bloques": [
+  {"t": "En Estados Unidos, los precios bajaron en noviembre.", "c": "En Estados Unidos, | los precios bajaron | en noviembre.", "p": 0.22},
+  {"t": "Fue cero punto uno por ciento en el mes. Pero en un año siguen tres punto siete por ciento arriba.", "c": "Fue cero punto uno | por ciento en el mes. | Pero en un año siguen | tres punto siete | por ciento arriba.", "p": 0.22},
+  {"t": "La gasolina lo explica: bajó ocho punto seis en el mes, y aun así está veintidós por ciento más cara que hace un año.", "c": "La gasolina lo explica: | bajó ocho punto seis | en el mes, | y aun así está | veintidós por ciento | más cara | que hace un año.", "p": 0.22},
+  {"t": "En México, la inflación anual subió a tres punto ochenta y ocho por ciento.", "c": "En México, | la inflación anual | subió a tres punto | ochenta y ocho | por ciento.", "p": 0.2},
+  {"t": "Para tu dinero: lo que costaba mil pesos hace un año, hoy ronda mil treinta y nueve, en promedio.", "c": "Para tu dinero: | lo que costaba | mil pesos hace un año, | hoy ronda | mil treinta y nueve, | en promedio.", "p": 0.2},
+  {"t": "Si tu ahorro creció menos que eso, hoy compra menos.", "c": "Si tu ahorro | creció menos que eso, | hoy compra menos.", "p": 0.22},
+  {"t": "Lo que sigue: el jueves diecisiete, a la una de la tarde, Banco de México decide su tasa.", "c": "Lo que sigue: | el jueves diecisiete, | a la una de la tarde, | Banco de México | decide su tasa.", "p": 0.22},
+  {"t": "Así que mira el año completo cuando oigas:", "c": "Así que mira | el año completo | cuando oigas:", "p": 0.0}
+ ],
+ "sfx": [
+  {"tipo": "pop", "palabra": 0, "dt": 0, "db": -18},
+  {"tipo": "stamp", "palabra": 17, "dt": -0.05, "db": -13},
+  {"tipo": "pop", "palabra": 43, "dt": -0.05, "db": -17},
+  {"tipo": "ticks", "palabra": 78, "n": 8, "paso": 0.1},
+  {"tipo": "ding", "palabra": 99, "dt": -0.05, "db": -16}
+ ]
+}

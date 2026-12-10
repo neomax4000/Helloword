@@ -109,3 +109,32 @@ Video v1 (12 nov): `guiones/videos-producidos/outlook.md`. Programar por Buffer 
 | 2026-12-08 | R/P (pasada mañana, SEMANA DE PRUEBAS 2) | Previa Fed 9 dic 13:00 CDMX (S12 ya programado 19:00) · INPC nov INEGI mié 9 (candidato S14) · mercado/peso (sin texto 2026) | n/a (puntajes suspendidos) | REGISTRO: noticia del día = S12 (post 6b17f3329aa0706b3695303c, 19:00 CDMX); cupo de 3 lleno (S11 12:00, E1 15:00, S12 19:00) | pendiente | pendiente | pendiente | pendiente |
 | 2026-12-09 | R/P (pasada mañana, SEMANA DE PRUEBAS 2) | Decisión Fed hoy 13:00 CDMX (S14, producir después) · INPC nov INEGI (hoy) · mercado 8 dic (sin texto 2026) | n/a (puntajes suspendidos) | REGISTRO: S14 pendiente post-Fed; 19:00 libre en Buffer, cupo 2 de 3 (S13 12:00, E2 15:00) | pendiente | pendiente | pendiente | pendiente |
 | 2026-12-09 | R (pasada tarde, SEMANA DE PRUEBAS 2) | Fed sube tasa a 4–4.25 % (S14 mito vs realidad) · INPC nov (sin texto) · peso (sin texto) | n/a (puntajes suspendidos) | APROBADA_AUTOMATICA_PRUEBA · Buffer 19:00 CDMX (post 6b19aba49659054a5cf2fc74) | pendiente | pendiente | pendiente | pendiente |
+
+## Corte de métricas 2026-12-10 (Buffer, lectura 03:06 CDMX; vistas · s visto · mediana de los 10 videos anteriores)
+| Fecha | Tipo | Noticia | Vistas | Tiempo visto | Mediana 10 | ¿FUNCIONÓ? |
+|---|---|---|---|---|---|---|
+| 11-23 | R | Nvidia −14 % + SEC | 153 | 3.28 | 149.5 | PARCIAL |
+| 11-23 | R | Huang regresa como CEO | 131 | 6.24 | 153 | NO FUNCIONÓ |
+| 11-25 | P | N1 previa desempleo | 121 | 7.30 | 148.5 | PARCIAL |
+| 11-26 | R | N2 desempleo 2.9 % | 136 | 4.83 | 142.5 | NO FUNCIONÓ |
+| 11-27 | P | N3 semana del 4 dic | 156 | 8.55 | 133.5 | FUNCIONÓ |
+| 11-28 | R | N4 salario mínimo | 163 | 8.76 | 134.5 | FUNCIONÓ |
+| 11-29 | P | N5 agenda de la semana | 155 | 3.64 | 149 | PARCIAL |
+| 11-30 | P | N6 ISM | 158 | 7.13 | 153.5 | FUNCIONÓ |
+| 12-01 | P | N7 empleo y Fed | 164 | 11.83 | 154.5 | FUNCIONÓ |
+| 12-01 | R | Murió Warren Buffett | 216 | 5.37 | 154.5 | PARCIAL |
+| 12-03 | R | S02 ADP | 84 | 7.79 | 154.5 | PARCIAL |
+| 12-04 | R | S04 empleo BLS | 135 | 7.58 | 144 | PARCIAL |
+| 12-05 | R | S06 peso 19.81 | 147 | 10.30 | 137 | FUNCIONÓ |
+| 12-06 | R | S08 Nvidia y Ana | 131 | 6.67 | 143 | NO FUNCIONÓ |
+| 12-07 | R | S10 UMich | 120 | 6.12 | 134 | NO FUNCIONÓ |
+| 12-08 | P | S12 previa Fed | 184 | 11.83 | 125.5 | FUNCIONÓ |
+(S14, Fed sube, aún sin 24 h: 95 vistas, 8.97 s.)
+
+**Prueba R vs P (§7), ya hay muestra:** tiempo visto mediano R 7.55 s vs P 7.93 s (diferencia < 10 %, empate) → vistas contra la mediana: P ≈ 1.05 vs R ≈ 0.98. Gana P por poco margen (muestra chica: orienta, no demuestra). **Fase de PESO:** P suma 10 solo para elegir entre R y P.
+**Freno:** no activo (las 3 últimas con 24 h no quedan las 3 bajo la mediana: S12 la superó). Nota: Huang, N1 y N2 (23–26 nov) sí quedaron seguidas bajo la mediana, durante la semana de pruebas; después N3 y N4 la superaron.
+
+| Fecha | Tipo | Tema | Puntaje | Veredicto |
+|---|---|---|---|---|
+| 2026-12-10 | R (pasada mañana) | CPI EE.UU. nov −0.1 % mes / 3.7 % año · puente inflación MX 3.88 % (`cpi-eeuu-10dic`) | 75 | APROBADA · pendiente de programar 15:00 (cola Buffer 10/10; reintento 12:08) |
+| 2026-12-10 | R | S&P ratifica calificación de México (GBM) | ~45 | SUGERENCIA |
