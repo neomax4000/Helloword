@@ -32,3 +32,4 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 - mexicocomovamos.mx/agenda-semanal (agenda semanal MX/EE.UU., fechas sin hora): LEE vía web-fetch (2026-12-08). Secundaria: confirmar horas en INEGI/Fed/BLS.
 - 2026-12-10: LEE (web-fetch) BLS `news.release/cpi.nr0.htm` (en vivo, mejor que el RSS, que llegó atrasado), Trends MX, SEC RSS, Yahoo Finance, Excélsior, El Contribuyente, FactSet insight, Investing.com MX, Calcu.mx. Atrasados: Trends US y Fed RSS. FALLA: Morningstar.
 - 2026-12-10: Newsletter GBM en Gmail (pedido de Brandon): `from:no-reply@email.gbm.com newer_than:2d` («The Morning» ~6:30 y «The Recap» ~16:15 CDMX). Sirve de pista y cuenta como medio; la cifra se confirma con otra fuente. Revisarlo en cada pasada.
+- 2026-12-10 (pasada 12:47): FALLA (PROVENANCE_REQUIRED) web-fetch Trends MX/US y Yahoo latest-news; LEE Gmail GBM The Morning y Espresso Matutino; WebSearch solo títulos.
