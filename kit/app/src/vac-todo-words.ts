@@ -1,0 +1,47 @@
+// generado por vac_todo_gen: tiempos de voz de cada pieza del VAC
+import w0 from '../public/vac-todo-01/words.json';
+import w1 from '../public/vac-todo-02/words.json';
+import w2 from '../public/vac-todo-03/words.json';
+import w3 from '../public/vac-todo-04/words.json';
+import w4 from '../public/vac-todo-05/words.json';
+import w5 from '../public/vac-todo-06/words.json';
+import w6 from '../public/vac-todo-07/words.json';
+import w7 from '../public/vac-todo-08/words.json';
+import w8 from '../public/vac-todo-09/words.json';
+import w9 from '../public/vac-todo-10/words.json';
+import w10 from '../public/vac-todo-11/words.json';
+import w11 from '../public/vac-todo-12/words.json';
+import w12 from '../public/vac-glo-01/words.json';
+import w13 from '../public/vac-glo-02/words.json';
+import w14 from '../public/vac-glo-03/words.json';
+import w15 from '../public/vac-glo-04/words.json';
+import w16 from '../public/vac-glo-05/words.json';
+import w17 from '../public/vac-glo-06/words.json';
+import w18 from '../public/vac-glo-07/words.json';
+import w19 from '../public/vac-glo-08/words.json';
+import w20 from '../public/vac-glo-09/words.json';
+import w21 from '../public/vac-glo-10/words.json';
+export const WORDS: Record<string, {words: any[]; blocks: {s: number; e: number}[]}> = {
+  'vac-todo-01': w0 as any,
+  'vac-todo-02': w1 as any,
+  'vac-todo-03': w2 as any,
+  'vac-todo-04': w3 as any,
+  'vac-todo-05': w4 as any,
+  'vac-todo-06': w5 as any,
+  'vac-todo-07': w6 as any,
+  'vac-todo-08': w7 as any,
+  'vac-todo-09': w8 as any,
+  'vac-todo-10': w9 as any,
+  'vac-todo-11': w10 as any,
+  'vac-todo-12': w11 as any,
+  'vac-glo-01': w12 as any,
+  'vac-glo-02': w13 as any,
+  'vac-glo-03': w14 as any,
+  'vac-glo-04': w15 as any,
+  'vac-glo-05': w16 as any,
+  'vac-glo-06': w17 as any,
+  'vac-glo-07': w18 as any,
+  'vac-glo-08': w19 as any,
+  'vac-glo-09': w20 as any,
+  'vac-glo-10': w21 as any,
+};

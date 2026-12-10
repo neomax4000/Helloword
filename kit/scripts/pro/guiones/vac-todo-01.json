@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-01",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 01",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Ahorrar con lo que te sobra casi nunca funciona.",
+   "c": "Ahorrar con lo que te sobra | casi nunca funciona.",
+   "p": 0.32
+  },
+  {
+   "t": "No es falta de ganas: el dinero que ves, se gasta.",
+   "c": "No es falta de ganas: | el dinero que ves, | se gasta.",
+   "p": 0.32
+  },
+  {
+   "t": "Lo que sí funciona es pagarte a ti primero: el ahorro sale antes que los gastos.",
+   "c": "Lo que sí funciona | es pagarte a ti primero: | el ahorro sale | antes que los gastos.",
+   "p": 0.32
+  },
+  {
+   "t": "Y si además algo te obliga a sostenerlo, el hábito se vuelve plan.",
+   "c": "Y si además algo te obliga | a sostenerlo, | el hábito se vuelve plan.",
+   "p": 0.32
+  },
+  {
+   "t": "Para eso existe el vac, Vida Ahorro Creciente.",
+   "c": "Para eso existe el VAC, | Vida Ahorro Creciente.",
+   "p": 0.1
+  }
+ ]
+}

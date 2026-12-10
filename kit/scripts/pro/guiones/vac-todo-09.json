@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-09",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 09",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Cumplir sesenta puede cambiar tus impuestos.",
+   "c": "Cumplir sesenta | puede cambiar tus impuestos.",
+   "p": 0.32
+  },
+  {
+   "t": "Según la Ley del ISR, lo que recibes puede estar exento si lo cobras a partir de los sesenta años,",
+   "c": "Según la Ley del ISR, | lo que recibes | puede estar exento | si lo cobras | a partir de los sesenta años,",
+   "p": 0.32
+  },
+  {
+   "t": "y si la póliza tiene al menos cinco años, entre otros requisitos.",
+   "c": "y si la póliza | tiene al menos cinco años, | entre otros requisitos.",
+   "p": 0.32
+  },
+  {
+   "t": "Lo dice el artículo noventa y tres, fracción veintiuno.",
+   "c": "Lo dice el artículo | noventa y tres, | fracción veintiuno.",
+   "p": 0.32
+  },
+  {
+   "t": "Cada caso es distinto: revísalo con tu asesor y con tu contador.",
+   "c": "Cada caso es distinto: | revísalo con tu asesor | y con tu contador.",
+   "p": 0.1
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "vac-todo-08",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 08",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "bloques": [
+  {
+   "t": "Un mal año no tiene que tumbar tu plan.",
+   "c": "Un mal año | no tiene que tumbar tu plan.",
+   "p": 0.32
+  },
+  {
+   "t": "Desde el segundo año existe el periodo de descanso: puedes pausar tus pagos hasta doce meses seguidos, una sola vez.",
+   "c": "Desde el segundo año | existe el periodo de descanso: | puedes pausar tus pagos | hasta doce meses seguidos, | una sola vez.",
+   "p": 0.32
+  },
+  {
+   "t": "Tu protección sigue, y los costos se cubren con lo que llevas ahorrado.",
+   "c": "Tu protección sigue, | y los costos se cubren | con lo que llevas ahorrado.",
+   "p": 0.32
+  },
+  {
+   "t": "Pide tres cosas: saldo suficiente, no haber retirado más de la mitad, y avisar con treinta días hábiles.",
+   "c": "Pide tres cosas: | saldo suficiente, | no haber retirado más de la mitad, | y avisar con treinta días hábiles.",
+   "p": 0.32
+  },
+  {
+   "t": "Si necesitas dinero, desde el segundo año puedes hacer hasta dos retiros parciales al año, con comisión los primeros diez años.",
+   "c": "Si necesitas dinero, | desde el segundo año | puedes hacer hasta dos | retiros parciales al año, | con comisión | los primeros diez años.",
+   "p": 0.32
+  },
+  {
+   "t": "Y si te sobra, puedes hacer hasta tres aportaciones extra al año.",
+   "c": "Y si te sobra, | puedes hacer hasta tres | aportaciones extra al año.",
+   "p": 0.1
+  }
+ ]
+}

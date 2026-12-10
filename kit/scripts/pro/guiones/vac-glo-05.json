@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-05",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Valor de rescate.",
+   "c": "Valor de rescate",
+   "p": 0.3
+  },
+  {
+   "t": "Es lo que te entregan si cancelas antes del plazo.",
+   "c": "Es lo que te entregan si cancelas antes del plazo.",
+   "p": 0.3
+  },
+  {
+   "t": "En los primeros años, puede ser menor que lo que aportaste.",
+   "c": "En los primeros años, puede ser menor que lo que aportaste.",
+   "p": 0.1
+  }
+ ]
+}

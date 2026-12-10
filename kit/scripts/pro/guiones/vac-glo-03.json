@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-03",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Póliza.",
+   "c": "Póliza",
+   "p": 0.3
+  },
+  {
+   "t": "Es el contrato de tu seguro: dice qué cubre, cuánto, y en qué condiciones.",
+   "c": "Es el contrato de tu seguro: dice qué cubre, cuánto, y en qué condiciones.",
+   "p": 0.3
+  },
+  {
+   "t": "Guárdala donde tu familia la pueda encontrar.",
+   "c": "Guárdala donde tu familia la pueda encontrar.",
+   "p": 0.1
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-09",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Aportación extra.",
+   "c": "Aportación extra",
+   "p": 0.3
+  },
+  {
+   "t": "Es dinero que agregas a tu ahorro cuando te sobra.",
+   "c": "Es dinero que agregas a tu ahorro cuando te sobra.",
+   "p": 0.3
+  },
+  {
+   "t": "En el vac, hasta tres al año.",
+   "c": "En el vac, hasta tres al año.",
+   "p": 0.1
+  }
+ ]
+}

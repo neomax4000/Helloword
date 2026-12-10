@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-06",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Iúnit línkt.",
+   "c": "Unit Linked",
+   "p": 0.3
+  },
+  {
+   "t": "Es un seguro de vida cuyo ahorro se invierte en fondos.",
+   "c": "Es un seguro de vida cuyo ahorro se invierte en fondos.",
+   "p": 0.3
+  },
+  {
+   "t": "Por eso, su valor puede subir o bajar.",
+   "c": "Por eso, su valor puede subir o bajar.",
+   "p": 0.1
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-01",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Suma asegurada.",
+   "c": "Suma asegurada",
+   "p": 0.3
+  },
+  {
+   "t": "Es la cantidad que recibe tu familia si llegaras a faltar.",
+   "c": "Es la cantidad que recibe tu familia si llegaras a faltar.",
+   "p": 0.3
+  },
+  {
+   "t": "En el vac, no depende del mercado.",
+   "c": "En el vac, no depende del mercado.",
+   "p": 0.1
+  }
+ ]
+}

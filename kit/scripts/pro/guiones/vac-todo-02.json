@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-02",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 02",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Protección y ahorro, en un solo instrumento.",
+   "c": "Protección y ahorro, | en un solo instrumento.",
+   "p": 0.32
+  },
+  {
+   "t": "Se llama Vida Ahorro Creciente, de Actinver, en alianza con Zurich.",
+   "c": "Se llama | Vida Ahorro Creciente, | de Actinver, | en alianza con Zurich.",
+   "p": 0.32
+  },
+  {
+   "t": "Por un lado, es un seguro de vida para las personas que tú eliges.",
+   "c": "Por un lado, | es un seguro de vida | para las personas | que tú eliges.",
+   "p": 0.32
+  },
+  {
+   "t": "Por el otro, es un ahorro que se invierte en fondos de inversión.",
+   "c": "Por el otro, | es un ahorro | que se invierte | en fondos de inversión.",
+   "p": 0.32
+  },
+  {
+   "t": "Y es de largo plazo: está pensado para cinco años o más.",
+   "c": "Y es de largo plazo: | está pensado | para cinco años o más.",
+   "p": 0.1
+  }
+ ]
+}

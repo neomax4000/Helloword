@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-08",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Retiro parcial.",
+   "c": "Retiro parcial",
+   "p": 0.3
+  },
+  {
+   "t": "Es sacar una parte de tu ahorro sin cancelar el plan.",
+   "c": "Es sacar una parte de tu ahorro sin cancelar el plan.",
+   "p": 0.3
+  },
+  {
+   "t": "En el vac, hasta dos al año, con comisión los primeros diez años.",
+   "c": "En el vac, hasta dos al año, con comisión los primeros diez años.",
+   "p": 0.1
+  }
+ ]
+}

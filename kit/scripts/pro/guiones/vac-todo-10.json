@@ -1,0 +1,34 @@
+{
+ "id": "vac-todo-10",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 10",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "bloques": [
+  {
+   "t": "Tu plan puede cubrir más que el fallecimiento.",
+   "c": "Tu plan puede cubrir | más que el fallecimiento.",
+   "p": 0.32
+  },
+  {
+   "t": "Hay coberturas adicionales, por ejemplo, por accidente, por invalidez y por enfermedades graves.",
+   "c": "Hay coberturas adicionales, | por ejemplo, | por accidente, | por invalidez | y por enfermedades graves.",
+   "p": 0.32
+  },
+  {
+   "t": "Se pueden contratar de los dieciocho a los cincuenta y cuatro años.",
+   "c": "Se pueden contratar | de los dieciocho | a los cincuenta y cuatro años.",
+   "p": 0.32
+  },
+  {
+   "t": "Se agregan según tu caso, y están sujetas a condiciones.",
+   "c": "Se agregan según tu caso, | y están sujetas a condiciones.",
+   "p": 0.1
+  }
+ ]
+}

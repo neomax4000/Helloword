@@ -1,3 +1,5 @@
+import {VacPieza, VacPortada, VacCard, VacIntro, VacFinal, VAC_IDS, vacDur} from './vac-todo';
+import VACSPEC from './vac-todo-specs.json';
 import {Carrusel1, Carrusel2, Carrusel3, CarruselCover} from './carrusel';
 import {PlazoMain, PlazoCover, PLAZO_TOTAL} from './plazo';
 import {SpeiMain, SpeiCover, SPEI_TOTAL} from './spei';
@@ -1016,5 +1018,19 @@ export const Root: React.FC = () => (
     <Composition id="InteresCompuesto" component={InteresCompuestoMain} durationInFrames={Math.round(IC_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="InteresCompuestoCover" component={InteresCompuestoCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="NarradorC" component={NarradorC} durationInFrames={sec(narrData.total) + COVER_FRAMES} fps={FPS} width={W} height={H} />
+    {VAC_IDS.map((id) => {
+      const nm = id.replace('vac-todo-', 'VacTodo').replace('vac-glo-', 'VacGlo');
+      return (
+        <React.Fragment key={id}>
+          <Composition id={nm + 'V'} component={VacPieza as any} defaultProps={{id, o: 'v'}} durationInFrames={Math.round(vacDur(id, 'v') * 30)} fps={30} width={1080} height={1920} />
+          <Composition id={nm + 'H'} component={VacPieza as any} defaultProps={{id, o: 'h'}} durationInFrames={Math.round(vacDur(id, 'h') * 30)} fps={30} width={1920} height={1080} />
+          <Composition id={nm + 'VCover'} component={VacPortada as any} defaultProps={{id, o: 'v'}} durationInFrames={30} fps={30} width={1080} height={1920} />
+          <Composition id={nm + 'Card'} component={VacCard as any} defaultProps={{n: (VACSPEC as any)[id].n, titulo: (VACSPEC as any)[id].titulo}} durationInFrames={50} fps={30} width={1920} height={1080} />
+        </React.Fragment>
+      );
+    })}
+    <Composition id="VacIntro" component={VacIntro} durationInFrames={150} fps={30} width={1920} height={1080} />
+    <Composition id="VacFinal" component={VacFinal} durationInFrames={240} fps={30} width={1920} height={1080} />
+    <Composition id="VacPortadaH" component={VacPortada as any} defaultProps={{id: 'vac-todo-02', o: 'h'}} durationInFrames={30} fps={30} width={1920} height={1080} />
   </>
 );

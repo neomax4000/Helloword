@@ -1,0 +1,34 @@
+{
+ "id": "vac-todo-05",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 05",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "bloques": [
+  {
+   "t": "Si llegaras a faltar, tu familia no se queda con las manos vacías.",
+   "c": "Si llegaras a faltar, | tu familia no se queda | con las manos vacías.",
+   "p": 0.32
+  },
+  {
+   "t": "Tus beneficiarios reciben la suma asegurada,",
+   "c": "Tus beneficiarios reciben | la suma asegurada,",
+   "p": 0.32
+  },
+  {
+   "t": "más el saldo que llevas ahorrado.",
+   "c": "más el saldo | que llevas ahorrado.",
+   "p": 0.32
+  },
+  {
+   "t": "Así, tu ahorro también cuida a los tuyos.",
+   "c": "Así, tu ahorro | también cuida | a los tuyos.",
+   "p": 0.1
+  }
+ ]
+}

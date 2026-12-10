@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-07",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 07",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Cancelar pronto casi siempre sale caro.",
+   "c": "Cancelar pronto | casi siempre sale caro.",
+   "p": 0.32
+  },
+  {
+   "t": "Si lo cancelas en los primeros años, el valor de rescate puede ser menor que lo que aportaste.",
+   "c": "Si lo cancelas | en los primeros años, | el valor de rescate | puede ser menor | que lo que aportaste.",
+   "p": 0.32
+  },
+  {
+   "t": "Y no hay una sola tabla: depende de tu edad, de tu monto y de tu caso.",
+   "c": "Y no hay una sola tabla: | depende de tu edad, | de tu monto | y de tu caso.",
+   "p": 0.32
+  },
+  {
+   "t": "Por eso, antes de firmar, pide tu tabla de valores y revísala con calma.",
+   "c": "Por eso, antes de firmar, | pide tu tabla de valores | y revísala con calma.",
+   "p": 0.32
+  },
+  {
+   "t": "Cinco años es el mínimo, no la meta.",
+   "c": "Cinco años es el mínimo, | no la meta.",
+   "p": 0.1
+  }
+ ]
+}

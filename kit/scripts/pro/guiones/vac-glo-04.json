@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-04",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Aportación.",
+   "c": "Aportación",
+   "p": 0.3
+  },
+  {
+   "t": "Es lo que pagas a tu plan: cubre tu protección y forma tu ahorro.",
+   "c": "Es lo que pagas a tu plan: cubre tu protección y forma tu ahorro.",
+   "p": 0.3
+  },
+  {
+   "t": "En el vac, parte de cien mil pesos al año.",
+   "c": "En el vac, parte de cien mil pesos al año.",
+   "p": 0.1
+  }
+ ]
+}

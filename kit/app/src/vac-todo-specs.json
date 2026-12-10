@@ -1,0 +1,583 @@
+{
+ "vac-todo-01": {
+  "tipo": "cap",
+  "n": 1,
+  "titulo": "Lo que sobra no alcanza",
+  "pregunta": "¿Cuántas veces has dicho «este mes sí ahorro»?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "TU HÁBITO",
+    "big": "LO QUE SOBRA",
+    "sub": "casi nunca llega"
+   },
+   {
+    "s": "title",
+    "k": "NO ES FALTA DE GANAS",
+    "light": "El dinero que se ve,",
+    "bold": "se gasta."
+   },
+   {
+    "s": "split",
+    "k": "PÁGATE A TI PRIMERO",
+    "a": [
+     "1 · TU AHORRO",
+     "sale primero"
+    ],
+    "b": [
+     "2 · TUS GASTOS",
+     "con lo que queda"
+    ]
+   },
+   {
+    "s": "title",
+    "k": "DISCIPLINA",
+    "light": "De hábito",
+    "bold": "a plan."
+   },
+   {
+    "s": "big",
+    "k": "EN ALIANZA CON ZURICH",
+    "n": "VAC",
+    "label": "Vida Ahorro Creciente"
+   }
+  ]
+ },
+ "vac-todo-02": {
+  "tipo": "cap",
+  "n": 2,
+  "titulo": "Qué es el VAC",
+  "pregunta": "¿Sabías que podías tener las dos cosas juntas?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "QUÉ ES EL VAC",
+    "big": "2 EN 1",
+    "sub": "protección + ahorro"
+   },
+   {
+    "s": "title",
+    "k": "EN ALIANZA CON ZURICH",
+    "light": "Vida Ahorro",
+    "bold": "Creciente"
+   },
+   {
+    "s": "split",
+    "k": "DOS COSAS EN UNA",
+    "a": [
+     "SEGURO DE VIDA",
+     "para quien tú eliges"
+    ],
+    "b": [
+     "AHORRO",
+     "invertido en fondos"
+    ],
+    "span": 2
+   },
+   null,
+   {
+    "s": "big",
+    "k": "HORIZONTE",
+    "n": "5+",
+    "label": "años: pensado para el largo plazo"
+   }
+  ]
+ },
+ "vac-todo-03": {
+  "tipo": "cap",
+  "n": 3,
+  "titulo": "¿Es para ti?",
+  "pregunta": "¿Ya tienes tu fondo de emergencia?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "¿ES PARA TI?",
+    "big": "NO ES EL PRIMER PASO",
+    "sub": ""
+   },
+   {
+    "s": "list",
+    "k": "EL ORDEN",
+    "num": true,
+    "span": 3,
+    "items": [
+     [
+      "FONDO DE EMERGENCIA",
+      "3 a 6 meses de gastos, a la mano"
+     ],
+     [
+      "METAS DE MEDIANO PLAZO",
+      "lo que viene en pocos años"
+     ],
+     [
+      "LARGO PLAZO + PROTECCIÓN",
+      "aquí entra el VAC"
+     ]
+    ],
+    "hi": 2
+   },
+   null,
+   null,
+   {
+    "s": "big",
+    "k": "APORTACIÓN",
+    "n": "$100,000",
+    "label": "al año, como punto de partida"
+   },
+   {
+    "s": "split",
+    "k": "¿PARA QUIÉN ES?",
+    "a": [
+     "SÍ",
+     "Piensas en años y quieres disciplina"
+    ],
+    "b": [
+     "NO",
+     "Es dinero que vas a necesitar pronto"
+    ],
+    "neg": true
+   }
+  ]
+ },
+ "vac-todo-04": {
+  "tipo": "cap",
+  "n": 4,
+  "titulo": "A dónde va tu aportación",
+  "pregunta": "¿Qué pesa más para ti: la protección o el ahorro?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "TU APORTACIÓN",
+    "big": "SE DIVIDE",
+    "sub": "en dos"
+   },
+   {
+    "s": "flow",
+    "k": "A DÓNDE VA",
+    "span": 2
+   },
+   null,
+   {
+    "s": "note",
+    "k": "OJO",
+    "t": "El ahorro está expuesto al mercado: su valor puede subir o bajar. No es garantía."
+   },
+   {
+    "s": "split",
+    "k": "LA DIFERENCIA",
+    "a": [
+     "SUMA ASEGURADA",
+     "no depende del mercado"
+    ],
+    "b": [
+     "SALDO DEL AHORRO",
+     "sí puede variar"
+    ]
+   }
+  ]
+ },
+ "vac-todo-05": {
+  "tipo": "cap",
+  "n": 5,
+  "titulo": "Si llegaras a faltar",
+  "pregunta": "¿Quién depende hoy de tu ingreso?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "SI LLEGARAS A FALTAR",
+    "big": "TU FAMILIA",
+    "sub": "no se queda con las manos vacías"
+   },
+   {
+    "s": "sum",
+    "k": "LO QUE RECIBEN",
+    "span": 2
+   },
+   null,
+   {
+    "s": "title",
+    "k": "AHORRO + PROTECCIÓN",
+    "light": "Tu ahorro",
+    "bold": "también cuida a los tuyos."
+   }
+  ]
+ },
+ "vac-todo-06": {
+  "tipo": "cap",
+  "n": 6,
+  "titulo": "Al final del plazo",
+  "pregunta": "¿Para qué usarías ese ahorro?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "AL FINAL DEL PLAZO",
+    "big": "EL AHORRO",
+    "sub": "es para ti"
+   },
+   {
+    "s": "time",
+    "k": "LA LÍNEA DEL PLAN",
+    "span": 2,
+    "marks": [
+     [
+      "HOY",
+      "empiezas a aportar"
+     ],
+     [
+      "DURANTE EL PLAZO",
+      "tu familia tiene protección"
+     ],
+     [
+      "AL FINAL",
+      "el saldo es tuyo"
+     ]
+    ]
+   },
+   null,
+   {
+    "s": "note",
+    "k": "IMPORTANTE",
+    "t": "El saldo final depende de los fondos: puede subir o bajar. No es una cifra garantizada."
+   }
+  ]
+ },
+ "vac-todo-07": {
+  "tipo": "cap",
+  "n": 7,
+  "titulo": "El valor de rescate",
+  "pregunta": "¿Sabías qué es el valor de rescate?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "LO QUE CASI NADIE DICE",
+    "big": "CANCELAR PRONTO",
+    "sub": "casi siempre sale caro"
+   },
+   {
+    "s": "def",
+    "term": "VALOR DE RESCATE",
+    "d": "Lo que te entregan si cancelas la póliza antes del plazo. En los primeros años puede ser menor que lo aportado."
+   },
+   {
+    "s": "list",
+    "k": "NO HAY UNA SOLA TABLA",
+    "items": [
+     [
+      "TU EDAD",
+      ""
+     ],
+     [
+      "TU MONTO",
+      ""
+     ],
+     [
+      "TU CASO",
+      ""
+     ]
+    ]
+   },
+   {
+    "s": "title",
+    "k": "ANTES DE FIRMAR",
+    "light": "Pide tu tabla",
+    "bold": "de valores."
+   },
+   {
+    "s": "big",
+    "k": "HORIZONTE",
+    "n": "5",
+    "label": "años: el mínimo, no la meta"
+   }
+  ]
+ },
+ "vac-todo-08": {
+  "tipo": "cap",
+  "n": 8,
+  "titulo": "Si un año no puedes pagar",
+  "pregunta": "¿Tú qué harías: pausar, retirar o aportar más?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "FLEXIBILIDAD",
+    "big": "UN MAL AÑO",
+    "sub": "no tiene que tumbar tu plan"
+   },
+   {
+    "s": "def",
+    "term": "PERIODO DE DESCANSO",
+    "d": "Pausa de pagos de hasta 12 meses seguidos, desde el 2.º año y una sola vez en la vida de la póliza."
+   },
+   {
+    "s": "title",
+    "k": "MIENTRAS DESCANSAS",
+    "light": "La protección",
+    "bold": "sigue."
+   },
+   {
+    "s": "list",
+    "k": "REQUISITOS",
+    "num": true,
+    "items": [
+     [
+      "SALDO SUFICIENTE",
+      "en tu fondo"
+     ],
+     [
+      "NO HABER RETIRADO",
+      "más de la mitad"
+     ],
+     [
+      "AVISAR",
+      "con 30 días hábiles"
+     ]
+    ]
+   },
+   {
+    "s": "big",
+    "k": "RETIROS PARCIALES",
+    "n": "2",
+    "label": "al año desde el 2.º año · con comisión los primeros 10 años"
+   },
+   {
+    "s": "big",
+    "k": "APORTACIONES EXTRA",
+    "n": "3",
+    "label": "al año, cuando te sobra"
+   }
+  ]
+ },
+ "vac-todo-09": {
+  "tipo": "cap",
+  "n": 9,
+  "titulo": "Los 60 y el ISR",
+  "pregunta": "¿A qué edad te gustaría retirarte?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "LOS 60 Y EL ISR",
+    "big": "60",
+    "sub": "años"
+   },
+   {
+    "s": "list",
+    "k": "LEY DEL ISR",
+    "num": true,
+    "span": 2,
+    "items": [
+     [
+      "COBRARLO DESDE LOS 60",
+      "años de edad"
+     ],
+     [
+      "AL MENOS 5 AÑOS",
+      "de póliza"
+     ],
+     [
+      "OTROS REQUISITOS",
+      "de la ley vigente"
+     ]
+    ]
+   },
+   null,
+   {
+    "s": "def",
+    "term": "ART. 93, FRACC. XXI · LISR",
+    "d": "Exención de ISR sujeta a requisitos. No es automática: depende de tu caso."
+   },
+   {
+    "s": "title",
+    "k": "TU CASO",
+    "light": "Revísalo con tu asesor",
+    "bold": "y tu contador."
+   }
+  ]
+ },
+ "vac-todo-10": {
+  "tipo": "cap",
+  "n": 10,
+  "titulo": "Coberturas adicionales",
+  "pregunta": "¿Cuál cobertura sumarías a tu plan?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "COBERTURAS ADICIONALES",
+    "big": "MÁS QUE",
+    "sub": "el fallecimiento"
+   },
+   {
+    "s": "list",
+    "k": "POR EJEMPLO",
+    "items": [
+     [
+      "ACCIDENTE",
+      ""
+     ],
+     [
+      "INVALIDEZ",
+      ""
+     ],
+     [
+      "ENFERMEDADES GRAVES",
+      ""
+     ]
+    ]
+   },
+   {
+    "s": "big",
+    "k": "EDAD PARA CONTRATARLAS",
+    "n": "18–54",
+    "label": "años"
+   },
+   {
+    "s": "title",
+    "k": "SEGÚN TU CASO",
+    "light": "Sujetas a",
+    "bold": "condiciones."
+   }
+  ]
+ },
+ "vac-todo-11": {
+  "tipo": "cap",
+  "n": 11,
+  "titulo": "Beneficiarios",
+  "pregunta": "¿A quién pondrías como beneficiario?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "BENEFICIARIOS",
+    "big": "TÚ DECIDES",
+    "sub": "quién recibe"
+   },
+   {
+    "s": "pie",
+    "k": "PORCENTAJES",
+    "span": 2
+   },
+   null,
+   {
+    "s": "title",
+    "k": "CUANDO CAMBIE TU VIDA",
+    "light": "Eso no se cambia",
+    "bold": "solo."
+   }
+  ]
+ },
+ "vac-todo-12": {
+  "tipo": "cap",
+  "n": 12,
+  "titulo": "Avísales",
+  "pregunta": "¿Ya les dijiste a los tuyos?",
+  "esc": [
+   {
+    "s": "hook",
+    "k": "EL PASO QUE NADIE HACE",
+    "big": "AVÍSALES",
+    "sub": ""
+   },
+   {
+    "s": "title",
+    "k": "PASA MÁS DE LO QUE CREES",
+    "light": "El seguro existe…",
+    "bold": "y nadie lo sabe."
+   },
+   {
+    "s": "chat",
+    "t": "Oye, tengo un ahorro con seguro de vida y estás como beneficiario. Está con Actinver y Zurich."
+   },
+   {
+    "s": "title",
+    "k": "LA PÓLIZA",
+    "light": "Guárdala donde",
+    "bold": "la encuentren."
+   },
+   {
+    "s": "recap",
+    "items": [
+     "AHORRO",
+     "PROTECCIÓN",
+     "PLAN"
+    ]
+   }
+  ]
+ },
+ "vac-glo-01": {
+  "tipo": "glo",
+  "n": 1,
+  "titulo": "Suma asegurada",
+  "pregunta": "¿Conocías este término?",
+  "def": "La cantidad que recibe tu familia si llegaras a faltar.",
+  "nota": "En el VAC no depende del mercado."
+ },
+ "vac-glo-02": {
+  "tipo": "glo",
+  "n": 2,
+  "titulo": "Beneficiario",
+  "pregunta": "¿Conocías este término?",
+  "def": "La persona que eliges para recibir el dinero del seguro.",
+  "nota": "Varios, con porcentajes que sumen 100 %."
+ },
+ "vac-glo-03": {
+  "tipo": "glo",
+  "n": 3,
+  "titulo": "Póliza",
+  "pregunta": "¿Conocías este término?",
+  "def": "El contrato de tu seguro: qué cubre, cuánto y en qué condiciones.",
+  "nota": "Guárdala donde tu familia la encuentre."
+ },
+ "vac-glo-04": {
+  "tipo": "glo",
+  "n": 4,
+  "titulo": "Aportación",
+  "pregunta": "¿Conocías este término?",
+  "def": "Lo que pagas a tu plan: cubre tu protección y forma tu ahorro.",
+  "nota": "En el VAC parte de $100,000 al año."
+ },
+ "vac-glo-05": {
+  "tipo": "glo",
+  "n": 5,
+  "titulo": "Valor de rescate",
+  "pregunta": "¿Conocías este término?",
+  "def": "Lo que te entregan si cancelas antes del plazo.",
+  "nota": "Al principio puede ser menor que lo aportado."
+ },
+ "vac-glo-06": {
+  "tipo": "glo",
+  "n": 6,
+  "titulo": "Unit Linked",
+  "pregunta": "¿Conocías este término?",
+  "def": "Seguro de vida cuyo ahorro se invierte en fondos.",
+  "nota": "Su valor puede subir o bajar."
+ },
+ "vac-glo-07": {
+  "tipo": "glo",
+  "n": 7,
+  "titulo": "Periodo de descanso",
+  "pregunta": "¿Conocías este término?",
+  "def": "Pausa en tus pagos de hasta 12 meses seguidos.",
+  "nota": "Desde el 2.º año y una sola vez."
+ },
+ "vac-glo-08": {
+  "tipo": "glo",
+  "n": 8,
+  "titulo": "Retiro parcial",
+  "pregunta": "¿Conocías este término?",
+  "def": "Sacar una parte de tu ahorro sin cancelar el plan.",
+  "nota": "Hasta 2 al año · comisión los primeros 10 años."
+ },
+ "vac-glo-09": {
+  "tipo": "glo",
+  "n": 9,
+  "titulo": "Aportación extra",
+  "pregunta": "¿Conocías este término?",
+  "def": "Dinero que agregas a tu ahorro cuando te sobra.",
+  "nota": "En el VAC, hasta 3 al año."
+ },
+ "vac-glo-10": {
+  "tipo": "glo",
+  "n": 10,
+  "titulo": "Exención de ISR",
+  "pregunta": "¿Conocías este término?",
+  "def": "Un ingreso que no paga impuesto sobre la renta.",
+  "nota": "Con requisitos, como cobrarlo desde los 60."
+ }
+}

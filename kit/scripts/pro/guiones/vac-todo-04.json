@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-04",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 04",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Tu aportación se divide en dos.",
+   "c": "Tu aportación | se divide en dos.",
+   "p": 0.32
+  },
+  {
+   "t": "Una parte cubre tu protección: la suma asegurada para tu familia.",
+   "c": "Una parte cubre tu protección: | la suma asegurada | para tu familia.",
+   "p": 0.32
+  },
+  {
+   "t": "La otra se invierte en fondos de Actinver y forma tu ahorro.",
+   "c": "La otra se invierte | en fondos de Actinver | y forma tu ahorro.",
+   "p": 0.32
+  },
+  {
+   "t": "Ojo: ese ahorro está expuesto al mercado. Su valor puede subir o bajar.",
+   "c": "Ojo: ese ahorro | está expuesto al mercado. | Su valor | puede subir o bajar.",
+   "p": 0.32
+  },
+  {
+   "t": "La suma asegurada no depende del mercado; el saldo del ahorro, sí.",
+   "c": "La suma asegurada | no depende del mercado; | el saldo del ahorro, sí.",
+   "p": 0.1
+  }
+ ]
+}

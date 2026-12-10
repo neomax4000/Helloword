@@ -1,0 +1,40 @@
+{
+ "id": "vac-todo-12",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 12",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "bloques": [
+  {
+   "t": "Un seguro que tu familia no conoce, no sirve.",
+   "c": "Un seguro que tu familia | no conoce, | no sirve.",
+   "p": 0.32
+  },
+  {
+   "t": "Muchas veces el seguro existe, y la familia ni se entera.",
+   "c": "Muchas veces el seguro existe, | y la familia | ni se entera.",
+   "p": 0.32
+  },
+  {
+   "t": "Platícalo sin solemnidad: con qué compañía está, y que son tus beneficiarios.",
+   "c": "Platícalo sin solemnidad: | con qué compañía está, | y que son tus beneficiarios.",
+   "p": 0.32
+  },
+  {
+   "t": "Y guarda una copia de la póliza donde la puedan encontrar.",
+   "c": "Y guarda una copia | de la póliza | donde la puedan encontrar.",
+   "p": 0.32
+  },
+  {
+   "t": "Ahorro, protección y un plan que sí se sostiene: eso es el vac.",
+   "c": "Ahorro, protección | y un plan que sí se sostiene: | eso es el VAC.",
+   "p": 0.1
+  }
+ ]
+}

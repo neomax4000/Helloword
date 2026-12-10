@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-02",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Beneficiario.",
+   "c": "Beneficiario",
+   "p": 0.3
+  },
+  {
+   "t": "Es la persona que tú eliges para recibir el dinero del seguro.",
+   "c": "Es la persona que tú eliges para recibir el dinero del seguro.",
+   "p": 0.3
+  },
+  {
+   "t": "Puedes nombrar a varios, con porcentajes que sumen cien por ciento.",
+   "c": "Puedes nombrar a varios, con porcentajes que sumen cien por ciento.",
+   "p": 0.1
+  }
+ ]
+}

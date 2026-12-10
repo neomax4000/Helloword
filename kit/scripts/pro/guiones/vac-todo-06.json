@@ -1,0 +1,34 @@
+{
+ "id": "vac-todo-06",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 06",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "bloques": [
+  {
+   "t": "Si todo sale bien, el ahorro es para ti.",
+   "c": "Si todo sale bien, | el ahorro es para ti.",
+   "p": 0.32
+  },
+  {
+   "t": "Durante el plazo, tu familia tuvo protección.",
+   "c": "Durante el plazo, | tu familia | tuvo protección.",
+   "p": 0.32
+  },
+  {
+   "t": "Y al terminar, el saldo de tu ahorro es tuyo.",
+   "c": "Y al terminar, | el saldo de tu ahorro | es tuyo.",
+   "p": 0.32
+  },
+  {
+   "t": "El monto final depende de cómo se comporten los fondos: no es una cifra garantizada.",
+   "c": "El monto final depende | de cómo se comporten los fondos: | no es una cifra garantizada.",
+   "p": 0.1
+  }
+ ]
+}

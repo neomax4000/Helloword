@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-07",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Periodo de descanso.",
+   "c": "Periodo de descanso",
+   "p": 0.3
+  },
+  {
+   "t": "Es una pausa en tus pagos, de hasta doce meses seguidos.",
+   "c": "Es una pausa en tus pagos, de hasta doce meses seguidos.",
+   "p": 0.3
+  },
+  {
+   "t": "En el vac, desde el segundo año, y una sola vez.",
+   "c": "En el vac, desde el segundo año, y una sola vez.",
+   "p": 0.1
+  }
+ ]
+}

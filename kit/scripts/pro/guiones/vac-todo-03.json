@@ -1,0 +1,46 @@
+{
+ "id": "vac-todo-03",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "producto · VAC todo en un video · capítulo 03",
+ "sin_whoosh": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "bloques": [
+  {
+   "t": "El vac no es el primer paso.",
+   "c": "El VAC | no es el primer paso.",
+   "p": 0.32
+  },
+  {
+   "t": "Primero va tu fondo de emergencia: de tres a seis meses de tus gastos, a la mano.",
+   "c": "Primero va | tu fondo de emergencia: | de tres a seis meses | de tus gastos, a la mano.",
+   "p": 0.32
+  },
+  {
+   "t": "Después, tus metas de mediano plazo.",
+   "c": "Después, | tus metas de mediano plazo.",
+   "p": 0.32
+  },
+  {
+   "t": "Y ya con eso, el largo plazo y la protección. Ahí entra el vac.",
+   "c": "Y ya con eso, | el largo plazo | y la protección. | Ahí entra el VAC.",
+   "p": 0.32
+  },
+  {
+   "t": "La aportación parte de cien mil pesos al año.",
+   "c": "La aportación parte | de cien mil pesos al año.",
+   "p": 0.32
+  },
+  {
+   "t": "Es para quien piensa en años y quiere disciplina, no para el dinero que vas a necesitar pronto.",
+   "c": "Es para quien piensa en años | y quiere disciplina, | no para el dinero | que vas a necesitar pronto.",
+   "p": 0.1
+  }
+ ]
+}

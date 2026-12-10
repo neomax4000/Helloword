@@ -1,0 +1,28 @@
+{
+ "id": "vac-glo-10",
+ "voz": "3",
+ "velocidad": 1.0,
+ "estructura": "glosario VAC",
+ "sin_whoosh": [
+  0,
+  1,
+  2
+ ],
+ "bloques": [
+  {
+   "t": "Exención de i ese erre.",
+   "c": "Exención de ISR",
+   "p": 0.3
+  },
+  {
+   "t": "Significa que un ingreso no paga impuesto sobre la renta.",
+   "c": "Significa que un ingreso no paga impuesto sobre la renta.",
+   "p": 0.3
+  },
+  {
+   "t": "En un seguro con ahorro aplica con requisitos, como cobrarlo desde los sesenta años.",
+   "c": "En un seguro con ahorro aplica con requisitos, como cobrarlo desde los sesenta años.",
+   "p": 0.1
+  }
+ ]
+}
