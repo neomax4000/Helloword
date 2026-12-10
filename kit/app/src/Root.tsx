@@ -70,6 +70,7 @@ import {AppSample1, AppSample2, AppSample3, AppSample4, AppSample5, AppSample6} 
 import {TarjetaMain, TarjetaCover, TARJ_TOTAL} from './tarjeta-credito';
 import {SeguroVidaMain, SeguroVidaCover, SEG_TOTAL} from './seguro-vida';
 import {RobotikMain, RobotikCover, ROBO_TOTAL} from './robotik';
+import {PprCierreMain, PprCierreCover, PPR_TOTAL} from './ppr-cierre';
 import {SpeiEduMain, SpeiEduCover, SPEIE_TOTAL} from './spei-edu';
 import {DeudaMain, DeudaCover, DEUDA_TOTAL} from './deuda';
 import React, {useEffect, useState} from 'react';
@@ -995,6 +996,8 @@ export const Root: React.FC = () => (
     <Composition id="SeguroVida" component={SeguroVidaMain} durationInFrames={Math.round(SEG_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SeguroVidaCover" component={SeguroVidaCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Robotik" component={RobotikMain} durationInFrames={Math.round(ROBO_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="PprCierre" component={PprCierreMain} durationInFrames={Math.round(PPR_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="PprCierreCover" component={PprCierreCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="RobotikCover" component={RobotikCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="SpeiEdu" component={SpeiEduMain} durationInFrames={Math.round(SPEIE_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SpeiEduCover" component={SpeiEduCover} durationInFrames={30} fps={30} width={1080} height={1920} />

@@ -1,0 +1,56 @@
+{
+ "id": "ppr-cierre",
+ "voz": "ElevenLabs · José (Deep Narrator) · eleven_v4",
+ "velocidad": 1.0,
+ "estructura": "Cuenta en vivo (70,000 × 12 → 10 % → × 30 % = 25,200), producto PPR con cierre de año",
+ "musica_desde": 1,
+ "sin_whoosh": [],
+ "bloques": [
+  {
+   "t": "Este año pagaste ISR. Una parte puede volver a ti.",
+   "c": "Este año | pagaste ISR. | Una parte | puede volver a ti.",
+   "p": 0.3
+  },
+  {
+   "t": "La cuenta se hace con un Plan Personal para el Retiro.",
+   "c": "La cuenta | se hace | con un Plan | Personal | para el Retiro.",
+   "p": 0.3
+  },
+  {
+   "t": "Ganas setenta mil al mes: ochocientos cuarenta mil al año.",
+   "c": "Ganas | setenta mil | al mes: | ochocientos | cuarenta mil | al año.",
+   "p": 0.25
+  },
+  {
+   "t": "Puedes deducir hasta el diez por ciento: ochenta y cuatro mil pesos.",
+   "c": "Puedes deducir | hasta el diez | por ciento: | ochenta y cuatro | mil pesos.",
+   "p": 0.25
+  },
+  {
+   "t": "Con tu tasa del treinta por ciento, pagas veinticinco mil doscientos pesos menos de ISR.",
+   "c": "Con tu tasa | del treinta | por ciento, | pagas | veinticinco mil | doscientos pesos | menos de ISR.",
+   "p": 0.35
+  },
+  {
+   "t": "Y ese dinero no se queda quieto: en Actinver se invierte en fondos, según tu perfil, y tú decides cuánto aportas.",
+   "c": "Y ese dinero | no se queda | quieto: | en Actinver | se invierte | en fondos, | según tu perfil, | y tú decides | cuánto aportas.",
+   "p": 0.3
+  },
+  {
+   "t": "Si lo dejas hasta los sesenta y cinco, al retirarlo queda libre de ISR, dentro de los límites de ley. Antes, sí paga.",
+   "c": "Si lo dejas | hasta los | sesenta y cinco, | al retirarlo | queda libre | de ISR, | dentro de | los límites | de ley. | Antes, | sí paga.",
+   "p": 0.3
+  },
+  {
+   "t": "Y lo más importante: para que cuente este año, la aportación tiene que entrar antes del treinta y uno de diciembre.",
+   "c": "Y lo más | importante: | para que cuente | este año, | la aportación | tiene que entrar | antes del | treinta y uno | de diciembre.",
+   "p": 0.3
+  },
+  {
+   "t": "Escríbeme y hacemos tu cuenta.",
+   "c": "Escríbeme | y hacemos | tu cuenta.",
+   "p": 0
+  }
+ ],
+ "sfx": []
+}
