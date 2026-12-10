@@ -136,5 +136,5 @@ Video v1 (12 nov): `guiones/videos-producidos/outlook.md`. Programar por Buffer 
 
 | Fecha | Tipo | Tema | Puntaje | Veredicto |
 |---|---|---|---|---|
-| 2026-12-10 | R (pasada mañana) | CPI EE.UU. nov −0.1 % mes / 3.7 % año · puente inflación MX 3.88 % (`cpi-eeuu-10dic`) | 75 | APROBADA · pendiente de programar 15:00 (cola Buffer 10/10; reintento 12:08) |
+| 2026-12-10 | R (pasada mañana) | CPI EE.UU. nov −0.1 % mes / 3.7 % año · puente inflación MX 3.88 % (`cpi-eeuu-10dic`) | 75 | APROBADA · PROGRAMADO 15:00 (Buffer 6b1aeae1893872aee38f493d) |
 | 2026-12-10 | R | S&P ratifica calificación de México (GBM) | ~45 | SUGERENCIA |

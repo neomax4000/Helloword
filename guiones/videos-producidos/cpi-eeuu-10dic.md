@@ -1,5 +1,5 @@
 # Noticia · 10 dic 2026 · Precios en EE.UU.: ¿de verdad bajaron? (R)
-Estado: APROBADA (75) · pendiente de programar para el 10 dic 15:00 CDMX (cola de Buffer llena). Asset Buffer 6b1aab7d62cd2d09ef22ec5a · `publicar-temp/v/cpi-eeuu-10dic.mp4` · Portada `capturas/cpi_eeuu_10dic_portada.png`.
+Estado: PROGRAMADO (75) · Buffer 10 dic 15:00 CDMX, post 6b1aeae1893872aee38f493d. Asset 6b1aab7d62cd2d09ef22ec5a · `publicar-temp/v/cpi-eeuu-10dic.mp4` · Portada `capturas/cpi_eeuu_10dic_portada.png`.
 Código `kit/app/src/cpi-eeuu-10dic.tsx` (`CPIEEUU` / `CPICover`) · Guion `kit/scripts/pro/guiones/cpi-eeuu-10dic.json` · Voz 3, 1.03 · 37.4 s · −14 LUFS, pico −2.5 dBTP.
 Estructura: cronología (7).
 
