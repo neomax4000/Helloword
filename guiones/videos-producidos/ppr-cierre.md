@@ -27,3 +27,9 @@ Pregunta escrita: «¿Cuánto aportarías antes del 31? 👇».
 No se menciona monto de apertura (dos datos distintos sin confirmar: $10,000 y $20,000). No se usan «rendimientos exentos» ni «sin cobro de ISR» del material viejo.
 Legal en pantalla: leyenda fiscal propia + aviso de fondos literal (Folleto) + «Consulta términos y condiciones de los productos en actinver.com».
 Por vigilar (Cumplimiento): logo Actinver, aviso fiscal, ejemplo con tasa del 30 %.
+
+## Versión final (10 dic, tarde)
+- Audio: MP3 de la toma 1 que mandó Brandon; Whisper confirma el texto (dice «Actimber» solo en la transcripción). Mezcla −14 LUFS, pico −1.29 dBTP. Video 54 s (46 s de voz + 8 s de pantalla legal).
+- Pedido de Brandon: QR y liga a su simulador PPR en Netlify (`https://rococo-raindrop-9e44d2.netlify.app`, «Simulador · Plan Personal de Retiro, by Brandon Ramírez»). QR en la escena final («Escanéalo y simula tu PPR») y en la pantalla legal; verificado con pyzbar sobre el MP4.
+- El simulador proyecta con tasas supuestas (conservadora 6.5 %, moderada 8 %, agresiva 10 %); por eso la leyenda fiscal agrega «Simulador ilustrativo: los rendimientos que muestra son supuestos, no están garantizados y pueden variar».
+- Portada: `capturas/ppr_cierre_portada.png`.

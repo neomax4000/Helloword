@@ -7,7 +7,7 @@ import {ACTINVER, Backdrop, Brand, Captions, Card, Chip, FONT, FPS, Frame, Grain
 const words = data.words as Wd[];
 const blocks = data.blocks as {s: number; e: number}[];
 export const PPR_VOZ = blocks[blocks.length - 1].e + 0.35;
-const LEGAL_S = 7;
+const LEGAL_S = 8;
 export const PPR_TOTAL = PPR_VOZ + LEGAL_S;
 const T = (i: number) => words[i].s;
 const A = blocks.map((b, i) => (i === 0 ? 0 : b.s - 0.12));
@@ -295,26 +295,42 @@ const S8: React.FC = () => (
   </Scene>
 );
 
-/* ---------------- S9: cierre ---------------- */
+/* ---------------- S9: cierre + QR del simulador ---------------- */
+const SIM = 'rococo-raindrop-9e44d2.netlify.app';
+const QrCard: React.FC<{size: number; label?: boolean}> = ({size, label = true}) => (
+  <div style={{display: 'flex', alignItems: 'center', gap: 34}}>
+    <div style={{background: P.paper, borderRadius: 30, padding: 14, boxShadow: '0 24px 50px rgba(0,0,0,0.45)'}}>
+      <Img src={staticFile('ppr-cierre/qr-simulador.png')} style={{width: size, height: size, display: 'block'}} />
+    </div>
+    {label && (
+      <div>
+        <div style={{...txt(30, 700, P.mute, 0.14)}}>ESCANÉALO Y</div>
+        <div style={{...txt(64, 800, P.white, -0.01), marginTop: 6}}>SIMULA</div>
+        <div style={{...txt(64, 800, OC, -0.01)}}>TU PPR</div>
+        <div style={{...txt(24, 600, P.mute, 0.02), marginTop: 12}}>{SIM}</div>
+      </div>
+    )}
+  </div>
+);
 const S9: React.FC = () => (
   <Scene a={A[8]} b={PPR_VOZ + 0.2} kind="up" out="none">
     {(lt, f) => {
-      const send = spr(f, T(125), 10, 220, 0.6);
+      const qr = spr(f, T(125) - 0.1, 11, 200, 0.6);
       const q = spr(f, T(127), 10, 200, 0.6);
       return (
         <>
-          <Rise at={A[8] + 0.05} dy={140} style={abs(80, 330, 920)}>
-            <Card style={{padding: '44px 54px', borderRadius: 54}}>
-              <div style={{...txt(32, 700, 'rgba(10,15,31,0.5)', 0.14)}}>MENSAJE A TU BANQUERO</div>
-              <div style={{...txt(96, 800, P.ink, -0.02), marginTop: 18}}>Escríbeme</div>
-              <div style={{...txt(52, 500, 'rgba(10,15,31,0.66)', 0), marginTop: 10}}>y hacemos tu cuenta</div>
+          <Rise at={A[8] + 0.05} dy={140} style={abs(80, 345, 920)}>
+            <Card style={{padding: '36px 50px', borderRadius: 50}}>
+              <div style={{...txt(30, 700, 'rgba(10,15,31,0.5)', 0.14)}}>MENSAJE A TU BANQUERO</div>
+              <div style={{...txt(92, 800, P.ink, -0.02), marginTop: 14}}>Escríbeme</div>
+              <div style={{...txt(50, 500, 'rgba(10,15,31,0.66)', 0), marginTop: 8}}>y hacemos tu cuenta</div>
             </Card>
           </Rise>
-          <div style={{position: 'absolute', right: 70, top: 760, opacity: cl(send * 2), transform: `scale(${lerp(0.6, 1, send)})`, transformOrigin: 'right center'}}>
-            <div style={{background: OC, borderRadius: '44px 44px 8px 44px', padding: '24px 40px', ...txt(48, 700, P.ink, 0)}}>Quiero hacer mi cuenta del PPR</div>
+          <div style={{...abs(80, 700), opacity: cl(qr * 2), transform: `scale(${lerp(0.7, 1, qr)})`, transformOrigin: 'left center'}}>
+            <QrCard size={300} />
           </div>
-          <div style={{...center(960), opacity: cl(q * 2), transform: `translateY(${(1 - q) * 40}px)`}}>
-            <div style={{...txt(48, 800, P.white, 0), background: 'rgba(255,255,255,0.12)', border: '2px solid rgba(255,255,255,0.25)', borderRadius: 30, padding: '20px 36px'}}>¿Cuánto aportarías antes del 31? 👇</div>
+          <div style={{...abs(80, 1100), opacity: cl(q * 2), transform: `translateY(${(1 - q) * 40}px)`}}>
+            <div style={{...txt(44, 800, P.white, 0), background: 'rgba(255,255,255,0.12)', border: '2px solid rgba(255,255,255,0.25)', borderRadius: 30, padding: '18px 34px'}}>¿Cuánto aportarías antes del 31? 👇</div>
           </div>
         </>
       );
@@ -325,7 +341,7 @@ const S9: React.FC = () => (
 const LEGAL =
   'El contenido es únicamente informativo, no constituye recomendación, consejo o sugerencia personalizada de algún producto y/o servicio que le sugieran la toma de decisiones de inversión, para lo que se necesita previamente verificar la congruencia entre el perfil del cliente y el perfil del producto financiero. Rendimientos pasados no garantizan rendimientos futuros. El valor de las acciones de Fondos de Inversión conlleva un riesgo de mercado incluyendo una posible minusvalía del capital invertido. Los fondos de inversión no están garantizados por Grupo Financiero Actinver S.A. de C.V, o por alguna entidad integrante del Grupo Financiero Actinver, ni por ninguna entidad gubernamental, ni por el IPAB y pueden tener minusvalías del capital invertido. Todos los Fondos de Actinver cuentan con Prospecto de Información al Público Inversionista y Documentos con Información Clave, los cuales se encuentran a su disposición en www.actinver.com/fondos.';
 const FISCAL =
-  'Beneficio fiscal sujeto a los requisitos y límites de la Ley del ISR (arts. 151, fracción V, y 93). Ejemplo hipotético: ingreso anual gravable de $840,000 sin otras deducciones, tarifa anual ISR 2026 (SAT, Anexo 8 RMF 2026); UMA 2026 de INEGI. Retirar antes de los 65 años (salvo invalidez o incapacidad) causa ISR. Consulta tu situación con tu asesor fiscal.';
+  'Simulador ilustrativo: los rendimientos que muestra son supuestos, no están garantizados y pueden variar. Beneficio fiscal sujeto a los requisitos y límites de la Ley del ISR (arts. 151, fracción V, y 93). Ejemplo hipotético: ingreso anual gravable de $840,000 sin otras deducciones, tarifa anual ISR 2026 (SAT, Anexo 8 RMF 2026); UMA 2026 de INEGI. Retirar antes de los 65 años (salvo invalidez o incapacidad) causa ISR. Consulta tu situación con tu asesor fiscal.';
 const End: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS;
@@ -334,14 +350,17 @@ const End: React.FC = () => {
   const p = easeIO((t - a) / 0.35);
   return (
     <AbsoluteFill style={{opacity: p, background: 'linear-gradient(170deg,#041E42,#020A1A)'}}>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', justifyContent: 'center'}}>
-        <Img src={staticFile('logo_blanco.png')} style={{height: 90}} />
+      <div style={{position: 'absolute', left: 80, top: 250}}>
+        <Img src={staticFile('logo_blanco.png')} style={{height: 70}} />
       </div>
-      <div style={{position: 'absolute', left: 90, right: 90, top: 390, ...txt(44, 600, OC, 0), whiteSpace: 'normal', textAlign: 'center', lineHeight: 1.25}}>
+      <div style={{...abs(80, 360)}}>
+        <QrCard size={250} />
+      </div>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 680, ...txt(36, 600, OC, 0), whiteSpace: 'normal', lineHeight: 1.25}}>
         Consulta términos y condiciones de los productos en actinver.com
       </div>
-      <div style={{position: 'absolute', left: 80, right: 80, top: 560, fontFamily: FONT, fontWeight: 600, fontSize: 28, lineHeight: 1.36, color: P.white, textAlign: 'justify'}}>{FISCAL}</div>
-      <div style={{position: 'absolute', left: 80, right: 80, top: 830, fontFamily: FONT, fontWeight: 400, fontSize: 27, lineHeight: 1.36, color: 'rgba(255,255,255,0.84)', textAlign: 'justify'}}>{LEGAL}</div>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 800, fontFamily: FONT, fontWeight: 600, fontSize: 25, lineHeight: 1.34, color: P.white, textAlign: 'justify'}}>{FISCAL}</div>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 1075, fontFamily: FONT, fontWeight: 400, fontSize: 24, lineHeight: 1.34, color: 'rgba(255,255,255,0.84)', textAlign: 'justify'}}>{LEGAL}</div>
     </AbsoluteFill>
   );
 };
