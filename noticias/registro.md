@@ -143,3 +143,4 @@ Video v1 (12 nov): `guiones/videos-producidos/outlook.md`. Programar por Buffer 
 | 2026-12-11 | R | Wall Street −2.9 % e IA · cierre de gobierno EE.UU. | 55 / 45 | registrados, sin producción |
 
 Seguimiento 11 dic: S14 Fed (9 dic) 138 vistas · 9.37 s · mediana de 10 anteriores 134 → FUNCIONÓ. Freno no activo. Prueba R vs P: sin cambio (fase de peso, P +10).
+| 2026-12-11 | R (pasada tarde) | Wall Street −2.9 % e IA (55) · cierre de gobierno EE.UU. (45); sin hechos nuevos verificables | 55 | NO_GO (ya hay APROBADA del día; la 2.ª requiere ≥ 65) |
