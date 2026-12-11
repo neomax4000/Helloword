@@ -1,0 +1,98 @@
+{
+ "id": "dolar-20-11dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje (3): Diego y sus mil dólares",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "El peso cerró en 20.01 por dólar el jueves 10 dic 2026 (datos de Banxico), primera vez desde abril de 2025",
+  "puntaje": 80
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "El jueves, el dólar pasó de veinte pesos.",
+   "c": "El jueves, | el dólar pasó | de veinte pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Cerró en veinte con un centavo, algo que no se veía desde abril del año pasado.",
+   "c": "Cerró en veinte | con un centavo, | algo que no se veía | desde abril | del año pasado.",
+   "p": 0.22
+  },
+  {
+   "t": "Diego se va de viaje con mil dólares en el presupuesto, y calcula veinte mil diez pesos.",
+   "c": "Diego se va de viaje | con mil dólares | en el presupuesto, | y calcula | veinte mil diez pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Pero en la ventanilla de Banamex, ese día, cada dólar costaba veinte con treinta y tres. Son trescientos veinte pesos más.",
+   "c": "Pero en la ventanilla | de Banamex, ese día, | cada dólar costaba | veinte con treinta y tres. | Son trescientos veinte | pesos más.",
+   "p": 0.24
+  },
+  {
+   "t": "El empujón vino de Estados Unidos: la Reserva Federal subió su tasa, y eso fortalece al dólar.",
+   "c": "El empujón vino | de Estados Unidos: | la Reserva Federal | subió su tasa, | y eso fortalece al dólar.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: si pagas algo en dólares, haz la cuenta con el precio de ventanilla. Si te mandan dólares, cada uno te rinde más pesos.",
+   "c": "Para tu dinero: | si pagas algo en dólares, | haz la cuenta | con el precio de ventanilla. | Si te mandan dólares, | cada uno te rinde | más pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Y ojo: este viernes abrió más abajo, en diecinueve con noventa y uno. Cambia a cada rato.",
+   "c": "Y ojo: | este viernes | abrió más abajo, | en diecinueve | con noventa y uno. | Cambia a cada rato.",
+   "p": 0.22
+  },
+  {
+   "t": "Haz tu cuenta con el precio de hoy, porque",
+   "c": "Haz tu cuenta | con el precio de hoy, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 6,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 30,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 58,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 82,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 95,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 113,
+   "n": 6,
+   "paso": 0.1
+  }
+ ]
+}

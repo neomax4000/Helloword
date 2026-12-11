@@ -139,3 +139,7 @@ Video v1 (12 nov): `guiones/videos-producidos/outlook.md`. Programar por Buffer 
 | 2026-12-10 | R (pasada mañana) | CPI EE.UU. nov −0.1 % mes / 3.7 % año · puente inflación MX 3.88 % (`cpi-eeuu-10dic`) | 75 | APROBADA · PROGRAMADO 15:00 (Buffer 6b1aeae1893872aee38f493d) |
 | 2026-12-10 | R | S&P ratifica calificación de México (GBM) | ~45 | SUGERENCIA |
 | 2026-12-10 | R (pasada tarde) | Dudas sobre el dinero para la IA (Nscale, Nvidia) · cierre de gobierno EE.UU. · S&P México | 45 | SUGERENCIA (sin producción; cupo del día lleno) |
+| 2026-12-11 | R (pasada mañana) | El dólar cerró en 20.01 (`dolar-20-11dic`, caso con personaje) | 80 | APROBADA · PROGRAMADO 15:00 (Buffer 6b1bf55bc493c6a0e723c522) |
+| 2026-12-11 | R | Wall Street −2.9 % e IA · cierre de gobierno EE.UU. | 55 / 45 | registrados, sin producción |
+
+Seguimiento 11 dic: S14 Fed (9 dic) 138 vistas · 9.37 s · mediana de 10 anteriores 134 → FUNCIONÓ. Freno no activo. Prueba R vs P: sin cambio (fase de peso, P +10).
