@@ -35,3 +35,5 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 - 2026-12-10 (pasada 12:47): FALLA (PROVENANCE_REQUIRED) web-fetch Trends MX/US y Yahoo latest-news; LEE Gmail GBM The Morning y Espresso Matutino; WebSearch solo títulos.
 
 - 2026-12-11: LEE (web-fetch) La Jornada, Infobae, Nación321, Publimetro, Heraldo USA, BLS RSS, SEC RSS, Fed RSS, Trends US. Atrasados: Trends MX (copia del 27 oct) y Yahoo latest-news (17 oct). FALLA: Heraldo de México, El Financiero (PROVENANCE_REQUIRED), Investing MX (límite del servicio).
+
+- 2026-12-14 LEE: https://www.bls.gov/schedule/news_release/ppi.htm y /schedule/ (hora del PPI). FALLA: blsmon1.bls.gov (ROBOTS_UNREACHABLE). Páginas de Trading Economics mezclan años (verificar fecha). financecalendar.com: consenso detrás de muro de pago.
