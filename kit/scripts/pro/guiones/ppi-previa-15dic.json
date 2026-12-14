@@ -1,0 +1,87 @@
+{
+ "id": "ppi-previa-15dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (5): mes pasado vs lo que esperan los analistas, sin pronóstico",
+ "noticia": {
+  "tipo": "P",
+  "hecho": "PPI de EE.UU. de noviembre (BLS, mar 15 dic 2026, 8:30 ET = 7:30 CDMX)",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mañana a las siete treinta, precios de fábrica.",
+   "c": "Mañana a las | siete treinta, | precios de fábrica.",
+   "p": 0.22
+  },
+  {
+   "t": "Es lo que cuesta producir en Estados Unidos, antes de llegar a la tienda.",
+   "c": "Es lo que cuesta | producir en Estados Unidos, | antes de llegar | a la tienda.",
+   "p": 0.22
+  },
+  {
+   "t": "El mes pasado subió cero punto tres por ciento. En un año, seis punto cinco.",
+   "c": "El mes pasado | subió cero punto tres | por ciento. | En un año, | seis punto cinco.",
+   "p": 0.22
+  },
+  {
+   "t": "Para este mes, los analistas esperan una baja: menos cero punto dos por ciento.",
+   "c": "Para este mes, | los analistas esperan | una baja: | menos cero punto dos | por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "Otros esperan cero. Nadie lo sabe hasta mañana.",
+   "c": "Otros esperan cero. | Nadie lo sabe | hasta mañana.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: lo que cuesta producir allá puede llegar después a los precios de acá. Y el dólar puede moverse ese mismo día.",
+   "c": "Para tu dinero: | lo que cuesta producir allá | puede llegar después | a los precios de acá. | Y el dólar | puede moverse | ese mismo día.",
+   "p": 0.22
+  },
+  {
+   "t": "Así que mañana a las siete treinta, mira qué número sale:",
+   "c": "Así que mañana | a las siete treinta, | mira qué número sale:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 45,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 53,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 75,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 90,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}

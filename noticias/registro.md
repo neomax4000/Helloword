@@ -149,3 +149,4 @@ Seguimiento 11 dic: S14 Fed (9 dic) 138 vistas · 9.37 s · mediana de 10 anteri
 | 2026-12-13 | R (pasada mañana) | Cierre de gobierno EE.UU. (~40, sin desenlace verificado) · Wall Street vie 11 (~35) · previa Banxico 17 dic (muy lejos) | ~40 | NO_GO / SUGERENCIA, sin producción |
 | 2026-12-13 | R (pasada tarde) | Cierre de gobierno EE.UU. (~40) · Wall Street/peso ya cubiertos (~35); sin hecho nuevo verificable en domingo | 40 | NO_GO |
 | 2026-12-14 | R (pasada mañana) | Wall Street 2.ª semana a la baja (S&P −3.2 %, Dow −3.5 %, Nasdaq −2.5 %) · previa PPI EE.UU. 15 dic 7:30 CDMX (sin consenso aún) · Nvidia/IA | ~50 / ~48 / ~45 | SUGERENCIA, sin producción (reintentar PPI en pasada tarde si aparece consenso) |
+| 2026-12-14 | P (pasada tarde, hueco 19:00) | Previa PPI EE.UU. nov, mar 15 dic 7:30 CDMX (`ppi-previa-15dic`, duelo A vs B) | n/a | PROGRAMADO 19:00 (Buffer 6b203cf084fad2b889a399eb) |
