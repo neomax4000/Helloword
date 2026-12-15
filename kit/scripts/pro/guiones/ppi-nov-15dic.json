@@ -1,0 +1,93 @@
+{
+ "id": "ppi-nov-15dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (2): el titular dice baja, el detalle dice otra cosa",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "PPI de EE.UU. de noviembre: -0.1 % mensual, 5.7 % anual, núcleo +0.4 % vs 0.2 % esperado (BLS, mar 15 dic 2026, 8:30 ET = 7:30 CDMX)",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Precios de fábrica bajaron. El núcleo, no.",
+   "c": "Precios de fábrica | bajaron. | El núcleo, no.",
+   "p": 0.22
+  },
+  {
+   "t": "Hoy a las siete treinta, la Oficina de Estadísticas Laborales de Estados Unidos publicó el dato de noviembre.",
+   "c": "Hoy a las siete treinta, | la Oficina de | Estadísticas Laborales | de Estados Unidos | publicó el dato | de noviembre.",
+   "p": 0.22
+  },
+  {
+   "t": "El titular: bajó cero punto uno por ciento en el mes.",
+   "c": "El titular: | bajó cero punto uno | por ciento en el mes.",
+   "p": 0.22
+  },
+  {
+   "t": "El detalle: el núcleo, sin alimentos, energía ni comercio, subió cero punto cuatro. Esperaban cero punto dos.",
+   "c": "El detalle: | el núcleo, sin alimentos, | energía ni comercio, | subió cero punto cuatro. | Esperaban | cero punto dos.",
+   "p": 0.22
+  },
+  {
+   "t": "En un año, cinco punto siete por ciento. Menos de lo que esperaban.",
+   "c": "En un año, | cinco punto siete | por ciento. | Menos de lo | que esperaban.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: si producir allá sigue caro, puede llegar después a los precios de acá. Y el dólar puede moverse.",
+   "c": "Para tu dinero: | si producir allá | sigue caro, | puede llegar después | a los precios de acá. | Y el dólar | puede moverse.",
+   "p": 0.22
+  },
+  {
+   "t": "Por eso no te quedes solo con el titular:",
+   "c": "Por eso no te quedes | solo con el titular:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 5,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 48,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 58,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 66,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 84,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
