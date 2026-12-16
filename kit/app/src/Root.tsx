@@ -42,6 +42,7 @@ import {CPIMain, CPICover, CPI_TOTAL} from './cpi-eeuu-10dic';
 import {PPIMain, PPICover, PPI_TOTAL} from './ppi-previa-15dic';
 import {PPINMain, PPINCover, PPIN_TOTAL} from './ppi-nov-15dic';
 import {Dolar20Main, Dolar20Cover, DOLAR20_TOTAL} from './dolar-20-11dic';
+import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
 import {AhorroDiezMain, AhorroDiezCover, AHORRO_TOTAL} from './ahorro-diez';
@@ -941,6 +942,8 @@ export const Root: React.FC = () => (
     <Composition id="S13Cover" component={S13Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Ventas16" component={VentasMain} durationInFrames={Math.round(VENTAS_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Ventas16Cover" component={VentasCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Dolar20" component={Dolar20Main} durationInFrames={Math.round(DOLAR20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Dolar20Cover" component={Dolar20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CPIEEUU" component={CPIMain} durationInFrames={Math.round(CPI_TOTAL * 30)} fps={30} width={1080} height={1920} />

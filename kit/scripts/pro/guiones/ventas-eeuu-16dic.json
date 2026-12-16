@@ -1,0 +1,99 @@
+{
+ "id": "ventas-eeuu-16dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (5): gasolineras vs el resto del gasto",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Ventas minoristas de EE.UU. de noviembre: 0.0 % mensual; gasolineras -5.3 %; sin autos, gasolina, materiales ni restaurantes +0.7 % vs 0.4 % esperado (Census vía Reuters, mié 16 dic 2026, 7:30 CDMX)",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "En Estados Unidos, las ventas quedaron en cero.",
+   "c": "En Estados Unidos, | las ventas | quedaron en cero.",
+   "p": 0.22
+  },
+  {
+   "t": "Cero por ciento en noviembre, según Reuters. Pero hay dos historias.",
+   "c": "Cero por ciento | en noviembre, | según Reuters. | Pero hay | dos historias.",
+   "p": 0.22
+  },
+  {
+   "t": "De un lado, las gasolineras: vendieron cinco punto tres por ciento menos, con la gasolina más barata.",
+   "c": "De un lado, | las gasolineras: | vendieron cinco punto tres | por ciento menos, | con la gasolina | más barata.",
+   "p": 0.22
+  },
+  {
+   "t": "Del otro, sin gasolina, autos, materiales ni restaurantes, las ventas subieron cero punto siete. Esperaban cero punto cuatro.",
+   "c": "Del otro, | sin gasolina, autos, | materiales ni restaurantes, | las ventas subieron | cero punto siete. | Esperaban | cero punto cuatro.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: allá está el principal comprador de México. Si siguen comprando, ayuda a lo que les vendemos.",
+   "c": "Para tu dinero: | allá está el principal | comprador de México. | Si siguen comprando, | ayuda a lo que | les vendemos.",
+   "p": 0.22
+  },
+  {
+   "t": "Pero también puede sostener las tasas altas y mover el dólar. Y mañana Banxico decide la suya.",
+   "c": "Pero también puede | sostener las tasas altas | y mover el dólar. | Y mañana Banxico | decide la suya.",
+   "p": 0.22
+  },
+  {
+   "t": "No creas que dejaron de comprar solo porque,",
+   "c": "No creas que | dejaron de comprar | solo porque,",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 7,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 15,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 47,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 51,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 57,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 85,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}

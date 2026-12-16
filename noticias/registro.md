@@ -156,3 +156,4 @@ Seguimiento 11 dic: S14 Fed (9 dic) 138 vistas · 9.37 s · mediana de 10 anteri
 Seguimiento 16 dic (Buffer, lectura 00:46 CDMX; mediana de 10 anteriores): CPI 10 dic 150 vistas · 15.38 s · mediana ≈ 120–130 (con 9 videos previos leídos) → FUNCIONÓ. Dólar 20 (11 dic) 156 · 11.20 s · 140 → FUNCIONÓ. Previa PPI (14 dic) 84 · 6.06 s · 144 → NO FUNCIONÓ. PPI (15 dic) aún sin 24 h. Freno no activo.
 
 | 2026-12-16 | R/P (pasada mañana) | Ventas minoristas EE.UU. nov (7:30 CDMX, pendiente) · previa Banxico 17 dic · Wall Street −1.30 % 15 dic | ~65 / ~75 / ~55 | En espera: producir en pasada tarde para las 19:00 |
+| 2026-12-16 | R (pasada tarde, hueco 19:00) | Ventas minoristas EE.UU. nov: total 0.0 %, consumo base +0.7 % vs 0.4 % esperado, gasolineras −5.3 % (`ventas-eeuu-16dic`, duelo A vs B) | ~65 | PROGRAMADO 19:00 (Buffer 6b22dec9e64d65e1b9ad2615) |
