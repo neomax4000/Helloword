@@ -152,3 +152,7 @@ Seguimiento 11 dic: S14 Fed (9 dic) 138 vistas · 9.37 s · mediana de 10 anteri
 | 2026-12-14 | P (pasada tarde, hueco 19:00) | Previa PPI EE.UU. nov, mar 15 dic 7:30 CDMX (`ppi-previa-15dic`, duelo A vs B) | n/a | PROGRAMADO 19:00 (Buffer 6b203cf084fad2b889a399eb) |
 | 2026-12-15 | R (pasada mañana) | PPI EE.UU. nov (resultado pendiente 7:30 CDMX) · Wall Street −1.15 % 14 dic (S&P 6,984.58) · Oracle tras cierre | pend. / ~58 / ~50 | En espera: producir en pasada tarde para las 19:00 (plan diario) |
 | 2026-12-15 | R (pasada tarde, hueco 19:00) | PPI EE.UU. nov: titular −0.1 % vs núcleo +0.4 % (esperado 0.2 %) · anual 5.7 % (`ppi-nov-15dic`, mito vs realidad) | n/a | PROGRAMADO 19:00 (Buffer; Buffer 6b218ebf354c4ab9172a342e) |
+
+Seguimiento 16 dic (Buffer, lectura 00:46 CDMX; mediana de 10 anteriores): CPI 10 dic 150 vistas · 15.38 s · mediana ≈ 120–130 (con 9 videos previos leídos) → FUNCIONÓ. Dólar 20 (11 dic) 156 · 11.20 s · 140 → FUNCIONÓ. Previa PPI (14 dic) 84 · 6.06 s · 144 → NO FUNCIONÓ. PPI (15 dic) aún sin 24 h. Freno no activo.
+
+| 2026-12-16 | R/P (pasada mañana) | Ventas minoristas EE.UU. nov (7:30 CDMX, pendiente) · previa Banxico 17 dic · Wall Street −1.30 % 15 dic | ~65 / ~75 / ~55 | En espera: producir en pasada tarde para las 19:00 |
