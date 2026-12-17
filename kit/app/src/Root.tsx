@@ -1,3 +1,4 @@
+import {CamCierre, CamCierreCover, CAM_TOTAL} from './cam-cierre';
 import {VacPieza, VacPortada, VacCard, VacIntro, VacFinal, VAC_IDS, vacDur} from './vac-todo';
 import VACSPEC from './vac-todo-specs.json';
 import {Carrusel1, Carrusel2, Carrusel3, CarruselCover} from './carrusel';
@@ -1047,5 +1048,7 @@ export const Root: React.FC = () => (
     <Composition id="VacIntro" component={VacIntro} durationInFrames={150} fps={30} width={1920} height={1080} />
     <Composition id="VacFinal" component={VacFinal} durationInFrames={240} fps={30} width={1920} height={1080} />
     <Composition id="VacPortadaH" component={VacPortada as any} defaultProps={{id: 'vac-todo-02', o: 'h'}} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="CamCierre" component={CamCierre as any} durationInFrames={Math.round(CAM_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="CamCierreCover" component={CamCierreCover} durationInFrames={30} fps={30} width={1080} height={1920} />
   </>
 );
