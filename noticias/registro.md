@@ -157,3 +157,6 @@ Seguimiento 16 dic (Buffer, lectura 00:46 CDMX; mediana de 10 anteriores): CPI 1
 
 | 2026-12-16 | R/P (pasada mañana) | Ventas minoristas EE.UU. nov (7:30 CDMX, pendiente) · previa Banxico 17 dic · Wall Street −1.30 % 15 dic | ~65 / ~75 / ~55 | En espera: producir en pasada tarde para las 19:00 |
 | 2026-12-16 | R (pasada tarde, hueco 19:00) | Ventas minoristas EE.UU. nov: total 0.0 %, consumo base +0.7 % vs 0.4 % esperado, gasolineras −5.3 % (`ventas-eeuu-16dic`, duelo A vs B) | ~65 | PROGRAMADO 19:00 (Buffer 6b22dec9e64d65e1b9ad2615) |
+
+Seguimiento 17 dic (Buffer, métricas de 16 dic ~20:13 CDMX): PPI 15 dic (`ppi-nov-15dic`) 108 vistas · 10.25 s · mediana de 10 anteriores 138 → PARCIAL. Ventas minoristas 16 dic aún sin 24 h (17 vistas a ~1 h). Freno no activo, pero van 2 noticias seguidas bajo la mediana (previa PPI 84 y PPI 108): si ventas también queda abajo a las 24 h, se activa.
+| 2026-12-17 | R/P (pasada mañana) | Banxico hoy 13:00 · Wall Street +1.17 % 16 dic (Micron–Apple) · EE.UU. cierra investigación 301 sin aranceles nuevos para México por ahora (14 dic) | ~75 / ~60 / ~55 | En espera: producir en pasada tarde con el resultado de Banxico (19:00) |
