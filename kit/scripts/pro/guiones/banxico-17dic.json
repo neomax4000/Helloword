@@ -1,0 +1,115 @@
+{
+ "id": "banxico-17dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje (3): Paola y el crédito de su coche",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Banxico mantuvo su tasa en 6.25% (4-1; Heath votó por subir a 6.50%) y subió su previsión de inflación del 4T26 de 3.7% a 4.0% (jue 17 dic 2026, 13:00 CDMX; Excélsior y Bloomberg Línea)",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Banxico dejó la tasa quieta, y para largo.",
+   "c": "Banxico dejó | la tasa quieta, | y para largo.",
+   "p": 0.22
+  },
+  {
+   "t": "Hoy la mantuvo en seis punto veinticinco, y cree que conviene dejarla ahí un tiempo prolongado.",
+   "c": "Hoy la mantuvo | en seis punto veinticinco, | y cree que conviene | dejarla ahí | un tiempo prolongado.",
+   "p": 0.22
+  },
+  {
+   "t": "Paola esperaba que bajara para pedir el crédito de su coche.",
+   "c": "Paola esperaba | que bajara | para pedir el crédito | de su coche.",
+   "p": 0.22
+  },
+  {
+   "t": "Con este aviso, no conviene dar por hecho que bajará pronto.",
+   "c": "Con este aviso, | no conviene | dar por hecho | que bajará pronto.",
+   "p": 0.22
+  },
+  {
+   "t": "Y no fue parejo: cuatro votaron por dejarla, y uno quería subirla.",
+   "c": "Y no fue parejo: | cuatro votaron | por dejarla, | y uno quería subirla.",
+   "p": 0.22
+  },
+  {
+   "t": "Además, Banxico ahora espera cuatro por ciento de inflación en este trimestre. Antes decía tres punto siete.",
+   "c": "Además, Banxico | ahora espera | cuatro por ciento | de inflación | en este trimestre. | Antes decía | tres punto siete.",
+   "p": 0.22
+  },
+  {
+   "t": "Para el dinero de Paola, y el tuyo: compara el costo total del crédito, no solo la mensualidad.",
+   "c": "Para el dinero | de Paola, | y el tuyo: | compara el costo total | del crédito, | no solo la mensualidad.",
+   "p": 0.22
+  },
+  {
+   "t": "Y si tienes ahorros, revisa si le siguen el paso a los precios.",
+   "c": "Y si tienes ahorros, | revisa si le siguen | el paso | a los precios.",
+   "p": 0.22
+  },
+  {
+   "t": "Paola ya no cuenta con una baja, porque",
+   "c": "Paola ya no cuenta | con una baja, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 12,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 38,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 50,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 55,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 62,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 83,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 97,
+   "dt": -0.05,
+   "db": -17
+  }
+ ]
+}

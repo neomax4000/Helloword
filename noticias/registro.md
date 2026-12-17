@@ -160,3 +160,4 @@ Seguimiento 16 dic (Buffer, lectura 00:46 CDMX; mediana de 10 anteriores): CPI 1
 
 Seguimiento 17 dic (Buffer, métricas de 16 dic ~20:13 CDMX): PPI 15 dic (`ppi-nov-15dic`) 108 vistas · 10.25 s · mediana de 10 anteriores 138 → PARCIAL. Ventas minoristas 16 dic aún sin 24 h (17 vistas a ~1 h). Freno no activo, pero van 2 noticias seguidas bajo la mediana (previa PPI 84 y PPI 108): si ventas también queda abajo a las 24 h, se activa.
 | 2026-12-17 | R/P (pasada mañana) | Banxico hoy 13:00 · Wall Street +1.17 % 16 dic (Micron–Apple) · EE.UU. cierra investigación 301 sin aranceles nuevos para México por ahora (14 dic) | ~75 / ~60 / ~55 | En espera: producir en pasada tarde con el resultado de Banxico (19:00) |
+| 2026-12-17 | R (pasada tarde, hueco 19:00) | Banxico deja la tasa en 6.25 % (4–1), previsión 4T26 de 3.7 a 4.0 % (`banxico-17dic`, caso con personaje) | 90 | PROGRAMADO 19:00 (Buffer 6b243852caecfb6710ae80c0) |
