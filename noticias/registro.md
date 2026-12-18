@@ -166,4 +166,4 @@ Seguimiento 18 dic (Buffer, lectura 00:46 CDMX): Ventas EE.UU. 16 dic (`ventas-e
 
 | 2026-12-18 | R/P (pasada mañana) | Micron/Wall Street 17 dic (cifras sin leer) · agenda 21–24 dic (PIB 3T y PCE nov, mié 23 dic 7:30 CDMX) · peso ~19.9 | ~60 / ~55 / ~45 | En espera: producir en pasada tarde para las 19:00 |
 
-| 2026-12-18 | AGENDA (pasada tarde, hueco 19:00) | Mié 23 dic 7:30 CDMX: PIB 3T 3.ª estimación y ingreso/gasto personal nov (BEA) (`agenda-23dic`, mito vs realidad) | n/a | PRODUCIDO · publicación 19:00 (ver Buffer) |
+| 2026-12-18 | AGENDA (pasada tarde, hueco 19:00) | Mié 23 dic 7:30 CDMX: PIB 3T 3.ª estimación y ingreso/gasto personal nov (BEA) (`agenda-23dic`, mito vs realidad) | n/a | PROGRAMADO 19:00 (Buffer 6b2583796fd6c774bcc2b039) |
