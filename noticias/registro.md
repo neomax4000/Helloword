@@ -165,3 +165,5 @@ Seguimiento 17 dic (Buffer, métricas de 16 dic ~20:13 CDMX): PPI 15 dic (`ppi-n
 Seguimiento 18 dic (Buffer, lectura 00:46 CDMX): Ventas EE.UU. 16 dic (`ventas-eeuu-16dic`) 129 vistas · 11.29 s · mediana ≈138 → PARCIAL. PPI 15 dic actualizado 169 vistas · 9.92 s → FUNCIONÓ. Banxico 17 dic sin 24 h. Freno no activo.
 
 | 2026-12-18 | R/P (pasada mañana) | Micron/Wall Street 17 dic (cifras sin leer) · agenda 21–24 dic (PIB 3T y PCE nov, mié 23 dic 7:30 CDMX) · peso ~19.9 | ~60 / ~55 / ~45 | En espera: producir en pasada tarde para las 19:00 |
+
+| 2026-12-18 | AGENDA (pasada tarde, hueco 19:00) | Mié 23 dic 7:30 CDMX: PIB 3T 3.ª estimación y ingreso/gasto personal nov (BEA) (`agenda-23dic`, mito vs realidad) | n/a | PRODUCIDO · publicación 19:00 (ver Buffer) |

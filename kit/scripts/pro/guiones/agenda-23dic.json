@@ -1,0 +1,87 @@
+{
+ "id": "agenda-23dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (2): «en Navidad el dinero descansa» vs dos datos oficiales de EE.UU. el 23 dic",
+ "noticia": {
+  "tipo": "AGENDA",
+  "hecho": "BEA: miércoles 23 dic 2026 8:30 ET (7:30 CDMX): PIB 3T tercera estimación y Personal Income and Outlays nov (bea.gov/news/schedule). BLS: sin publicaciones 21–24 dic.",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "El miércoles, Estados Unidos publica dos datos.",
+   "c": "El miércoles, | Estados Unidos | publica | dos datos.",
+   "p": 0.22
+  },
+  {
+   "t": "Dicen que en Navidad el dinero descansa. Es falso: el veintitrés, a las siete y media, llegan dos cifras oficiales.",
+   "c": "Dicen que en Navidad | el dinero descansa. | Es falso: | el veintitrés, | a las siete y media, | llegan dos | cifras oficiales.",
+   "p": 0.22
+  },
+  {
+   "t": "Uno: el crecimiento de su economía en el tercer trimestre, tercera estimación.",
+   "c": "Uno: | el crecimiento | de su economía | en el tercer trimestre, | tercera estimación.",
+   "p": 0.22
+  },
+  {
+   "t": "Dos: ingreso y gasto personal de noviembre. Lo que ganaron y lo que gastaron los estadounidenses.",
+   "c": "Dos: | ingreso y gasto | personal de noviembre. | Lo que ganaron | y lo que gastaron | los estadounidenses.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: allá está el principal comprador de México. Lo que gasten puede mover las tasas y el dólar.",
+   "c": "Para tu dinero: | allá está el principal | comprador de México. | Lo que gasten | puede mover | las tasas y el dólar.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos qué dirán. Lo oficial es la fecha: miércoles veintitrés, siete y media de la mañana, hora de México.",
+   "c": "No sabemos | qué dirán. | Lo oficial es la fecha: | miércoles veintitrés, | siete y media de la mañana, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "No creas que en Navidad el dinero descansa, porque",
+   "c": "No creas que | en Navidad | el dinero descansa, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 15,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 27,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 39,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 55,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 84,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
