@@ -44,6 +44,7 @@ import {CPIMain, CPICover, CPI_TOTAL} from './cpi-eeuu-10dic';
 import {PPIMain, PPICover, PPI_TOTAL} from './ppi-previa-15dic';
 import {PPINMain, PPINCover, PPIN_TOTAL} from './ppi-nov-15dic';
 import {Dolar20Main, Dolar20Cover, DOLAR20_TOTAL} from './dolar-20-11dic';
+import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
 import {Banxico17Main, Banxico17Cover, BANXICO17_TOTAL} from './banxico-17dic';
@@ -956,6 +957,8 @@ export const Root: React.FC = () => (
     <Composition id="Agenda23Cover" component={Agenda23Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Dolar20" component={Dolar20Main} durationInFrames={Math.round(DOLAR20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Dolar20Cover" component={Dolar20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="PesoSem" component={PesoSemMain} durationInFrames={Math.round(PESOSEM_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="PesoSemCover" component={PesoSemCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CPIEEUU" component={CPIMain} durationInFrames={Math.round(CPI_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="CPICover" component={CPICover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PPIPrevia" component={PPIMain} durationInFrames={Math.round(PPI_TOTAL * 30)} fps={30} width={1080} height={1920} />

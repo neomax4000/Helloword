@@ -1,0 +1,122 @@
+{
+ "id": "peso-semana-19dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (4): mil dólares, antes y ahora",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "El peso cerró el viernes 18 dic 2026 en 20.1365 por dólar (Banxico), −0.97 % en el día y −1.39 % en la semana (19.8611 el 11 dic)",
+  "puntaje": 70
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mil dólares costaron doscientos ochenta pesos más en una semana.",
+   "c": "Mil dólares costaron | doscientos ochenta | pesos más | en una semana.",
+   "p": 0.22
+  },
+  {
+   "t": "El viernes pasado, cada dólar valía diecinueve con ochenta y seis. Mil dólares eran diecinueve mil ochocientos sesenta pesos.",
+   "c": "El viernes pasado, | cada dólar valía | diecinueve con ochenta y seis. | Mil dólares eran | diecinueve mil | ochocientos sesenta pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Este viernes cerró en veinte con catorce. Los mismos mil dólares ya son veinte mil ciento cuarenta pesos.",
+   "c": "Este viernes | cerró en veinte | con catorce. | Los mismos mil dólares | ya son veinte mil | ciento cuarenta pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "En la semana, el peso perdió uno punto cuatro por ciento frente al dólar, según datos de Banxico.",
+   "c": "En la semana, | el peso perdió | uno punto cuatro por ciento | frente al dólar, | según datos de Banxico.",
+   "p": 0.22
+  },
+  {
+   "t": "Analistas lo atribuyen a un dólar más fuerte en el mundo y a menos apetito por el riesgo.",
+   "c": "Analistas lo atribuyen | a un dólar más fuerte | en el mundo | y a menos apetito | por el riesgo.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: si pagas en dólares, haz la cuenta con el precio de ventanilla, que es más alto. Si te mandan dólares, cada uno rinde más pesos.",
+   "c": "Para tu dinero: | si pagas en dólares, | haz la cuenta | con el precio de ventanilla, | que es más alto. | Si te mandan dólares, | cada uno rinde | más pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Y el precio cambia a cada rato.",
+   "c": "Y el precio | cambia | a cada rato.",
+   "p": 0.22
+  },
+  {
+   "t": "Haz tu cuenta con el precio de hoy, porque",
+   "c": "Haz tu cuenta | con el precio de hoy, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 3,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "pop",
+   "palabra": 10,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 29,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 42,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 47,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 65,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 83,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 102,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 118,
+   "n": 6,
+   "paso": 0.1
+  }
+ ]
+}
