@@ -167,3 +167,7 @@ Seguimiento 18 dic (Buffer, lectura 00:46 CDMX): Ventas EE.UU. 16 dic (`ventas-e
 | 2026-12-18 | R/P (pasada mañana) | Micron/Wall Street 17 dic (cifras sin leer) · agenda 21–24 dic (PIB 3T y PCE nov, mié 23 dic 7:30 CDMX) · peso ~19.9 | ~60 / ~55 / ~45 | En espera: producir en pasada tarde para las 19:00 |
 
 | 2026-12-18 | AGENDA (pasada tarde, hueco 19:00) | Mié 23 dic 7:30 CDMX: PIB 3T 3.ª estimación y ingreso/gasto personal nov (BEA) (`agenda-23dic`, mito vs realidad) | n/a | PROGRAMADO 19:00 (Buffer 6b2583796fd6c774bcc2b039) |
+
+Seguimiento 19 dic (Buffer, lectura ~7:00 CDMX): Banxico 17 dic (`banxico-17dic`) 174 vistas · 13.73 s · mediana ≈ 120 → FUNCIONÓ. Ventas EE.UU. 16 dic final 131 vistas · 12.72 s · mediana ≈ 138 → PARCIAL (sin cambio). PPI 15 dic final 172 · 9.91 s → FUNCIONÓ. Agenda 23 dic (18 dic 19:00) sin 24 h. Freno no activo.
+
+| 2026-12-19 | R (pasada mañana) | Wall Street 17 dic + Micron (cifras de cierre con discrepancia; viernes sin leer) · peso en 20.00 (18 dic, intradía) · USTR Sección 301 México sin aranceles aún | ~55 / ~50 / ~45 | En espera: producir en pasada tarde para las 19:00 (necesita cierre del viernes verificado) |
