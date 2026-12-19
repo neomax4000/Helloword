@@ -1,0 +1,86 @@
+{
+ "id": "s15-aumento-inflacion",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (tu aumento de 3 % vs la inflación de noviembre, 3.88 %)",
+ "prueba": {
+  "id": "S15",
+  "estructura": "duelo A vs B",
+  "familia": "D inflación y costo de vida",
+  "noticia": "no",
+  "tema": "Tu aumento de 3 % vs inflación 3.88 %: ejemplo con sueldo de 10,000",
+  "duracion_objetivo": "25 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Un aumento de tres por ciento te deja ochenta y ocho pesos atrás.",
+   "c": "Un aumento de tres por ciento | te deja | ochenta y ocho pesos | atrás.",
+   "p": 0.22
+  },
+  {
+   "t": "Opción A, tu sueldo: diez mil pesos, con aumento de tres por ciento, ahora son diez mil trescientos.",
+   "c": "Opción A, tu sueldo: | diez mil pesos, | con aumento de tres por ciento, | ahora son | diez mil trescientos.",
+   "p": 0.2
+  },
+  {
+   "t": "Opción B, los precios: con inflación de tres punto ochenta y ocho por ciento, lo mismo cuesta diez mil trescientos ochenta y ocho.",
+   "c": "Opción B, los precios: | con inflación de | tres punto ochenta y ocho por ciento, | lo mismo cuesta | diez mil trescientos ochenta y ocho.",
+   "p": 0.2
+  },
+  {
+   "t": "Te faltan ochenta y ocho pesos.",
+   "c": "Te faltan | ochenta y ocho pesos.",
+   "p": 0.22
+  },
+  {
+   "t": "Gana la B mientras tu aumento sea menor que la inflación.",
+   "c": "Gana la B | mientras tu aumento | sea menor | que la inflación.",
+   "p": 0.22
+  },
+  {
+   "t": "Antes de celebrar tu aumento, recuerda que",
+   "c": "Antes de celebrar | tu aumento, | recuerda que",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 8,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "ding",
+   "palabra": 30,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 53,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 60,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 71,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}
