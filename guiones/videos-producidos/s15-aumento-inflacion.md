@@ -10,3 +10,4 @@
 Te suben el sueldo 3 %, pero los precios subieron 3.88 %. En un ejemplo de $10,000, te faltan $88. ¿Tu aumento le ganó a la inflación?
 Contenido educativo, no es recomendación de inversión. Ejemplo hipotético sin impuestos.
 Hashtags: #Inflación #FinanzasPersonales #EducaciónFinanciera #Sueldo #Ahorro
+- Programado: Buffer 6b2671634d1fecd24aa9b9cb · 19 dic 2026 12:00 (-06:00) · MP4 en publicar-temp v/s15-aumento-inflacion.mp4 (borrar tras publicarse)
