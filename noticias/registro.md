@@ -178,4 +178,4 @@ Seguimiento 20 dic (Buffer, lectura ~00:21 CDMX; mediana de noticias ≈ 130): A
 
 | 2026-12-20 | R (pasada mañana) | Wall Street vie 18 (S&P 7,301.33; 10 años 4.98 %; solo medios menores) · peso (ya cubierto) · aranceles 1 ene / 301 | ~55 / ~35 / ~40 | En espera: producir en pasada tarde para las 19:00 |
 
-| 2026-12-20 | AGENDA (pasada tarde, hueco 19:00) | Semana corta 21–25 dic: mié 23 7:30 CDMX PIB 3T e ingreso/gasto (BEA) · jue 24 cierre temprano · vie 25 cerrada · bolsa +3.3 % semana (`semana-corta-20dic`, duelo A vs B) | n/a | ver estado |
+| 2026-12-20 | AGENDA (pasada tarde, hueco 19:00) | Semana corta 21–25 dic: mié 23 7:30 CDMX PIB 3T e ingreso/gasto (BEA) · jue 24 cierre temprano · vie 25 cerrada · bolsa +3.3 % semana (`semana-corta-20dic`, duelo A vs B) | n/a | PROGRAMADO 19:00 (Buffer 6b28260ef2c012c1b7748b4c) |
