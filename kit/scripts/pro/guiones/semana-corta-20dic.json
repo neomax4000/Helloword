@@ -1,0 +1,87 @@
+{
+ "id": "semana-corta-20dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B: la semana que pasó (bolsa +3.3 %) vs la semana corta que viene (un día con datos)",
+ "noticia": {
+  "tipo": "AGENDA",
+  "hecho": "BEA: mié 23 dic 2026 8:30 ET (7:30 CDMX) PIB 3T tercera estimación e Ingreso y gasto personal nov (bea.gov/news/schedule, consultado 18 dic). Cierre vie 18 dic: S&P 500 7,301.33, +3.3 % semana (AP vía La Nación; Xinhua). Jue 24 dic cierre temprano y vie 25 cerrado (Newsquawk; Trading Economics).",
+  "puntaje": "n/a (hueco 19:00, domingo)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Semana corta: el miércoles salen los datos.",
+   "c": "Semana corta: | el miércoles | salen los datos.",
+   "p": 0.22
+  },
+  {
+   "t": "La semana que pasó: las acciones grandes de Estados Unidos subieron tres punto tres por ciento, según AP.",
+   "c": "La semana que pasó: | las acciones grandes | de Estados Unidos | subieron tres punto tres | por ciento, | según AP.",
+   "p": 0.22
+  },
+  {
+   "t": "La que viene: el miércoles, a las siete y media de la mañana, hora de México, Estados Unidos publica su crecimiento del tercer trimestre y el ingreso y gasto personal de noviembre.",
+   "c": "La que viene: | el miércoles, | a las siete y media | de la mañana, | hora de México, | Estados Unidos publica | su crecimiento | del tercer trimestre | y el ingreso y gasto | personal de noviembre.",
+   "p": 0.22
+  },
+  {
+   "t": "El jueves la bolsa de Nueva York cierra temprano, y el viernes no abre.",
+   "c": "El jueves | la bolsa de Nueva York | cierra temprano, | y el viernes | no abre.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: los datos de allá suelen mover el dólar y las tasas en México.",
+   "c": "Para tu dinero: | los datos de allá | suelen mover | el dólar | y las tasas en México.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos qué dirán. Lo oficial es la fecha: miércoles veintitrés, siete y media, hora de México.",
+   "c": "No sabemos | qué dirán. | Lo oficial es la fecha: | miércoles veintitrés, | siete y media, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "Una semana corta no es una semana vacía, porque",
+   "c": "Una semana corta | no es una semana vacía, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 7,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 57,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 71,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 96,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
