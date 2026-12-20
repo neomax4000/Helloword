@@ -1,0 +1,87 @@
+{
+ "id": "s16-reto-52",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (reto de 52 semanas: diez pesos más cada semana hasta 13,780)",
+ "prueba": {
+  "id": "S16",
+  "estructura": "cuenta en vivo",
+  "familia": "A ahorro y hábitos",
+  "noticia": "no",
+  "tema": "Reto de 52 semanas: empiezas con $10 y sumas $10 cada semana; al final del año tienes $13,780 (sin intereses)",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Trece mil setecientos ochenta pesos, empezando con diez.",
+   "c": "Trece mil | setecientos ochenta pesos, | empezando con diez.",
+   "p": 0.22
+  },
+  {
+   "t": "Semana uno: diez pesos. Semana dos: veinte. Semana tres: treinta.",
+   "c": "Semana uno: | diez pesos. | Semana dos: veinte. | Semana tres: treinta.",
+   "p": 0.2
+  },
+  {
+   "t": "Cada semana, diez más. La cincuenta y dos: quinientos veinte.",
+   "c": "Cada semana, | diez más. | La cincuenta y dos: | quinientos veinte.",
+   "p": 0.25
+  },
+  {
+   "t": "Todo junto: trece mil setecientos ochenta.",
+   "c": "Todo junto: | trece mil | setecientos ochenta.",
+   "p": 0.25
+  },
+  {
+   "t": "Lo que no se siente, se junta, porque",
+   "c": "Lo que no se siente, | se junta, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 10,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 14,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 17,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 26,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 33,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 36,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

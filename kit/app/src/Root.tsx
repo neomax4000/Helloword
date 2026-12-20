@@ -38,6 +38,7 @@ import {S15Main, S15Cover, S15_TOTAL} from './s15-aumento-inflacion';
 import {S11Main, S11Cover, S11_TOTAL} from './s11-buro-luis';
 import {S12Main, S12Cover, S12_TOTAL} from './s12-fed-duelo';
 import {S13Main, S13Cover, S13_TOTAL} from './s13-tiempo-dinero';
+import {S16Main, S16Cover, S16_TOTAL} from './s16-reto-52';
 import {S06Main, S06Cover, S06_TOTAL} from './s06-peso-mito';
 import {S14Main, S14Cover, S14_TOTAL} from './s14-fed-sube';
 import {CPIMain, CPICover, CPI_TOTAL} from './cpi-eeuu-10dic';
@@ -947,6 +948,8 @@ export const Root: React.FC = () => (
     <Composition id="S12Cover" component={S12Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S13Tiempo" component={S13Main} durationInFrames={Math.round(S13_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S13Cover" component={S13Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S16Reto" component={S16Main} durationInFrames={Math.round(S16_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S16Cover" component={S16Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Banxico17" component={Banxico17Main} durationInFrames={Math.round(BANXICO17_TOTAL * 30)} fps={30} width={1080} height={1920} />

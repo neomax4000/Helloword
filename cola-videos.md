@@ -54,7 +54,7 @@ Los títulos de abajo son el TEMA, no el gancho: el gancho se reescribe como dat
 - [x] ¿Qué son las UDIS? (2026-11-24; guion `guiones/videos-producidos/udis.md`, portada `capturas/63_UDIS_portada.png`; PROGRAMADO en Buffer el 24-nov-2026 18:00 CDMX, post 6b05c6c2bd6e90a3281a16dc. PENDIENTE: borrar `v/udis_educativo.mp4` y `.png` de `publicar-temp` (`git rm`) DESPUÉS de que salga; verificar la cifra IPAB en ipab.gob.mx)
 - [ ] CETES: ¿siguen pagando lo de antes? (idea de Lu/Muse 2026-11-24; gancho propuesto «CETES paga seis por ciento hoy»; VERIFICAR tasa vigente en Banxico/Finanzas para Bienestar antes de escribir; estructura sugerida: cuenta en vivo o duelo A vs B)
 - [ ] Tu Afore no alcanza para retirarte (idea de Lu/Muse 2026-11-24; gancho «Cuatro de diez ahorran para el retiro»; VERIFICAR fuente de la cifra en CONSAR/INEGI; estructura sugerida: caso con personaje)
-- [ ] Reto de ahorro de 52 semanas (idea de Lu/Muse 2026-11-24; semana 1 = $10, cada semana +$10; total $13,780 verificado con la fórmula 10×52×53/2; posible serie semanal; estructura sugerida: cuenta en vivo)
+- [x] Reto de ahorro de 52 semanas (2026-12-20, S16, `guiones/videos-producidos/s16-reto-52.md`) (idea de Lu/Muse 2026-11-24; semana 1 = $10, cada semana +$10; total $13,780 verificado con la fórmula 10×52×53/2; posible serie semanal; estructura sugerida: cuenta en vivo)
 - [ ] Tu PPR te regresa impuestos (idea de Lu/Muse 2026-11-24; es tema de PRODUCTO/mixto: VERIFICAR topes y beneficio con SAT/LISR art. 151 y pantalla legal literal antes de producir)
 
 ## SERIE «TU NUEVA APP ACTINVER» (8 capítulos + video largo; ritmo aprobado 2026-11-10: UN capítulo en cada día de PRODUCTO, junto al video del fondo; plan en `guiones/serie-app-nueva.md`)
