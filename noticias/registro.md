@@ -173,3 +173,7 @@ Seguimiento 19 dic (Buffer, lectura ~7:00 CDMX): Banxico 17 dic (`banxico-17dic`
 | 2026-12-19 | R (pasada mañana) | Wall Street 17 dic + Micron (cifras de cierre con discrepancia; viernes sin leer) · peso en 20.00 (18 dic, intradía) · USTR Sección 301 México sin aranceles aún | ~55 / ~50 / ~45 | En espera: producir en pasada tarde para las 19:00 (necesita cierre del viernes verificado) |
 
 | 2026-12-19 | R (pasada tarde, hueco 19:00) | Peso: cierre 20.1365, −1.39 % semana (~70) · Wall Street vie 18 (~55, una fuente) · USTR 301 (~40) | ~70 | PROGRAMADO 19:00 (`peso-semana-19dic`, cuenta en vivo) |
+
+Seguimiento 20 dic (Buffer, lectura ~00:21 CDMX; mediana de noticias ≈ 130): Agenda 23 dic (`agenda-23dic`) 202 vistas · 12.23 s → FUNCIONÓ. Banxico 17 dic final 181 · 13.42 s → FUNCIONÓ. Peso semana 19 dic (`peso-semana-19dic`) 90 vistas · 5.73 s a ~11 h, sin 24 h. Freno no activo.
+
+| 2026-12-20 | R (pasada mañana) | Wall Street vie 18 (S&P 7,301.33; 10 años 4.98 %; solo medios menores) · peso (ya cubierto) · aranceles 1 ene / 301 | ~55 / ~35 / ~40 | En espera: producir en pasada tarde para las 19:00 |
