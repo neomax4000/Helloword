@@ -179,3 +179,7 @@ Seguimiento 20 dic (Buffer, lectura ~00:21 CDMX; mediana de noticias ≈ 130): A
 | 2026-12-20 | R (pasada mañana) | Wall Street vie 18 (S&P 7,301.33; 10 años 4.98 %; solo medios menores) · peso (ya cubierto) · aranceles 1 ene / 301 | ~55 / ~35 / ~40 | En espera: producir en pasada tarde para las 19:00 |
 
 | 2026-12-20 | AGENDA (pasada tarde, hueco 19:00) | Semana corta 21–25 dic: mié 23 7:30 CDMX PIB 3T e ingreso/gasto (BEA) · jue 24 cierre temprano · vie 25 cerrada · bolsa +3.3 % semana (`semana-corta-20dic`, duelo A vs B) | n/a | PROGRAMADO 19:00 (Buffer 6b28260ef2c012c1b7748b4c) |
+
+Seguimiento 21 dic (Buffer): `peso-semana-19dic` 105 vistas · 10.1 s (lectura a ~21 h) · mediana de los anteriores ≈ 134 → PARCIAL (provisional). Agenda 23 dic final 204 · 12.09 s → FUNCIONÓ. Banxico 17 dic final 182 · 13.18 s → FUNCIONÓ. `semana-corta-20dic` sin 24 h. Freno no activo.
+
+| 2026-12-21 | R (pasada mañana, hueco 19:00) | Anthropic entra al Nasdaq-100 (`anthropic-nasdaq-21dic`, caso con personaje) · Afore retiros por desempleo (~65) · previa INPC/PCE 23 dic (~60) | 75 | PROGRAMADO 19:00 (Buffer 6b2924887c33a659f7822789) |

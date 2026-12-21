@@ -50,6 +50,7 @@ import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
 import {Semana20Main, Semana20Cover, SEMANA20_TOTAL} from './semana-corta-20dic';
+import {AnthNdxMain, AnthNdxCover, ANTHNDX_TOTAL} from './anthropic-nasdaq-21dic';
 import {Banxico17Main, Banxico17Cover, BANXICO17_TOTAL} from './banxico-17dic';
 import {BuffettMain, BuffettCover, BUFFETT_TOTAL} from './buffett-muere';
 import {PoemaAguinaldoMain, PoemaAguinaldoCover, POEMA_TOTAL} from './poema-aguinaldo';
@@ -956,6 +957,8 @@ export const Root: React.FC = () => (
     <Composition id="S17Cover" component={S17Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="AnthNdx" component={AnthNdxMain} durationInFrames={Math.round(ANTHNDX_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="AnthNdxCover" component={AnthNdxCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Banxico17" component={Banxico17Main} durationInFrames={Math.round(BANXICO17_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Banxico17Cover" component={Banxico17Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Ventas16" component={VentasMain} durationInFrames={Math.round(VENTAS_TOTAL * 30)} fps={30} width={1080} height={1920} />

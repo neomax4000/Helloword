@@ -1,0 +1,127 @@
+{
+ "id": "anthropic-nasdaq-21dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Caso con personaje (3): Lucía y su fondo que copia el Nasdaq-100",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Anthropic entra al Nasdaq-100 antes de la apertura del lunes 21 dic 2026 (comunicado de Nasdaq del 3 dic; Yahoo Finance y GBM, 21 dic)",
+  "puntaje": 75
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Hoy Anthropic entra al Nasdaq cien.",
+   "c": "Hoy Anthropic | entra al | Nasdaq cien.",
+   "p": 0.22
+  },
+  {
+   "t": "Es la lista de las cien mayores empresas de esa bolsa, sin contar las financieras.",
+   "c": "Es la lista | de las cien | mayores empresas | de esa bolsa, | sin contar | las financieras.",
+   "p": 0.22
+  },
+  {
+   "t": "Lucía tiene un fondo que copia ese índice.",
+   "c": "Lucía tiene | un fondo que | copia ese índice.",
+   "p": 0.18
+  },
+  {
+   "t": "Ella no compró nada, y desde hoy su fondo también debe incluir a Anthropic.",
+   "c": "Ella no compró nada, | y desde hoy | su fondo | también debe incluir | a Anthropic.",
+   "p": 0.22
+  },
+  {
+   "t": "Y no es la única: más de doscientos productos siguen ese índice.",
+   "c": "Y no es la única: | más de doscientos | productos siguen | ese índice.",
+   "p": 0.22
+  },
+  {
+   "t": "Ojo: la acción cotiza desde noviembre, y solo el viernes subió casi trece por ciento.",
+   "c": "Ojo: | la acción cotiza | desde noviembre, | y solo el viernes | subió casi | trece por ciento.",
+   "p": 0.2
+  },
+  {
+   "t": "Así como sube, puede bajar.",
+   "c": "Así como sube, | puede bajar.",
+   "p": 0.28
+  },
+  {
+   "t": "Para tu dinero: si tienes un fondo, abre su ficha y revisa qué índice sigue y en qué invierte.",
+   "c": "Para tu dinero: | si tienes un fondo, | abre su ficha | y revisa | qué índice sigue | y en qué invierte.",
+   "p": 0.22
+  },
+  {
+   "t": "Lucía ya abrió la suya, porque",
+   "c": "Lucía ya abrió | la suya, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 4,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 21,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 31,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 40,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 50,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 65,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 73,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 82,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 88,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 93,
+   "dt": -0.05,
+   "db": -17
+  }
+ ]
+}
