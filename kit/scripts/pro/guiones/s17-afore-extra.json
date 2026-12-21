@@ -1,0 +1,71 @@
+{
+ "id": "s17-afore-extra",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: a tu Afore no le puedes poner dinero extra; realidad: sí, desde 50 pesos)",
+ "familia": "B Afore y Buró",
+ "prueba": {
+  "id": "S17",
+  "estructura": "mito vs realidad",
+  "familia": "B Afore y Buró",
+  "noticia": "no",
+  "tema": "Aportaciones voluntarias a la Afore: desde $50; en 2024 solo 8 de cada 100 con Afore aportaron",
+  "duracion_objetivo": "13 s (piso 12 s)",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mito: a tu Afore no le puedes poner dinero extra.",
+   "c": "Mito: a tu Afore | no le puedes | poner dinero extra.",
+   "p": 0.25
+  },
+  {
+   "t": "Falso: puedes aportar desde cincuenta pesos.",
+   "c": "Falso: | puedes aportar | desde cincuenta pesos.",
+   "p": 0.25
+  },
+  {
+   "t": "En dos mil veinticuatro, solo ocho de cada cien con Afore lo hicieron.",
+   "c": "En dos mil | veinticuatro, | solo ocho | de cada cien | con Afore | lo hicieron.",
+   "p": 0.25
+  },
+  {
+   "t": "Revisa la app Afore Móvil, y ya no creas el",
+   "c": "Revisa la app | Afore Móvil, | y ya no creas el",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0.0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 10,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "chaching",
+   "palabra": 14,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 21,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 32,
+   "dt": 0.0,
+   "db": -18
+  }
+ ]
+}
