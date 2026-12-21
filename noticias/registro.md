@@ -183,3 +183,4 @@ Seguimiento 20 dic (Buffer, lectura ~00:21 CDMX; mediana de noticias ≈ 130): A
 Seguimiento 21 dic (Buffer): `peso-semana-19dic` 105 vistas · 10.1 s (lectura a ~21 h) · mediana de los anteriores ≈ 134 → PARCIAL (provisional). Agenda 23 dic final 204 · 12.09 s → FUNCIONÓ. Banxico 17 dic final 182 · 13.18 s → FUNCIONÓ. `semana-corta-20dic` sin 24 h. Freno no activo.
 
 | 2026-12-21 | R (pasada mañana, hueco 19:00) | Anthropic entra al Nasdaq-100 (`anthropic-nasdaq-21dic`, caso con personaje) · Afore retiros por desempleo (~65) · previa INPC/PCE 23 dic (~60) | 75 | PROGRAMADO 19:00 (Buffer 6b2924887c33a659f7822789) |
+| 2026-12-21 | R (pasada tarde) | Sin producción: ya programada la de la mañana · reserva: Afore retiros (~65) · 10 años EE.UU. >5 % (~60) · previa INPC 23 dic (~60) | n/a | Solo registro |
