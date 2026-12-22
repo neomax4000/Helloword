@@ -188,4 +188,4 @@ Seguimiento 21 dic (Buffer): `peso-semana-19dic` 105 vistas · 10.1 s (lectura a
 Seguimiento 22 dic (Buffer, lectura ~7:00 CDMX): `semana-corta-20dic` 171 vistas · 9.81 s a ~20 h (mediana de noticias ≈ 130) → FUNCIONÓ (provisional, sin 24 h). `anthropic-nasdaq-21dic` sin 24 h (métricas aún en 0). Freno no activo.
 
 | 2026-12-22 | P/R (pasada mañana) | Previa INPC 1.ª quincena dic (mié 23, 6:00 CDMX) · Wall Street 21 dic, 10 años 5.01 % · Afore retiros por desempleo | ~60 / ~60 / ~65 | En espera: producir en pasada tarde para las 19:00 |
-| 2026-12-22 | R (pasada tarde, hueco 19:00) | Congreso EE.UU. aprueba 331-0 controles a chips de IA; falta firma (`chips-congreso-22dic`, mito vs realidad) | ~75 | PROGRAMADO 19:00 (ver ID en entrega) |
+| 2026-12-22 | R (pasada tarde, hueco 19:00) | Congreso EE.UU. aprueba 331-0 controles a chips de IA; falta firma (`chips-congreso-22dic`, mito vs realidad) | ~75 | PROGRAMADO 19:00 (Buffer 6b2ac7a362a275bb1b0f13c8) |
