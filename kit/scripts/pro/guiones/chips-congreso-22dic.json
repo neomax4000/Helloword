@@ -1,0 +1,87 @@
+{
+ "id": "chips-congreso-22dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad: «ya es ley» vs falta la firma del presidente",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Cámara de Representantes de EE.UU. aprobó 331-0 el lun 21 dic 2026 el paquete de controles de exportación de chips de IA; el Senado lo aprobó por unanimidad el dom 20 dic; falta la firma del presidente (Axios 21 dic; Admirals Markets citando Reuters; 24/7 Wall St 22 dic 9:24 ET). Chips caían antes de la apertura el 22 dic (24/7 Wall St, 8:10 ET; Admirals).",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Trescientos treinta y uno a cero en el Congreso.",
+   "c": "Trescientos treinta y uno | a cero | en el Congreso.",
+   "p": 0.22
+  },
+  {
+   "t": "El lunes, la Cámara de Representantes de Estados Unidos aprobó limitar la venta de chips de inteligencia artificial a China. El Senado ya lo había aprobado por unanimidad.",
+   "c": "El lunes, | la Cámara de Representantes | de Estados Unidos | aprobó limitar la venta | de chips de inteligencia artificial | a China. | El Senado | ya lo había aprobado | por unanimidad.",
+   "p": 0.22
+  },
+  {
+   "t": "El mito: ya es ley. La realidad: todavía falta que lo firme el presidente Trump.",
+   "c": "El mito: | ya es ley. | La realidad: | todavía falta | que lo firme | el presidente Trump.",
+   "p": 0.22
+  },
+  {
+   "t": "Antes de abrir la bolsa, las acciones de chips bajaban, según medios de Estados Unidos.",
+   "c": "Antes de abrir la bolsa, | las acciones de chips | bajaban, | según medios | de Estados Unidos.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: si tu fondo o tu app compra bolsa de Estados Unidos, puede tener empresas de chips.",
+   "c": "Para tu dinero: | si tu fondo o tu app | compra bolsa | de Estados Unidos, | puede tener | empresas de chips.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos si lo firmará, ni cómo reaccionará el mercado. Lo oficial: el Congreso ya votó.",
+   "c": "No sabemos | si lo firmará, | ni cómo reaccionará | el mercado. | Lo oficial: | el Congreso ya votó.",
+   "p": 0.22
+  },
+  {
+   "t": "Aprobar no es lo mismo que firmar, y por eso",
+   "c": "Aprobar | no es lo mismo | que firmar, | y por eso",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 9,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 41,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 50,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 57,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 96,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
