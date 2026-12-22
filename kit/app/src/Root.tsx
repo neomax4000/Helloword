@@ -40,6 +40,7 @@ import {S12Main, S12Cover, S12_TOTAL} from './s12-fed-duelo';
 import {S13Main, S13Cover, S13_TOTAL} from './s13-tiempo-dinero';
 import {S16Main, S16Cover, S16_TOTAL} from './s16-reto-52';
 import {S17Main, S17Cover, S17_TOTAL} from './s17-afore-extra';
+import {S18Main, S18Cover, S18_TOTAL} from './s18-regla-72';
 import {S06Main, S06Cover, S06_TOTAL} from './s06-peso-mito';
 import {S14Main, S14Cover, S14_TOTAL} from './s14-fed-sube';
 import {CPIMain, CPICover, CPI_TOTAL} from './cpi-eeuu-10dic';
@@ -955,6 +956,8 @@ export const Root: React.FC = () => (
     <Composition id="S16Cover" component={S16Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S17Afore" component={S17Main} durationInFrames={Math.round(S17_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S17Cover" component={S17Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S18Regla" component={S18Main} durationInFrames={Math.round(S18_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S18Cover" component={S18Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S06Peso" component={S06Main} durationInFrames={Math.round(S06_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S06Cover" component={S06Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="AnthNdx" component={AnthNdxMain} durationInFrames={Math.round(ANTHNDX_TOTAL * 30)} fps={30} width={1080} height={1920} />
