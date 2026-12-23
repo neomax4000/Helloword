@@ -192,3 +192,4 @@ Seguimiento 22 dic (Buffer, lectura ~7:00 CDMX): `semana-corta-20dic` 171 vistas
 | 2026-12-23 | R (pasada mañana) | INEGI inflación 4.68 % 1.ª quincena dic (`inflacion-23dic`, cuenta en vivo) · Wall Street 22 dic chips −4.6 % (~60) · PIB/PCE sin cifra (~35) | ~85 | PRODUCIDA; ver estado de programación abajo |
 | 2026-12-23 | (estado) | `inflacion-23dic` | — | PROGRAMADO 19:00 (Buffer 6b2bc4f8cdc497646c7cc730) |
 Seguimiento 23 dic (Buffer, ~7:00 CDMX): `anthropic-nasdaq-21dic` 148 vistas · 8.26 s (mediana noticias ≈ 130) → FUNCIONÓ. `semana-corta-20dic` 175 · 9.71 s → FUNCIONÓ. `chips-congreso-22dic` sin 24 h (0 vistas aún). Freno no activo.
+| 2026-12-23 | R (pasada tarde) | Sin producción: ya programada `inflacion-23dic` a las 19:00 · reserva: Wall Street 22 dic (~60) | n/a | Solo registro |
