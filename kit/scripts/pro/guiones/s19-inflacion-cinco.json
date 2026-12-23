@@ -1,0 +1,76 @@
+{
+ "id": "s19-inflacion-cinco",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (diez mil pesos que compran cada año menos con inflación constante de 3.88 %)",
+ "familia": "D inflación y costo de vida",
+ "prueba": {
+  "id": "S19",
+  "estructura": "cuenta en vivo",
+  "familia": "D inflación y costo de vida",
+  "noticia": "no",
+  "tema": "Si la inflación se mantuviera en 3.88 % anual, $10,000 de hoy compran lo de $8,267 en 5 años (pierden $1,733)",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "En cinco años, diez mil pierden mil setecientos.",
+   "c": "En cinco años, | diez mil pierden | mil setecientos.",
+   "p": 0.22
+  },
+  {
+   "t": "Si la inflación se mantuviera en tres punto ochenta y ocho por ciento al año.",
+   "c": "Si la inflación | se mantuviera en | tres punto ochenta y ocho | por ciento al año.",
+   "p": 0.2
+  },
+  {
+   "t": "Año uno: nueve mil seiscientos veintiséis. Año tres: ocho mil novecientos veintiuno.",
+   "c": "Año uno: | nueve mil seiscientos | veintiséis. | Año tres: | ocho mil novecientos | veintiuno.",
+   "p": 0.25
+  },
+  {
+   "t": "Año cinco: ocho mil doscientos sesenta y siete.",
+   "c": "Año cinco: | ocho mil doscientos | sesenta y siete.",
+   "p": 0.25
+  },
+  {
+   "t": "Si no crece, se encoge, y",
+   "c": "Si no crece, | se encoge, | y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 34,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 42,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 43,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}
