@@ -189,3 +189,4 @@ Seguimiento 22 dic (Buffer, lectura ~7:00 CDMX): `semana-corta-20dic` 171 vistas
 
 | 2026-12-22 | P/R (pasada mañana) | Previa INPC 1.ª quincena dic (mié 23, 6:00 CDMX) · Wall Street 21 dic, 10 años 5.01 % · Afore retiros por desempleo | ~60 / ~60 / ~65 | En espera: producir en pasada tarde para las 19:00 |
 | 2026-12-22 | R (pasada tarde, hueco 19:00) | Congreso EE.UU. aprueba 331-0 controles a chips de IA; falta firma (`chips-congreso-22dic`, mito vs realidad) | ~75 | PROGRAMADO 19:00 (Buffer 6b2ac7a362a275bb1b0f13c8) |
+| 2026-12-23 | R (pasada mañana) | INEGI inflación 4.68 % 1.ª quincena dic (`inflacion-23dic`, cuenta en vivo) · Wall Street 22 dic chips −4.6 % (~60) · PIB/PCE sin cifra (~35) | ~85 | PRODUCIDA; ver estado de programación abajo |

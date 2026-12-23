@@ -1,0 +1,105 @@
+{
+ "id": "inflacion-23dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (4): mil pesos de hace un año, hoy",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "INEGI: inflación anual 4.68 % en la 1.ª quincena de dic 2026 (quincenal 1.02 %, INPC 149.754), publicada mié 23 dic",
+  "puntaje": 85
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Inflación: cuatro punto sesenta y ocho por ciento.",
+   "c": "Inflación: | cuatro punto | sesenta y ocho | por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "Es la anual de la primera quincena de diciembre, según el INEGI.",
+   "c": "Es la anual | de la primera quincena | de diciembre, | según el INEGI.",
+   "p": 0.22
+  },
+  {
+   "t": "Hace un año, una compra costaba mil pesos. Hoy esa misma compra cuesta mil cuarenta y seis con ochenta.",
+   "c": "Hace un año, | una compra | costaba mil pesos. | Hoy esa misma compra | cuesta mil cuarenta | y seis con ochenta.",
+   "p": 0.22
+  },
+  {
+   "t": "Es el promedio: así subieron los precios en doce meses. Y solo en esta quincena subieron uno punto cero dos por ciento.",
+   "c": "Es el promedio: | así subieron los precios | en doce meses. | Y solo en esta quincena | subieron uno punto | cero dos por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: compara lo que rinde tu ahorro con esa cifra. Si rinde menos, tu dinero compra menos cada año.",
+   "c": "Para tu dinero: | compara lo que rinde | tu ahorro con esa cifra. | Si rinde menos, | tu dinero compra menos | cada año.",
+   "p": 0.22
+  },
+  {
+   "t": "Tus precios pueden ser otros: es un promedio nacional.",
+   "c": "Tus precios | pueden ser otros: | es un promedio | nacional.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso importa:",
+   "c": "Y por eso | importa:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 3,
+   "dt": -0.05,
+   "db": -13
+  },
+  {
+   "tipo": "ding",
+   "palabra": 19,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 23,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 38,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 50,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 64,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 82,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 91,
+   "n": 6,
+   "paso": 0.1
+  }
+ ]
+}
