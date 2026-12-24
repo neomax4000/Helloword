@@ -140,4 +140,4 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S18 `s18-regla-72` · PROGRAMADO 22 dic 12:00 (Buffer 6b2a65b4567320170e73a5dc; `git rm` de `v/s18_regla_72.*` en publicar-temp cuando salga) (duelo A vs B, familia C; ver `guiones/videos-producidos/s18-regla-72.md`)
 - S19 `s19-inflacion-cinco` · 23 dic 12:00 (cuenta en vivo, familia D; ver `guiones/videos-producidos/s19-inflacion-cinco.md`)
 - S13 `s13-tiempo-dinero` · PROGRAMADO mié 9 dic 12:00 (Buffer 6b19418e73ef17ce773907ae); `git rm` de `v/s13-tiempo-dinero.*` en publicar-temp cuando salga
-- S20 `s20-ahorro-cincuenta` · 24 dic 12:00 (mito vs realidad, familia A; ver `guiones/videos-producidos/s20-ahorro-cincuenta.md`) [x]
+- S20 `s20-ahorro-cincuenta` · PROGRAMADO 24 dic 12:00 (Buffer 6b2d0906b187c1e57cbb0f5a; `git rm` de `v/s20_ahorro_cincuenta.*` en publicar-temp cuando salga) (mito vs realidad, familia A; ver `guiones/videos-producidos/s20-ahorro-cincuenta.md`)
