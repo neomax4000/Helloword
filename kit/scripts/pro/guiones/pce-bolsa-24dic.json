@@ -1,0 +1,87 @@
+{
+ "id": "pce-bolsa-24dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B: inflación de EE.UU. (PCE nov 3.8 %) vs reacción de la bolsa (S&P 500 +0.8 %) el mismo día",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "PCE nov 2026 EE.UU. 3.8 % anual (consenso 3.7 %), subyacente 3.4 % (máx. 3 años), publicado mié 23 dic 8:30 ET (EFE vía El Informador; Zacks vía Yahoo Finance). Cierre 23 dic: S&P 500 7,378.44 +0.8 % (AP; EFE). BEA no se pudo leer.",
+  "puntaje": "~75"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Inflación de tres punto ocho por ciento. Y la bolsa subió.",
+   "c": "Inflación de | tres punto ocho | por ciento. | Y la bolsa subió.",
+   "p": 0.22
+  },
+  {
+   "t": "Dato uno: el miércoles, Estados Unidos reportó que su inflación de noviembre, medida por el PCE, fue de tres punto ocho por ciento anual. Los analistas esperaban tres punto siete, según EFE.",
+   "c": "Dato uno: | el miércoles, | Estados Unidos reportó | que su inflación de noviembre, | medida por el PCE, | fue de tres punto ocho | por ciento anual. | Los analistas esperaban | tres punto siete, | según EFE.",
+   "p": 0.22
+  },
+  {
+   "t": "La subyacente, que quita comida y energía, llegó a tres punto cuatro: su nivel más alto en tres años.",
+   "c": "La subyacente, | que quita comida y energía, | llegó a tres punto cuatro: | su nivel más alto | en tres años.",
+   "p": 0.22
+  },
+  {
+   "t": "Dato dos: ese mismo día, el S&P 500 subió cero punto ocho por ciento y cerró en siete mil trescientos setenta y ocho, según AP.",
+   "c": "Dato dos: | ese mismo día, | el S&P 500 subió | cero punto ocho por ciento | y cerró en | siete mil trescientos | setenta y ocho, | según AP.",
+   "p": 0.22
+  },
+  {
+   "t": "Inflación más alta, bolsa arriba. Un solo día no hace tendencia.",
+   "c": "Inflación más alta, | bolsa arriba. | Un solo día | no hace tendencia.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero en México: la inflación de allá se vigila para el dólar y las tasas.",
+   "c": "Para tu dinero en México: | la inflación de allá | se vigila | para el dólar | y las tasas.",
+   "p": 0.22
+  },
+  {
+   "t": "Mira los dos lados del dato, porque",
+   "c": "Mira los dos lados | del dato, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 29,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 52,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 71,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 87,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 111,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
