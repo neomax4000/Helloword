@@ -1,0 +1,40 @@
+{
+ "id": "s20-ahorro-cincuenta",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: con cincuenta pesos al día no ahorras nada; realidad: 50 × 365 = 18,250 en un año, sin rendimiento)",
+ "familia": "A ahorro y hábitos",
+ "prueba": {
+  "id": "S20",
+  "estructura": "mito vs realidad",
+  "familia": "A ahorro y hábitos",
+  "noticia": "no",
+  "tema": "50 pesos al día = 18,250 al año",
+  "duracion_objetivo": "13-15 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Cincuenta pesos al día son dieciocho mil doscientos cincuenta al año.",
+   "c": "Cincuenta pesos | al día son | dieciocho mil | doscientos cincuenta | al año.",
+   "p": 0.2
+  },
+  {
+   "t": "Mito: con tan poco no ahorras nada.",
+   "c": "Mito: | con tan poco | no ahorras nada.",
+   "p": 0.2
+  },
+  {
+   "t": "Realidad: cincuenta por trescientos sesenta y cinco, y ya juntaste esa cantidad.",
+   "c": "Realidad: | cincuenta por | trescientos sesenta | y cinco, | y ya juntaste | esa cantidad.",
+   "p": 0.2
+  },
+  {
+   "t": "El hábito pesa más que el monto.",
+   "c": "El hábito | pesa más | que el monto.",
+   "p": 0.0
+  }
+ ],
+ "sfx": []
+}
