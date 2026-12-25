@@ -54,6 +54,7 @@ import {InflMain, InflCover, INFL_TOTAL} from './inflacion-23dic';
 import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
+import {Minutas30Main, Minutas30Cover, MINUTAS30_TOTAL} from './minutas-fed-30dic';
 import {Chips22Main, Chips22Cover, CHIPS22_TOTAL} from './chips-congreso-22dic';
 import {Pce24Main, Pce24Cover, PCE24_TOTAL} from './pce-bolsa-24dic';
 import {Semana20Main, Semana20Cover, SEMANA20_TOTAL} from './semana-corta-20dic';
@@ -980,6 +981,8 @@ export const Root: React.FC = () => (
     <Composition id="Ventas16Cover" component={VentasCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Agenda23" component={Agenda23Main} durationInFrames={Math.round(AGENDA23_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Agenda23Cover" component={Agenda23Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Minutas30" component={Minutas30Main} durationInFrames={Math.round(MINUTAS30_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Minutas30Cover" component={Minutas30Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Pce24" component={Pce24Main} durationInFrames={Math.round(PCE24_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Pce24Cover" component={Pce24Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Semana20" component={Semana20Main} durationInFrames={Math.round(SEMANA20_TOTAL * 30)} fps={30} width={1080} height={1920} />

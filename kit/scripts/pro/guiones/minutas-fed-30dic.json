@@ -1,0 +1,81 @@
+{
+ "id": "minutas-fed-30dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (2): «la Fed decide las tasas el 30 dic» vs minutas del 8-9 dic (federalreserve.gov, calendario dic 2026)",
+ "noticia": {
+  "tipo": "AGENDA",
+  "hecho": "Fed: miércoles 30 dic 2026 2:00 p.m. (ET, convención de la Fed; 1:00 p.m. CDMX) minutas de la reunión FOMC del 8-9 dic (federalreserve.gov/newsevents/2026-december.htm).",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "El miércoles, la Fed publica su acta.",
+   "c": "El miércoles, | la Fed publica | su acta.",
+   "p": 0.22
+  },
+  {
+   "t": "Dicen que ese día la Fed decide las tasas. Es falso: el acta no decide nada.",
+   "c": "Dicen que ese día | la Fed decide las tasas. | Es falso: | el acta | no decide nada.",
+   "p": 0.22
+  },
+  {
+   "t": "Es el resumen de lo que discutieron en su reunión del ocho y nueve de diciembre.",
+   "c": "Es el resumen | de lo que discutieron | en su reunión | del ocho y nueve | de diciembre.",
+   "p": 0.22
+  },
+  {
+   "t": "Ahí se lee, con más detalle, cómo hablaron de la economía y de las tasas.",
+   "c": "Ahí se lee, | con más detalle, | cómo hablaron | de la economía | y de las tasas.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: lo que lean los mercados ahí puede mover el dólar. Y el dólar toca tus precios y tu crédito.",
+   "c": "Para tu dinero: | lo que lean los mercados | ahí puede mover | el dólar. | Y el dólar toca | tus precios | y tu crédito.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos qué dirán. Lo oficial es la fecha: miércoles treinta, una de la tarde, hora de México.",
+   "c": "No sabemos | qué dirán. | Lo oficial es la fecha: | miércoles treinta, | una de la tarde, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "No creas que la Fed decide ese día, porque",
+   "c": "No creas que | la Fed decide | ese día, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 17,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 66,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 93,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}
