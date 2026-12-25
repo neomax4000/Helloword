@@ -197,3 +197,5 @@ Seguimiento 23 dic (Buffer, ~7:00 CDMX): `anthropic-nasdaq-21dic` 148 vistas · 
 Seguimiento 24 dic (Buffer, ~7:00 CDMX): `inflacion-23dic` 146 vistas · 13.54 s a ~6 h (mediana ≈ 130) → FUNCIONÓ (provisional). `chips-congreso-22dic` 153 · 5.48 s → PARCIAL (mediana ≈ 130; tiempo bajo). `anthropic-nasdaq-21dic` final 158 · 8.01 s → FUNCIONÓ. Freno no activo.
 | 2026-12-24 | (estado) | `pce-bolsa-24dic` | — | PROGRAMADO 19:00 (Buffer 6b2d18a2a67e7d5caa93c838) |
 | 2026-12-24 | R (pasada tarde) | Sin producción: ya programada `pce-bolsa-24dic` a las 19:00 · reserva: peso 19.88 (~45), PIB 3T (~40) | n/a | Solo registro |
+| 2026-12-25 | R/P (pasada mañana) | Agenda semana 28 dic–1 ene (minutas Fed mié 30, sin confirmar en fuente primaria) · tregua EE.UU.–China (>24 h) · cierre 24 dic (sin texto de agencia) | ~45 / ~50 / ~35 | En espera: producir en pasada tarde para las 19:00 (respaldo: agenda) |
+Seguimiento 25 dic (Buffer, ~7:00 CDMX): `inflacion-23dic` final 153 vistas · 15.28 s → FUNCIONÓ. `chips-congreso-22dic` final 153 · 5.48 s → PARCIAL. `pce-bolsa-24dic` sin 24 h. Freno no activo.
