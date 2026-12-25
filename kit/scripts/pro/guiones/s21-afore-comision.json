@@ -1,0 +1,71 @@
+{
+ "id": "s21-afore-comision",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (comisión promedio de Afore 2027, 0.53 % anual del saldo: $100,000 → $530, $250,000 → $1,325, $500,000 → $2,650)",
+ "familia": "B Afore y Buró",
+ "prueba": {
+  "id": "S21",
+  "estructura": "cuenta en vivo",
+  "familia": "B Afore y Buró",
+  "noticia": "no",
+  "tema": "Comisión promedio de las Afores en 2027: 0.53 % del saldo al año (Consar); sobre $100,000 son $530",
+  "duracion_objetivo": "17 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Tu Afore cobra quinientos treinta pesos al año por cada cien mil.",
+   "c": "Tu Afore cobra | quinientos treinta pesos | al año | por cada cien mil.",
+   "p": 0.22
+  },
+  {
+   "t": "Es el promedio de dos mil veintisiete: cero punto cincuenta y tres por ciento del saldo.",
+   "c": "Es el promedio de 2027: | cero punto cincuenta y tres | por ciento del saldo.",
+   "p": 0.2
+  },
+  {
+   "t": "Con doscientos cincuenta mil, mil trescientos veinticinco. Con quinientos mil, dos mil seiscientos cincuenta.",
+   "c": "Con doscientos cincuenta mil, | mil trescientos | veinticinco. | Con quinientos mil, | dos mil | seiscientos | cincuenta.",
+   "p": 0.25
+  },
+  {
+   "t": "Se cobra cada año, y",
+   "c": "Se cobra | cada año, | y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 32,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 39,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 40,
+   "dt": -0.05,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 41,
+   "dt": 0,
+   "db": -18
+  }
+ ]
+}

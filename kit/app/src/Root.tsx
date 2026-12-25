@@ -40,6 +40,7 @@ import {S12Main, S12Cover, S12_TOTAL} from './s12-fed-duelo';
 import {S13Main, S13Cover, S13_TOTAL} from './s13-tiempo-dinero';
 import {S16Main, S16Cover, S16_TOTAL} from './s16-reto-52';
 import {S19Main, S19Cover, S19_TOTAL} from './s19-inflacion-cinco';
+import {S21Main, S21Cover, S21_TOTAL} from './s21-afore-comision';
 import {S20Main, S20Cover, S20_TOTAL} from './s20-ahorro-cincuenta';
 import {S17Main, S17Cover, S17_TOTAL} from './s17-afore-extra';
 import {S18Main, S18Cover, S18_TOTAL} from './s18-regla-72';
@@ -961,6 +962,8 @@ export const Root: React.FC = () => (
     <Composition id="S16Cover" component={S16Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S19Inflacion" component={S19Main} durationInFrames={Math.round(S19_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S19Cover" component={S19Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="S21Afore" component={S21Main} durationInFrames={Math.round(S21_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="S21Cover" component={S21Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S20Ahorro" component={S20Main} durationInFrames={Math.round(S20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S20Cover" component={S20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S17Afore" component={S17Main} durationInFrames={Math.round(S17_TOTAL * 30)} fps={30} width={1080} height={1920} />

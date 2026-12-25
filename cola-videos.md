@@ -141,3 +141,5 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S19 `s19-inflacion-cinco` · 23 dic 12:00 (cuenta en vivo, familia D; ver `guiones/videos-producidos/s19-inflacion-cinco.md`)
 - S13 `s13-tiempo-dinero` · PROGRAMADO mié 9 dic 12:00 (Buffer 6b19418e73ef17ce773907ae); `git rm` de `v/s13-tiempo-dinero.*` en publicar-temp cuando salga
 - S20 `s20-ahorro-cincuenta` · PROGRAMADO 24 dic 12:00 (Buffer 6b2d0906b187c1e57cbb0f5a; `git rm` de `v/s20_ahorro_cincuenta.*` en publicar-temp cuando salga) (mito vs realidad, familia A; ver `guiones/videos-producidos/s20-ahorro-cincuenta.md`)
+
+- [x] S21 Afore: comisión 0.53 % ($530 por cada $100,000), cuenta en vivo, familia B, 12:00 del 25 dic (2026-12-25; `guiones/videos-producidos/s21-afore-comision.md`, portada `capturas/s21-afore-comision.png`)
