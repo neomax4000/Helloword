@@ -1,0 +1,59 @@
+{
+ "id": "s22-cetes-cien",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (mito: para invertir en Cetes necesitas mucho dinero; realidad: en Cetesdirecto se puede comenzar con 100 pesos)",
+ "familia": "C Cetes e interés compuesto",
+ "prueba": {
+  "id": "S22",
+  "estructura": "mito vs realidad",
+  "familia": "C Cetes e interés compuesto",
+  "noticia": "no",
+  "tema": "Cetesdirecto: se puede comenzar con 100 pesos",
+  "duracion_objetivo": "13-15 s",
+  "voz": "3 (narrador)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Cien pesos bastan para invertir en Cetes.",
+   "c": "Cien pesos | bastan para | invertir en Cetes.",
+   "p": 0.3
+  },
+  {
+   "t": "Mito: necesitas mucho dinero para empezar.",
+   "c": "Mito: | necesitas mucho dinero | para empezar.",
+   "p": 0.3
+  },
+  {
+   "t": "Realidad: en Cetes directo puedes comenzar con cien pesos.",
+   "c": "Realidad: | en Cetes directo | puedes comenzar | con cien pesos.",
+   "p": 0.3
+  },
+  {
+   "t": "Lo difícil no es el monto, es empezar hoy, y",
+   "c": "Lo difícil | no es el monto, | es empezar hoy, | y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 11,
+   "dt": 0.1,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 20,
+   "dt": 0.2,
+   "db": -17
+  }
+ ]
+}

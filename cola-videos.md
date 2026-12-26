@@ -143,3 +143,4 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - S20 `s20-ahorro-cincuenta` · PROGRAMADO 24 dic 12:00 (Buffer 6b2d0906b187c1e57cbb0f5a; `git rm` de `v/s20_ahorro_cincuenta.*` en publicar-temp cuando salga) (mito vs realidad, familia A; ver `guiones/videos-producidos/s20-ahorro-cincuenta.md`)
 
 - [x] S21 Afore: comisión 0.53 % ($530 por cada $100,000), cuenta en vivo, familia B, 12:00 del 25 dic (2026-12-25; `guiones/videos-producidos/s21-afore-comision.md`, portada `capturas/s21-afore-comision.png`)
+- [x] S22 Cetes: bastan $100 para empezar, mito vs realidad, familia C, 12:00 del 26 dic (PROGRAMADO Buffer 6b2fab2973b72b98a417d1e3; `guiones/videos-producidos/s22-cetes-cien.md`)
