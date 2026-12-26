@@ -1,4 +1,4 @@
-// NOTICIA · 27 dic 2026 · salario mínimo 2027 (Conasami/DOF) (agenda 1 ene) · cuenta en vivo · voz 3 · ~42 s
+// NOTICIA · 26 dic 2026 · salario mínimo 2027 (Conasami/DOF) (agenda 1 ene) · cuenta en vivo · voz 3 · ~42 s
 import React from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
 import data from '../public/salario-minimo-27dic/words.json';
@@ -193,7 +193,7 @@ export const SalMinMain: React.FC<{audio?: boolean}> = ({audio = true}) => (
       <Money />
       <Grain />
       <Captions groups={groups} keys={KEYS} y={1250} />
-      <Frame serie="NOTICIA · 27 DIC" total={SALMIN_TOTAL} nota={NOTA} />
+      <Frame serie="NOTICIA · 26 DIC" total={SALMIN_TOTAL} nota={NOTA} />
       {audio && <Audio src={staticFile('salario-minimo-27dic/voz_mix.wav')} />}
     </AbsoluteFill>
   </Brand>
@@ -206,7 +206,7 @@ export const SalMinCover: React.FC = () => (
       <div style={{position: 'absolute', left: 70, width: 830, top: 400, textAlign: 'center', ...FW, fontSize: 84, lineHeight: 1.12, color: P.white}}>Salario mínimo</div>
       <div style={{position: 'absolute', left: 70, width: 830, top: 560, textAlign: 'center', ...FW, fontSize: 230, lineHeight: 1.05, color: P.amber, whiteSpace: 'nowrap', letterSpacing: '-0.045em'}}>$348.12</div>
       <div style={{position: 'absolute', left: 70, width: 830, top: 880, textAlign: 'center', ...FW, fontSize: 58, color: P.white}}>por día desde el<br />1 de enero de 2027</div>
-      <Frame serie="NOTICIA · 27 DIC" total={10} nota={NOTA} />
+      <Frame serie="NOTICIA · 26 DIC" total={10} nota={NOTA} />
     </AbsoluteFill>
   </Brand>
 );

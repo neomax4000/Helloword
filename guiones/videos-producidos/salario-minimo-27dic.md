@@ -1,5 +1,5 @@
-# salario-minimo-27dic · NOTICIA 27 dic 2026 (AGENDA «qué cambia el 1 ene», ~42 s, cuenta en vivo, voz 3)
-Programada: dom 27 dic 19:00 CDMX (Buffer).
+# salario-minimo-27dic · NOTICIA 26 dic 2026 (id con «27dic» por error de fecha; no afecta) (AGENDA «qué cambia el 1 ene», ~42 s, cuenta en vivo, voz 3)
+Programada: sáb 26 dic 19:00 CDMX (Buffer).
 
 | Cifra | Fuente | Hora / fecha |
 |---|---|---|
