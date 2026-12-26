@@ -201,3 +201,5 @@ Seguimiento 24 dic (Buffer, ~7:00 CDMX): `inflacion-23dic` 146 vistas · 13.54 s
 Seguimiento 25 dic (Buffer, ~7:00 CDMX): `inflacion-23dic` final 153 vistas · 15.28 s → FUNCIONÓ. `chips-congreso-22dic` final 153 · 5.48 s → PARCIAL. `pce-bolsa-24dic` sin 24 h. Freno no activo.
 | 2026-12-25 | P/AGENDA (pasada tarde, hueco 19:00) | Minutas de la Fed mié 30 dic 1:00 p.m. CDMX (`minutas-fed-30dic`, mito vs realidad) · tregua EE.UU.–China (>24 h) · cierre 24 dic (no verificado) | ~50 | PRODUCIDA; ver estado abajo |
 | 2026-12-25 | (estado) | `minutas-fed-30dic` | — | PROGRAMADO 19:00 (Buffer 6b2ebd993b7750b7eaab14e5) |
+| 2026-12-26 | R/P (pasada mañana) | Cierre 24 dic (una fuente, >24 h) · peso 19.84 (una fuente) · agenda 28 dic–1 ene / qué cambia 1 ene 2027 | ~40 / ~35 / ~45 | En espera: producir en pasada tarde para las 19:00 |
+Seguimiento 26 dic (Buffer, ~7:00 CDMX): `pce-bolsa-24dic` final 161 vistas · 11.08 s → FUNCIONÓ. `minutas-fed-30dic` sin 24 h. Freno no activo.
