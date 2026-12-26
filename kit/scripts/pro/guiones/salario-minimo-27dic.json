@@ -1,0 +1,111 @@
+{
+ "id": "salario-minimo-27dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (5): 315.04 + 33.08 = 348.12 pesos diarios",
+ "noticia": {
+  "tipo": "AGENDA",
+  "hecho": "Conasami/DOF 21 dic 2026: salario mínimo general 348.12 diarios (+10.5 %) y frontera norte 462.91 (+5 %) desde el 1 ene 2027; jornada máxima semanal de 46 horas en 2027",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Salario mínimo: trescientos cuarenta y ocho pesos con doce al día.",
+   "c": "Salario mínimo: | trescientos cuarenta | y ocho pesos | con doce al día.",
+   "p": 0.22
+  },
+  {
+   "t": "Es lo que rige desde el primero de enero. El aumento es de diez punto cinco por ciento, publicado en el Diario Oficial el veintiuno de diciembre.",
+   "c": "Es lo que rige | desde el primero de enero. | El aumento es | de diez punto cinco | por ciento, | publicado en el Diario Oficial | el veintiuno de diciembre.",
+   "p": 0.22
+  },
+  {
+   "t": "La cuenta: antes eran trescientos quince con cero cuatro. Suma treinta y tres con cero ocho. Total: trescientos cuarenta y ocho con doce.",
+   "c": "La cuenta: | antes eran | trescientos quince | con cero cuatro. | Suma treinta y tres | con cero ocho. | Total: | trescientos cuarenta | y ocho con doce.",
+   "p": 0.22
+  },
+  {
+   "t": "En la frontera norte sube cinco por ciento: de cuatrocientos cuarenta con ochenta y siete, a cuatrocientos sesenta y dos con noventa y uno.",
+   "c": "En la frontera norte | sube cinco por ciento: | de cuatrocientos cuarenta | con ochenta y siete, | a cuatrocientos sesenta | y dos con noventa y uno.",
+   "p": 0.22
+  },
+  {
+   "t": "Y la jornada semanal máxima será de cuarenta y seis horas.",
+   "c": "Y la jornada semanal | máxima será | de cuarenta y seis horas.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: si ganas el mínimo, revisa tu primer pago de enero. Esto fija el piso. No sube todos los sueldos.",
+   "c": "Para tu dinero: | si ganas el mínimo, | revisa tu primer pago | de enero. | Esto fija el piso. | No sube | todos los sueldos.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso importa:",
+   "c": "Y por eso | importa:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 24,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 42,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 48,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 55,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 69,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 76,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 92,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 99,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 109,
+   "dt": -0.05,
+   "db": -17
+  }
+ ]
+}

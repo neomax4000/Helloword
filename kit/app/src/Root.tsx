@@ -52,6 +52,7 @@ import {PPIMain, PPICover, PPI_TOTAL} from './ppi-previa-15dic';
 import {PPINMain, PPINCover, PPIN_TOTAL} from './ppi-nov-15dic';
 import {Dolar20Main, Dolar20Cover, DOLAR20_TOTAL} from './dolar-20-11dic';
 import {InflMain, InflCover, INFL_TOTAL} from './inflacion-23dic';
+import {SalMinMain, SalMinCover, SALMIN_TOTAL} from './salario-minimo-27dic';
 import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
@@ -996,6 +997,8 @@ export const Root: React.FC = () => (
     <Composition id="Dolar20Cover" component={Dolar20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Infl" component={InflMain} durationInFrames={Math.round(INFL_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="InflCover" component={InflCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="SalMin" component={SalMinMain} durationInFrames={Math.round(SALMIN_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="SalMinCover" component={SalMinCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PesoSem" component={PesoSemMain} durationInFrames={Math.round(PESOSEM_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="PesoSemCover" component={PesoSemCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="CPIEEUU" component={CPIMain} durationInFrames={Math.round(CPI_TOTAL * 30)} fps={30} width={1080} height={1920} />
