@@ -43,6 +43,7 @@ import {S19Main, S19Cover, S19_TOTAL} from './s19-inflacion-cinco';
 import {S21Main, S21Cover, S21_TOTAL} from './s21-afore-comision';
 import {Lab1Main, Lab1Cover, LAB1_TOTAL} from './lab-suscripcion';
 import {RHormMain, RHormCover, RHORM_TOTAL} from './reto-hormiga';
+import {RHBMain, RHBCover, RHB_TOTAL} from './reto-hormiga-b';
 import {S20Main, S20Cover, S20_TOTAL} from './s20-ahorro-cincuenta';
 import {S22Main, S22Cover, S22_TOTAL} from './s22-cetes-cien';
 import {S17Main, S17Cover, S17_TOTAL} from './s17-afore-extra';
@@ -973,6 +974,8 @@ export const Root: React.FC = () => (
     <Composition id="Lab1Cover" component={Lab1Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="RHorm" component={RHormMain} durationInFrames={Math.round(RHORM_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RHormCover" component={RHormCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="RHB" component={RHBMain} durationInFrames={Math.round(RHB_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RHBCover" component={RHBCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S20Ahorro" component={S20Main} durationInFrames={Math.round(S20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S20Cover" component={S20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S22Cetes" component={S22Main} durationInFrames={Math.round(S22_TOTAL * 30)} fps={30} width={1080} height={1920} />

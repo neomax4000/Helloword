@@ -1,0 +1,6 @@
+# RETO 1 · versión B (prueba A/B, dom 27 dic 2026, 12:10 CDMX, 10 min después de la A)
+- Pedido de Brandon (27 dic): medir A (`reto-hormiga`, 14 s, 12:00) contra B (25 s, 12:10). Variable: guion con apertura «Este es el reto del gasto hormiga», sustitución en casa (café propio / snack hecho en casa) y cierre HABLADO pidiendo comentarios. Cuenta como 4.ª publicación del día por pedido expreso de Brandon (12:00, 12:10, 15:00 LAB-1, 19:00 noticia).
+- Estructura: cuenta en vivo · Familia A · Voz 3 · 25 s · «Bran | Finanzas». Código `kit/app/src/reto-hormiga-b.tsx` (RHB / RHBCover) · guion `kit/scripts/pro/guiones/reto-hormiga-b.json`.
+- Guion: «Este es el reto del gasto hormiga: treinta días. Un gasto de cuarenta y cinco pesos al día suma mil trescientos cincuenta al mes. Si tu hormiga es el café, aprende a prepararte tu favorito. Si es un snack, hazlo en casa. Gastas menos, y tú eliges qué lleva. Al año, esa hormiga cuesta dieciséis mil cuatrocientos veinticinco. Elige tu hormiga, compárteme en los comentarios cuál elegiste y recuerda que» (bucle). Sin promesa de salud.
+- Fuentes: aritmética propia, ejemplo hipotético sin intereses (45 × 30 = 1,350; 45 × 365 = 16,425).
+- Buffer: post 6b3152904276e63d63a2959b. Medir A y B a 24 y 48 h (vistas, s vistos ÷ duración, comentarios).
