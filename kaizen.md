@@ -40,9 +40,14 @@ Formato, gancho, guion, ritmo y ambición de la animación, estructura (las 4 vi
 ## Registro de experimentos
 | ID | Fecha | Variable | Pieza | Línea base | Resultado 24–48 h | Decisión |
 |---|---|---|---|---|---|---|
-| LAB-1 | dom 27 dic, 15:00 | ambición de la animación | `lab-suscripcion` ($199 × 12 = $2,388) | ≈ 140 vistas y 6.6 s | pendiente (leer 28 y 29 dic) | pendiente |
+| LAB-1 | dom 27 dic, 15:00 | ambición de la animación | `lab-suscripcion` ($199 × 12 = $2,388) | ≈ 140 vistas y 6.6 s | pendiente (leer 28 y 29 dic) | pendiente. Programada en Buffer para hoy 15:00 (post 6b30b5cb…); el domingo no se duplicó el hueco. |
 
 ## Marcador semanal
 | Domingo | Mediana vistas | Mediana s vistos | Comentarios | Compartidos | Nota |
 |---|---|---|---|---|---|
 | 27 dic | ≈ 140 | ≈ 6.6 | 0 | 1 (Afore 0.53 %) | punto de partida del Kaizen |
+| 27 dic (corte final, 10 videos con ≥ 24 h, 23–26 dic) | 140.5 | 6.3 | 0 | 1 | Mejor: noticia inflación 4.68 % (157 vistas, 15.6 s, 9 reacciones). Por hueco: noticia 19:00 mediana 159 vistas / 9.4 s; 12:00 educativo 139 / 7.1 s; 15:00 VAC 109 / ≈ 4.2 s (el peor). Mito «50 pesos» 14 s retuvo 69 % (9.7 s). Las 3 piezas del 26 dic aún sin métricas (< 24 h). |
+
+## Resumen semanal (dom 27 dic) y 3 cambios para la semana del 28 dic
+Aprendido: (1) la noticia de las 19:00 es lo que más retiene (mediana 159 vistas, 9.4 s, ya sobre la meta de 9 s); (2) lo corto con cifra en pesos retiene bien (mito 14 s: 69 %); (3) el VAC de las 15:00 fue lo más flojo (109 vistas, ≈ 4 s) y se publicó hasta el 26 dic pese a la pausa; desde hoy el hueco es del laboratorio; (4) 0 comentarios en la semana: falta una pregunta que invite a responder con un número o un día (los retos la llevan).
+Cambios (una variable por pieza): (a) 12:00 retos: cierre «Comenta tu día/número» siempre escrito; se mide comentarios por reto; (b) 19:00 noticia: tope 38 s y puente al dinero en el primer cuadro (la de 32 s retuvo 49 %); (c) LAB-2 (dom 3 ene, 15:00): gancho como contraste de dos cifras en el primer cuadro (backlog 4), misma estructura y duración que LAB-1.
