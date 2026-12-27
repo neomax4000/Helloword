@@ -34,7 +34,23 @@ Elegidos: **1 Cero gastos hormiga** y **3 52 semanas**. Descartados: 2, 4 y 5. N
 | I | Afore en 5 minutos | Revisa tu saldo y tu AforeMóvil, agenda una aportación voluntaria | $100 al mes × 12 = $1,200 sin rendimientos |
 | J | Vende una cosa a la semana | Saca de casa lo que no usas | $150 × 52 = $7,800 |
 
-## Plan de lanzamiento
+## Calendario de lanzamiento ANTES de fin de año (Brandon, 27 dic)
+Todos a las 12:00 (la tarea de las 5:47 los produce el mismo día). LAB-1 sale hoy 15:00; la noticia, a las 19:00.
+
+| Fecha | Video | Hashtag | Cuenta |
+|-------|-------|---------|--------|
+| Dom 27 dic | Cero gastos hormiga | #Reto30SinHormiga | $45 × 30 = $1,350 al mes; × 365 = $16,425 |
+| Lun 28 dic | 52 semanas | #Reto52Semanas | semana 52 = $520; año = $13,780 |
+| Mar 29 dic | Los 3 sobres | #Reto3Sobres | $10,000 = $5,000 / $3,000 / $2,000 |
+| Mié 30 dic | El billete de $50 | #RetoBillete50 | 2 × 52 × $50 = $5,200 |
+| Jue 31 dic | «Elige tu reto 2027» (los 7, ≤ 25 s) | #RetosFinancieros2027 | pregunta escrita: «¿Cuál eliges? Comenta el número» |
+| Vie 1 ene | Cocina en casa (gradual) | #RetoCocinaEnCasa | $180, $360, $540, $720; mes 1 = $1,800 |
+| Sáb 2 ene | Días cero (creciente) | #RetoDiasCero | 78 días × $200 = $15,600 |
+| Dom 3 ene | 1 % más | #Reto1MasAhorro | ingreso $10,000: $100 mes 1 → $1,200 mes 12; total $7,800 |
+
+El reto que más comentarios y compartidos junte pasa a serie (lectura en el ciclo Kaizen del domingo 3 ene).
+
+## Plan de lanzamiento (versión anterior, reemplazada por el calendario de arriba)
 - **Antes del 1 ene (kaizen):** el domingo 27 y el martes 29 miden LAB-1. Si la cuenta en vivo con pesos funciona, los retos 1 y 2 salen con esa fórmula; si no, se ajusta el formato, no el reto.
 - **Jueves 1 ene, 12:00:** video de lanzamiento «Elige tu reto de 2027» (los 5 en 17–25 s, pregunta escrita: «¿Cuál eliges? Comenta el número»). La tarea de las 5:47 lo produce ese día (regla de programar solo el mismo día).
 - **Del 2 al 8 ene, 12:00:** un video de arranque por reto (regla + cuenta). El reto que más comentarios junte pasa a serie diaria o semanal.
