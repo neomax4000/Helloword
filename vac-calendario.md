@@ -1,3 +1,5 @@
+> **PAUSA VIGENTE (Brandon, 18 dic; reiterada 27 dic 2026): no se programa ningún corte de este calendario hasta nueva indicación por escrito de Brandon.**
+
 # Calendario de los cortes del VAC (15:00 CDMX, uno al día desde el 15 dic 2026)
 
 Decisión de Brandon (14 dic): uno al día. Lo programa la tarea diaria de producción (5:47) en Buffer, el mismo día, a las 15:00.
