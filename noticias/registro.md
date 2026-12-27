@@ -205,3 +205,5 @@ Seguimiento 25 dic (Buffer, ~7:00 CDMX): `inflacion-23dic` final 153 vistas · 1
 Seguimiento 26 dic (Buffer, ~7:00 CDMX): `pce-bolsa-24dic` final 161 vistas · 11.08 s → FUNCIONÓ. `minutas-fed-30dic` sin 24 h. Freno no activo.
 | 2026-12-26 | AGENDA (pasada tarde, hueco 19:00) | Salario mínimo 2027 348.12 +10.5 %, frontera 462.91, jornada 46 h (`salario-minimo-27dic`, cuenta en vivo) · cierre 24 dic (~40) · peso (~35) | n/a | PRODUCIDA; ver estado abajo |
 | 2026-12-26 | (estado) | `salario-minimo-27dic` | — | PROGRAMADO 19:00 (Buffer 6b300e2de8f6f9c9e76bf4fb) |
+| 2026-12-27 | R/P (pasada mañana) | Agenda semana 28 dic–1 ene EE.UU. (desempleo jue 31 7:30 CDMX; minutas Fed sin confirmar en las páginas) · semana Wall Street (fuentes discrepan) · peso (sin cierre fresco) | ~50 / ~30 / ~30 | En espera: producir en pasada tarde para las 19:00 |
+Seguimiento 27 dic (Buffer, ~7:00 CDMX): `minutas-fed-30dic` 165 vistas · 7.65 s → FUNCIONÓ. `salario-minimo-27dic` sin 24 h. Freno no activo.
