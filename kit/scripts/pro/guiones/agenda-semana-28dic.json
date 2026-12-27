@@ -1,0 +1,81 @@
+{
+ "id": "agenda-semana-28dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (AGENDA): acta de la Fed (mié 30 dic, 1:00 p.m. CDMX) vs solicitudes de desempleo de EE.UU. (jue 31 dic, 7:30 a.m. CDMX)",
+ "noticia": {
+  "tipo": "AGENDA",
+  "hecho": "Fed: minutas de la reunión FOMC 8-9 dic, mié 30 dic 2:00 p.m. ET (federalreserve.gov, copia 25 dic). DOL: solicitudes iniciales de desempleo jue 31 dic 8:30 a.m. ET (financecalendar.com, confirmado por el publicador; Newsquawk). Última cifra: 181,000, semana al 19 dic (RTTNews y StockAnalysis, 23 dic).",
+  "puntaje": "n/a (hueco 19:00)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Dos fechas de Estados Unidos, esta semana.",
+   "c": "Dos fechas | de Estados Unidos, | esta semana.",
+   "p": 0.22
+  },
+  {
+   "t": "Fecha uno: el miércoles, la Fed publica el acta de su reunión del ocho y nueve de diciembre. Es a la una de la tarde, hora de México.",
+   "c": "Fecha uno: | el miércoles, | la Fed publica | el acta de su reunión | del ocho y nueve | de diciembre. | Es a la una de la tarde, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "Fecha dos: el jueves, a las siete y media de la mañana, salen las solicitudes de desempleo. La última cifra fue de ciento ochenta y un mil, según RTT News.",
+   "c": "Fecha dos: | el jueves, | a las siete y media | de la mañana, | salen las solicitudes | de desempleo. | La última cifra | fue de ciento ochenta | y un mil, | según RTT News.",
+   "p": 0.22
+  },
+  {
+   "t": "Una cuenta lo que dijo la Fed. La otra, cómo va el empleo.",
+   "c": "Una cuenta | lo que dijo la Fed. | La otra, | cómo va el empleo.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero en México: lo que lean los mercados ahí puede mover el dólar. Y el dólar toca tus precios y tu crédito.",
+   "c": "Para tu dinero en México: | lo que lean los mercados | ahí puede mover | el dólar. | Y el dólar toca | tus precios | y tu crédito.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos qué dirán. Lo seguro son las fechas.",
+   "c": "No sabemos | qué dirán. | Lo seguro | son las fechas.",
+   "p": 0.22
+  },
+  {
+   "t": "Apunta las dos fechas, porque",
+   "c": "Apunta | las dos fechas, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": -0.05,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 41,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 78,
+   "dt": -0.05,
+   "db": -16
+  },
+  {
+   "tipo": "ding",
+   "palabra": 93,
+   "dt": -0.05,
+   "db": -16
+  }
+ ]
+}

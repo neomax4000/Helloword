@@ -62,6 +62,7 @@ import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
 import {Minutas30Main, Minutas30Cover, MINUTAS30_TOTAL} from './minutas-fed-30dic';
 import {Chips22Main, Chips22Cover, CHIPS22_TOTAL} from './chips-congreso-22dic';
 import {Pce24Main, Pce24Cover, PCE24_TOTAL} from './pce-bolsa-24dic';
+import {Ag28Main, Ag28Cover, AG28_TOTAL} from './agenda-semana-28dic';
 import {Semana20Main, Semana20Cover, SEMANA20_TOTAL} from './semana-corta-20dic';
 import {AnthNdxMain, AnthNdxCover, ANTHNDX_TOTAL} from './anthropic-nasdaq-21dic';
 import {Banxico17Main, Banxico17Cover, BANXICO17_TOTAL} from './banxico-17dic';
@@ -998,6 +999,8 @@ export const Root: React.FC = () => (
     <Composition id="Minutas30Cover" component={Minutas30Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Pce24" component={Pce24Main} durationInFrames={Math.round(PCE24_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Pce24Cover" component={Pce24Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Ag28" component={Ag28Main} durationInFrames={Math.round(AG28_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Ag28Cover" component={Ag28Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Semana20" component={Semana20Main} durationInFrames={Math.round(SEMANA20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Semana20Cover" component={Semana20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Chips22" component={Chips22Main} durationInFrames={Math.round(CHIPS22_TOTAL * 30)} fps={30} width={1080} height={1920} />

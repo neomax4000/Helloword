@@ -207,3 +207,4 @@ Seguimiento 26 dic (Buffer, ~7:00 CDMX): `pce-bolsa-24dic` final 161 vistas · 1
 | 2026-12-26 | (estado) | `salario-minimo-27dic` | — | PROGRAMADO 19:00 (Buffer 6b300e2de8f6f9c9e76bf4fb) |
 | 2026-12-27 | R/P (pasada mañana) | Agenda semana 28 dic–1 ene EE.UU. (desempleo jue 31 7:30 CDMX; minutas Fed sin confirmar en las páginas) · semana Wall Street (fuentes discrepan) · peso (sin cierre fresco) | ~50 / ~30 / ~30 | En espera: producir en pasada tarde para las 19:00 |
 Seguimiento 27 dic (Buffer, ~7:00 CDMX): `minutas-fed-30dic` 165 vistas · 7.65 s → FUNCIONÓ. `salario-minimo-27dic` sin 24 h. Freno no activo.
+| 2026-12-27 | AGENDA (pasada tarde, hueco 19:00) | Acta Fed mié 30 1:00 p.m. CDMX vs desempleo EE.UU. jue 31 7:30 a.m. (`agenda-semana-28dic`, duelo A vs B) · semana Wall Street (fuentes discrepan) · peso (sin cierre fresco) | n/a | PROGRAMADO 19:00 (Buffer 6b31602fff2c8162da80dab9) |
