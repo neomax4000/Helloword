@@ -10,7 +10,15 @@
 | 4 | Suscripciones fuera | Revisa y cancela 1 suscripción que no usas por semana | $199 × 12 = $2,388 al año por cada una | #RetoSuscripciones | 4 semanas |
 | 5 | Salud financiera, 31 días | Una tarea de 5 minutos al día de enero: ver tu Buró, tu Afore, tus deudas, tu presupuesto | Sin cifras de rendimiento | #SaludFinanciera31 | 31 días |
 
-## Decisión de Brandon (27 dic)
+## Elegidos finales (27 dic, Brandon)
+Retos: **Cero gastos hormiga · 52 semanas · A Los 3 sobres · B El billete de $50 · C Cocina en casa (versión gradual) · E Días cero (versión creciente) · G 1 % más**. Descartados: Los $50 al día, Suscripciones fuera, Salud financiera 31 días, F, H, I, J.
+**Regla suelta (no es reto):** D, la regla de 24 horas; se usa como consejo o remate en otros videos, no como serie.
+
+Versiones ajustadas:
+- **C Cocina en casa, gradual.** Base: 4 pedidos a la semana de $180. Semana 1: 3 pedidos (evitas 1 = $180); semana 2: 2 ($360); semana 3: 1 ($540); semana 4: 0 ($720). Total del primer mes: $1,800; después, $720 a la semana.
+- **E Días cero, creciente.** Mes 1: 1 día sin gastar; mes 2: 2 días; … mes 12: 12 días. Total del año: 78 días. Con $200 por día: mes 1 $200, mes 12 $2,400, año $15,600.
+
+## Decisión de Brandon (27 dic), propuestas originales
 Elegidos: **1 Cero gastos hormiga** y **3 52 semanas**. Descartados: 2, 4 y 5. Nuevas propuestas abajo (A–J), todas con cifras de ejemplo hipotético sin intereses.
 
 | # | Reto | Regla | Cuenta |
