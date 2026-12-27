@@ -1,0 +1,79 @@
+{
+ "id": "reto-hormiga",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (reto 1: gasto hormiga de $45 al día × 30 = $1,350 al mes; × 365 = $16,425 al año) · RETOS DE AÑO NUEVO, día 1",
+ "familia": "A ahorro y hábitos",
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Un gasto hormiga de cuarenta y cinco pesos al día suma mil trescientos cincuenta al mes.",
+   "c": "Un gasto hormiga | de cuarenta y cinco | pesos al día | suma | mil | trescientos cincuenta | al mes.",
+   "p": 0.22
+  },
+  {
+   "t": "El reto: treinta días sin comprarlo.",
+   "c": "El reto: | treinta días | sin comprarlo.",
+   "p": 0.2
+  },
+  {
+   "t": "Al año, esa hormiga cuesta dieciséis mil cuatrocientos veinticinco.",
+   "c": "Al año, | esa hormiga cuesta | dieciséis mil | cuatrocientos veinticinco.",
+   "p": 0.25
+  },
+  {
+   "t": "Elige tu hormiga, y",
+   "c": "Elige tu hormiga, | y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 10,
+   "n": 30,
+   "paso": 0.0627
+  },
+  {
+   "tipo": "ding",
+   "palabra": 15,
+   "dt": 0.05,
+   "db": -15
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 19,
+   "n": 12,
+   "paso": 0.05
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 27,
+   "n": 10,
+   "paso": 0.07
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 30,
+   "dt": 0.5,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 31,
+   "dt": 0,
+   "db": -18
+  }
+ ],
+ "reto": {
+  "nombre": "Cero gastos hormiga",
+  "hashtag": "#Reto30SinHormiga",
+  "pregunta": "¿Te animas? Comenta tu día"
+ }
+}

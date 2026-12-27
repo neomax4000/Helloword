@@ -63,4 +63,4 @@ Máx. 3 publicaciones al día, VAC en pausa, solo Buffer, sin promesas ni rendim
 ## Registro diario (ajuste sobre la marcha; la tarea de las 5:47 agrega una fila cada mañana)
 | Fecha | Reto medido (ayer) | Vistas | s vistos ÷ duración | Comentarios / compartidos | Ajuste decidido para hoy |
 |-------|--------------------|--------|---------------------|---------------------------|--------------------------|
-| 27 dic | (primer reto sale hoy 12:00; sin lectura) | – | – | – | Calendario base sin cambios |
+| 27 dic | (primer reto sale hoy 12:00; sin lectura) | – | – | – | Calendario base sin cambios; hormiga producido (`reto-hormiga`, 14 s, cuenta en vivo) |
