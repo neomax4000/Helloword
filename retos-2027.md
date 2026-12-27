@@ -59,3 +59,8 @@ El reto que más comentarios y compartidos junte pasa a serie (lectura en el cic
 
 ## Límites
 Máx. 3 publicaciones al día, VAC en pausa, solo Buffer, sin promesas ni rendimientos, nombre del reto y hashtag revisados para no chocar con marcas ajenas.
+
+## Registro diario (ajuste sobre la marcha; la tarea de las 5:47 agrega una fila cada mañana)
+| Fecha | Reto medido (ayer) | Vistas | s vistos ÷ duración | Comentarios / compartidos | Ajuste decidido para hoy |
+|-------|--------------------|--------|---------------------|---------------------------|--------------------------|
+| 27 dic | (primer reto sale hoy 12:00; sin lectura) | – | – | – | Calendario base sin cambios |
