@@ -10,6 +10,22 @@
 | 4 | Suscripciones fuera | Revisa y cancela 1 suscripción que no usas por semana | $199 × 12 = $2,388 al año por cada una | #RetoSuscripciones | 4 semanas |
 | 5 | Salud financiera, 31 días | Una tarea de 5 minutos al día de enero: ver tu Buró, tu Afore, tus deudas, tu presupuesto | Sin cifras de rendimiento | #SaludFinanciera31 | 31 días |
 
+## Decisión de Brandon (27 dic)
+Elegidos: **1 Cero gastos hormiga** y **3 52 semanas**. Descartados: 2, 4 y 5. Nuevas propuestas abajo (A–J), todas con cifras de ejemplo hipotético sin intereses.
+
+| # | Reto | Regla | Cuenta |
+|---|------|-------|--------|
+| A | Los 3 sobres | Divide tu ingreso en necesidades, gustos y ahorro | Ingreso $10,000: $5,000 / $3,000 / $2,000 |
+| B | El billete de $50 | Guarda cada billete de $50 que te lleguen | 2 por semana × 52 = $5,200 |
+| C | Cocina en casa | 30 días sin pedir comida a domicilio | 3 pedidos × $180 = $540 a la semana; $2,160 en 4 semanas; $28,080 al año |
+| D | Regla de 24 horas | Espera 24 h antes de una compra no planeada | Sin cifra fija; cada compra evitada se anota |
+| E | Domingo cero | Un domingo a la semana sin gastar | 52 × $200 = $10,400 |
+| F | El redondeo | Redondea cada compra a la decena y aparta la diferencia | $25 al día × 30 = $750 |
+| G | 1 % más | Cada mes subes 1 % de tu ingreso lo que ahorras | Ingreso $10,000: mes 1 $100, mes 12 $1,200; total $7,800 |
+| H | Colchón en 90 días | Junta un mes de gastos en 90 días | Gastos $8,000 / 90 ≈ $89 al día |
+| I | Afore en 5 minutos | Revisa tu saldo y tu AforeMóvil, agenda una aportación voluntaria | $100 al mes × 12 = $1,200 sin rendimientos |
+| J | Vende una cosa a la semana | Saca de casa lo que no usas | $150 × 52 = $7,800 |
+
 ## Plan de lanzamiento
 - **Antes del 1 ene (kaizen):** el domingo 27 y el martes 29 miden LAB-1. Si la cuenta en vivo con pesos funciona, los retos 1 y 2 salen con esa fórmula; si no, se ajusta el formato, no el reto.
 - **Jueves 1 ene, 12:00:** video de lanzamiento «Elige tu reto de 2027» (los 5 en 17–25 s, pregunta escrita: «¿Cuál eliges? Comenta el número»). La tarea de las 5:47 lo produce ese día (regla de programar solo el mismo día).
