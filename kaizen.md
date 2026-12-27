@@ -34,6 +34,7 @@ Formato, gancho, guion, ritmo y ambición de la animación, estructura (las 4 vi
 6. Hora de publicación: mover el 12:00 a 13:00 o 18:00 una semana y comparar con los datos de Buffer.
 7. Noticia de México antes que de EE.UU. con tope de 38 s (la de 42 s cayó a 26 % de retención).
 8. Subtítulos y color por serie (mismo sistema, otro estado de ánimo por familia).
+10. [Brandon, 27 dic] Retos de Año Nuevo (ver `retos-2027.md`): lanzamiento 1 ene 12:00 con 5 retos; se mide cuál junta más comentarios y se vuelve serie.
 9. Aprovechar ideas que Lu mida mejor en Instagram/Facebook (si comparte cifras).
 
 ## Registro de experimentos
