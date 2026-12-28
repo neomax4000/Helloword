@@ -1,0 +1,79 @@
+{
+ "id": "reto-52sem",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (reto 3: 52 semanas, semana n apartas $10 × n; semana 52 = $520; año = $13,780) · RETOS DE AÑO NUEVO, día 2",
+ "familia": "A ahorro y hábitos",
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Empiezas con diez pesos y terminas el año con trece mil setecientos ochenta.",
+   "c": "Empiezas con | diez pesos | y terminas el año con | trece mil | setecientos ochenta.",
+   "p": 0.22
+  },
+  {
+   "t": "El reto de las cincuenta y dos semanas: cada semana apartas diez pesos más.",
+   "c": "El reto de las | cincuenta y dos semanas: | cada semana | apartas | diez pesos más.",
+   "p": 0.2
+  },
+  {
+   "t": "Semana uno, diez. Semana veinte, doscientos. Semana cincuenta y dos, quinientos veinte.",
+   "c": "Semana uno, diez. | Semana veinte, doscientos. | Semana cincuenta y dos, | quinientos veinte.",
+   "p": 0.25
+  },
+  {
+   "t": "Súmalas todas, y",
+   "c": "Súmalas | todas, y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 28,
+   "n": 20,
+   "paso": 0.07
+  },
+  {
+   "tipo": "ticks",
+   "palabra": 34,
+   "n": 30,
+   "paso": 0.05
+  },
+  {
+   "tipo": "ding",
+   "palabra": 37,
+   "dt": 0.05,
+   "db": -15
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 39,
+   "dt": 0.45,
+   "db": -12
+  },
+  {
+   "tipo": "pop",
+   "palabra": 41,
+   "dt": 0,
+   "db": -18
+  }
+ ],
+ "reto": {
+  "nombre": "52 semanas",
+  "hashtag": "#Reto52Semanas",
+  "pregunta": "¿Te animas? Comenta tu semana"
+ }
+}

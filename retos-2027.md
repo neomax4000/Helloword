@@ -64,3 +64,4 @@ Máx. 3 publicaciones al día, VAC en pausa, solo Buffer, sin promesas ni rendim
 | Fecha | Reto medido (ayer) | Vistas | s vistos ÷ duración | Comentarios / compartidos | Ajuste decidido para hoy |
 |-------|--------------------|--------|---------------------|---------------------------|--------------------------|
 | 27 dic | (primer reto sale hoy 12:00; sin lectura) | – | – | – | Calendario base sin cambios; hormiga producido (`reto-hormiga`, 14 s, cuenta en vivo) |
+| 28 dic | Reto 1 hormiga (A 12:00 y B 12:10 del 27 dic) | 0 (Buffer aún sin métricas, < 24 h) | – | 0 / 0 | Sin lectura: no se mueve nada. Calendario base; sale `reto-52sem` (cuenta en vivo, 16.8 s, gancho con el resultado del año en el primer cuadro + escalera de 52 barras). Se leen ambos hormiga mañana. |
