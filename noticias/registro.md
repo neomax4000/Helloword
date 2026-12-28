@@ -211,3 +211,4 @@ Seguimiento 27 dic (Buffer, ~7:00 CDMX): `minutas-fed-30dic` 165 vistas · 7.65 
 | 2026-12-28 | R/P (pasada mañana) | Ley de chips IA a China sin firma de Trump (solo GBM/Bloomberg; conflicto con notas del 24 dic) · futuros a la baja tras ataque a Cuba (geopolítico) · semana corta / Santa Claus rally | ~55 / ~40 / ~35 | En espera: verificar y producir en pasada tarde para las 19:00 |
 Seguimiento 28 dic (Buffer, ~7:00 CDMX): `salario-minimo-27dic` 235 vistas · 9.18 s → FUNCIONÓ. `agenda-semana-28dic` sin 24 h. Freno no activo.
 | 2026-12-28 | R (pasada tarde, hueco 19:00) | Trump no firma la ley de chips (Reuters) + Wall Street a media sesión (`chips-sin-firma-28dic`, cuenta en vivo) · futuros/Cuba (geopolítico, ~40) · semana corta (~35) | ~70 | PRODUCIDA; ver estado abajo |
+| 2026-12-28 | (estado) | `chips-sin-firma-28dic` | — | PROGRAMADO 19:00 (Buffer 6b32b1a126472f34b877628d) |
