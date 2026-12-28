@@ -57,6 +57,15 @@ El reto que más comentarios y compartidos junte pasa a serie (lectura en el cic
 - **Seguimiento:** el reto ganador se mide cada domingo en el ciclo Kaizen (vistas, segundos, comentarios, compartidos). Los retos 1, 2 y 5 se prestan a serie diaria; el 3 y el 4, semanal.
 - **Reto 5 (salud financiera):** usa solo información pública y pasos que el usuario hace por su cuenta; sin invitar a productos Actinver en el video.
 
+## PRUEBA A/B LIMPIA «dilo como reto» (pedido de Brandon, 28 dic; la hace la tarea de las 5:47 del mar 29 dic con Los 3 sobres)
+**Hipótesis de Brandon:** abrir diciendo que es un reto sube la interacción (en la prueba sucia del 27 dic, la versión «Este es el reto» sacó 7 me gusta y 2 guardados contra 2 y 0, pero con menos vistas y menos retención; ver registro diario).
+**Diseño (una sola variable):** DOS videos de Los 3 sobres con la MISMA cuenta ($10,000 = $5,000 / $3,000 / $2,000), el MISMO cuerpo de guion, la MISMA duración (± 0.5 s), el mismo cierre escrito y los mismos hashtags. Solo cambia la primera frase hablada y escrita en el primer cuadro:
+- **Versión D (dato):** abre con el dato («De diez mil pesos, dos mil se van a ahorro…»); sin la palabra «reto» en la voz, en el primer cuadro ni en la primera frase de la descripción.
+- **Versión R (reto):** abre con «Este es el reto de los tres sobres:» y luego el mismo dato; la descripción empieza con «Este es el reto…».
+- Mismo cierre escrito en ambos («¿Te animas? Comenta tu sobre»). Sin cierre hablado pidiendo comentarios en ninguno (ayer ese cierre solo estaba en B).
+**Publicación (tope 3 al día, ≥ 3 h):** D a las 12:00 y R a las 15:00 en Buffer (el hueco de las 15:00 sigue libre; no es VAC). La noticia de las 19:00 la hace el radar. La hora distinta es un sesgo conocido; se compensa invirtiendo el orden en la siguiente repetición (R a las 12:00, D a las 15:00).
+**Lectura:** a las 24 h y a las 48 h con TikTok Studio si Brandon manda captura (Metricool no tiene datos desde el 24 dic; Buffer actualiza una vez al día). Comparar vistas, segundos vistos ÷ duración, me gusta, guardados, comentarios y compartidos. Un solo par no decide: se repite con el reto del billete de $50 (30 dic) antes de adoptar o descartar. «Gana» R solo si supera a D en guardados + comentarios + compartidos sin perder más de 20 % de retención.
+
 ## Límites
 Máx. 3 publicaciones al día, VAC en pausa, solo Buffer, sin promesas ni rendimientos, nombre del reto y hashtag revisados para no chocar con marcas ajenas.
 
