@@ -1,3 +1,4 @@
+import {TutoFondos2Main, TutoFondos2Cover, TF2_TOTAL} from './tuto-fondos-v2';
 import {CamCierre, CamCierreCover, CAM_TOTAL} from './cam-cierre';
 import {VacPieza, VacPortada, VacCard, VacIntro, VacFinal, VAC_IDS, vacDur} from './vac-todo';
 import VACSPEC from './vac-todo-specs.json';
@@ -1119,5 +1120,7 @@ export const Root: React.FC = () => (
     <Composition id="VacPortadaH" component={VacPortada as any} defaultProps={{id: 'vac-todo-02', o: 'h'}} durationInFrames={30} fps={30} width={1920} height={1080} />
     <Composition id="CamCierre" component={CamCierre as any} durationInFrames={Math.round(CAM_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="CamCierreCover" component={CamCierreCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="TutoFondos2" component={TutoFondos2Main as any} durationInFrames={Math.round(TF2_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="TutoFondos2Cover" component={TutoFondos2Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
   </>
 );
