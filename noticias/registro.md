@@ -212,3 +212,5 @@ Seguimiento 27 dic (Buffer, ~7:00 CDMX): `minutas-fed-30dic` 165 vistas · 7.65 
 Seguimiento 28 dic (Buffer, ~7:00 CDMX): `salario-minimo-27dic` 235 vistas · 9.18 s → FUNCIONÓ. `agenda-semana-28dic` sin 24 h. Freno no activo.
 | 2026-12-28 | R (pasada tarde, hueco 19:00) | Trump no firma la ley de chips (Reuters) + Wall Street a media sesión (`chips-sin-firma-28dic`, cuenta en vivo) · futuros/Cuba (geopolítico, ~40) · semana corta (~35) | ~70 | PRODUCIDA; ver estado abajo |
 | 2026-12-28 | (estado) | `chips-sin-firma-28dic` | — | PROGRAMADO 19:00 (Buffer 6b32b1a126472f34b877628d) |
+Seguimiento 29 dic (Buffer, ~7:00 CDMX): `agenda-semana-28dic` 145 vistas · 23.59 s → FUNCIONÓ. `chips-sin-firma-28dic` sin 24 h. Freno no activo.
+| 2026-12-29 | P/AGENDA (pasada mañana) | Qué cambia el 1 ene 2027: RESICO 5 millones y tasas 1–2.5 % (dos medios; DOF no leído) · cierre 28 dic AP (~35) · Fed acta 30 dic (ya cubierta) | ~55 / ~35 / ~35 | En espera: producir en pasada tarde para las 19:00 |
