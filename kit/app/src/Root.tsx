@@ -46,6 +46,7 @@ import {Lab1Main, Lab1Cover, LAB1_TOTAL} from './lab-suscripcion';
 import {RHormMain, RHormCover, RHORM_TOTAL} from './reto-hormiga';
 import {RHBMain, RHBCover, RHB_TOTAL} from './reto-hormiga-b';
 import {R52SMain, R52SCover, R52S_TOTAL} from './reto-52sem';
+import {R3DMain, R3DCover, R3D_TOTAL, R3RMain, R3RCover, R3R_TOTAL} from './reto-3sobres';
 import {S20Main, S20Cover, S20_TOTAL} from './s20-ahorro-cincuenta';
 import {S22Main, S22Cover, S22_TOTAL} from './s22-cetes-cien';
 import {S17Main, S17Cover, S17_TOTAL} from './s17-afore-extra';
@@ -982,6 +983,10 @@ export const Root: React.FC = () => (
     <Composition id="RHBCover" component={RHBCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="R52S" component={R52SMain} durationInFrames={Math.round(R52S_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="R52SCover" component={R52SCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="R3D" component={R3DMain} durationInFrames={Math.round(R3D_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="R3DCover" component={R3DCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="R3R" component={R3RMain} durationInFrames={Math.round(R3R_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="R3RCover" component={R3RCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S20Ahorro" component={S20Main} durationInFrames={Math.round(S20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S20Cover" component={S20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S22Cetes" component={S22Main} durationInFrames={Math.round(S22_TOTAL * 30)} fps={30} width={1080} height={1920} />
