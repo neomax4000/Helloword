@@ -63,6 +63,7 @@ import {SalMinMain, SalMinCover, SALMIN_TOTAL} from './salario-minimo-27dic';
 import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
 import {Agenda23Main, Agenda23Cover, AGENDA23_TOTAL} from './agenda-23dic';
+import {RESICOMain, RESICOCover, RESICO_TOTAL} from './resico-5millones-29dic';
 import {Minutas30Main, Minutas30Cover, MINUTAS30_TOTAL} from './minutas-fed-30dic';
 import {Chips22Main, Chips22Cover, CHIPS22_TOTAL} from './chips-congreso-22dic';
 import {Pce24Main, Pce24Cover, PCE24_TOTAL} from './pce-bolsa-24dic';
@@ -1005,6 +1006,8 @@ export const Root: React.FC = () => (
     <Composition id="Ventas16Cover" component={VentasCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Agenda23" component={Agenda23Main} durationInFrames={Math.round(AGENDA23_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Agenda23Cover" component={Agenda23Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="RESICO29" component={RESICOMain} durationInFrames={Math.round(RESICO_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RESICO29Cover" component={RESICOCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Minutas30" component={Minutas30Main} durationInFrames={Math.round(MINUTAS30_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Minutas30Cover" component={Minutas30Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Pce24" component={Pce24Main} durationInFrames={Math.round(PCE24_TOTAL * 30)} fps={30} width={1080} height={1920} />
