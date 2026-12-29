@@ -215,3 +215,4 @@ Seguimiento 28 dic (Buffer, ~7:00 CDMX): `salario-minimo-27dic` 235 vistas · 9.
 Seguimiento 29 dic (Buffer, ~7:00 CDMX): `agenda-semana-28dic` 145 vistas · 23.59 s → FUNCIONÓ. `chips-sin-firma-28dic` sin 24 h. Freno no activo.
 | 2026-12-29 | P/AGENDA (pasada mañana) | Qué cambia el 1 ene 2027: RESICO 5 millones y tasas 1–2.5 % (dos medios; DOF no leído) · cierre 28 dic AP (~35) · Fed acta 30 dic (ya cubierta) | ~55 / ~35 / ~35 | En espera: producir en pasada tarde para las 19:00 |
 | 2026-12-29 | AGENDA (pasada tarde, hueco 19:00) | RESICO tope $5 mill. desde 1 ene 2027 (`resico-5millones-29dic`, mito vs realidad) · cierre 28 dic (~35) · Fed acta 30 dic (ya cubierta) | ~55 | PRODUCIDA; ver estado abajo |
+| 2026-12-29 | (estado) | `resico-5millones-29dic` | — | PROGRAMADO 19:00 (Buffer 6b340293816c717eb7418171) |
