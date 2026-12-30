@@ -145,4 +145,4 @@ Formato: cada elemento aparece uno por uno y cae a su nivel (variante de la «cu
 - [x] S21 Afore: comisión 0.53 % ($530 por cada $100,000), cuenta en vivo, familia B, 12:00 del 25 dic (2026-12-25; `guiones/videos-producidos/s21-afore-comision.md`, portada `capturas/s21-afore-comision.png`)
 - [x] S22 Cetes: bastan $100 para empezar, mito vs realidad, familia C, 12:00 del 26 dic (PROGRAMADO Buffer 6b2fab2973b72b98a417d1e3; `guiones/videos-producidos/s22-cetes-cien.md`)
 - [x] Reto 3 · 52 semanas (2026-12-28, 12:00, `guiones/videos-producidos/reto-52sem.md`, portada `capturas/reto-52sem.png`; cuenta en vivo, familia A)
-- [x] Reto 4 · El billete de $50 (2026-12-30, 12:00, `guiones/videos-producidos/reto-billete50.md`, portada `capturas/reto-billete50.png`; cuenta en vivo, familia A)
+- [x] Reto 4 · El billete de $50 (2026-12-30, 12:00, `guiones/videos-producidos/reto-billete50.md`, portada `capturas/reto-billete50.png`; cuenta en vivo, familia A; PROGRAMADO Buffer 6b34f1e81ce30ac4b7ddccfb, 30 dic 12:00; `git rm` de `v/reto-billete50.mp4` en publicar-temp cuando salga)
