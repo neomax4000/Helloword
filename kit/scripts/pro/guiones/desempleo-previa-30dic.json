@@ -1,0 +1,110 @@
+{
+ "id": "desempleo-previa-30dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (4): dato publicado 181,000 (DOL, sem. 19 dic) vs consenso 185,000 (FXStreet, sem. 26 dic); diferencia 4,000",
+ "noticia": {
+  "tipo": "P",
+  "hecho": "Jueves 31 dic 2026, 8:30 a.m. ET (7:30 a.m. CDMX): solicitudes iniciales de desempleo EE.UU., semana al 26 dic. Anterior 181,000 (DOL, comunicado del 23 dic). Consenso 185,000 (FXStreet vía Antigua News; Bloomberg 188,000, U.S. Bank 190,000). Hora: calendario habitual, DOL no la confirma aún para el 31 dic.",
+  "puntaje": "n/a (hueco 19:00, respaldo: minutas Fed no verificables a las 13:30)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mañana sale el dato de empleo de Estados Unidos.",
+   "c": "Mañana sale | el dato de empleo | de Estados Unidos.",
+   "p": 0.22
+  },
+  {
+   "t": "Son las solicitudes de desempleo de la semana. Las publica el Departamento del Trabajo, a las siete y media, hora de México.",
+   "c": "Son las solicitudes | de desempleo de la semana. | Las publica | el Departamento del Trabajo, | a las siete y media, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "Primera cifra, la oficial de la semana pasada: ciento ochenta y un mil solicitudes.",
+   "c": "Primera cifra, | la oficial | de la semana pasada: | ciento ochenta y un mil | solicitudes.",
+   "p": 0.22
+  },
+  {
+   "t": "Segunda cifra, lo que esperan los analistas, según Fix Estrim: unas ciento ochenta y cinco mil.",
+   "c": "Segunda cifra, | lo que esperan | los analistas, | según Fix Estrim: | unas ciento ochenta | y cinco mil.",
+   "p": 0.22
+  },
+  {
+   "t": "La diferencia es de cuatro mil solicitudes.",
+   "c": "La diferencia | es de cuatro mil | solicitudes.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: el empleo influye en lo que haga la Fed con las tasas. Y las tasas mueven el dólar y el costo de tu crédito.",
+   "c": "Para tu dinero: | el empleo influye | en lo que haga la Fed | con las tasas. | Y las tasas | mueven el dólar | y el costo de tu crédito.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos qué saldrá. Lo seguro es la hora: mañana, siete y media, hora de México.",
+   "c": "No sabemos | qué saldrá. | Lo seguro es la hora: | mañana, | siete y media, | hora de México.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso,",
+   "c": "Y por eso,",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 11,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 25,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 39,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "ding",
+   "palabra": 56,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 65,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 71,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 85,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 104,
+   "dt": -0.05,
+   "db": -15
+  }
+ ]
+}

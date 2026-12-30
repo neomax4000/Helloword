@@ -59,6 +59,7 @@ import {PPIMain, PPICover, PPI_TOTAL} from './ppi-previa-15dic';
 import {PPINMain, PPINCover, PPIN_TOTAL} from './ppi-nov-15dic';
 import {Dolar20Main, Dolar20Cover, DOLAR20_TOTAL} from './dolar-20-11dic';
 import {InflMain, InflCover, INFL_TOTAL} from './inflacion-23dic';
+import {DesempMain, DesempCover, DESEMP_TOTAL} from './desempleo-previa-30dic';
 import {ChipsFMain, ChipsFCover, CHIPSF_TOTAL} from './chips-sin-firma-28dic';
 import {SalMinMain, SalMinCover, SALMIN_TOTAL} from './salario-minimo-27dic';
 import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
@@ -1026,6 +1027,8 @@ export const Root: React.FC = () => (
     <Composition id="Infl" component={InflMain} durationInFrames={Math.round(INFL_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="InflCover" component={InflCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="ChipsF" component={ChipsFMain} durationInFrames={Math.round(CHIPSF_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Desemp" component={DesempMain} durationInFrames={Math.round(DESEMP_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="DesempCover" component={DesempCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="ChipsFCover" component={ChipsFCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="SalMin" component={SalMinMain} durationInFrames={Math.round(SALMIN_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SalMinCover" component={SalMinCover} durationInFrames={30} fps={30} width={1080} height={1920} />
