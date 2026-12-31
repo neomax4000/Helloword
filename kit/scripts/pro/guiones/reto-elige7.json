@@ -1,0 +1,116 @@
+{
+ "id": "reto-elige7",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (menú «Elige tu reto 2027»: los 7 retos, cada uno con su cifra de aritmética propia) · RETOS DE AÑO NUEVO, día 6 (31 dic) · prioridad de retos sobre la rotación de familia · una sola variable nueva: la pregunta escrita pide un número del 1 al 7 que ya está en pantalla",
+ "familia": "A ahorro y hábitos",
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Siete retos, cada uno con su cuenta.",
+   "c": "Siete retos, | cada uno | con su cuenta.",
+   "p": 0.22
+  },
+  {
+   "t": "Uno, cero gastos hormiga: dieciséis mil cuatrocientos veinticinco.",
+   "c": "Uno, cero gastos hormiga: | dieciséis mil | cuatrocientos veinticinco.",
+   "p": 0.18
+  },
+  {
+   "t": "Dos, cincuenta y dos semanas: trece mil setecientos ochenta.",
+   "c": "Dos, cincuenta y dos semanas: | trece mil | setecientos ochenta.",
+   "p": 0.18
+  },
+  {
+   "t": "Tres, los tres sobres: dos mil al mes.",
+   "c": "Tres, los tres sobres: | dos mil al mes.",
+   "p": 0.18
+  },
+  {
+   "t": "Cuatro, el billete de cincuenta: cinco mil doscientos.",
+   "c": "Cuatro, el billete de cincuenta: | cinco mil doscientos.",
+   "p": 0.18
+  },
+  {
+   "t": "Cinco, cocina en casa: setecientos veinte a la semana.",
+   "c": "Cinco, cocina en casa: | setecientos veinte | a la semana.",
+   "p": 0.18
+  },
+  {
+   "t": "Seis, días cero: quince mil seiscientos.",
+   "c": "Seis, días cero: | quince mil seiscientos.",
+   "p": 0.18
+  },
+  {
+   "t": "Siete, uno por ciento más: siete mil ochocientos.",
+   "c": "Siete, uno por ciento más: | siete mil ochocientos.",
+   "p": 0.25
+  },
+  {
+   "t": "Elige el tuyo, porque",
+   "c": "Elige el tuyo, | porque",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 7,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 15,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 32,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 40,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 49,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 55,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 63,
+   "dt": -0.1,
+   "db": -16
+  }
+ ],
+ "reto": {
+  "nombre": "Elige tu reto 2027",
+  "hashtag": "#RetosFinancieros2027",
+  "pregunta": "¿Cuál eliges? Comenta el número"
+ }
+}

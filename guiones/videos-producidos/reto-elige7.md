@@ -1,0 +1,6 @@
+# reto-elige7 — «Elige tu reto 2027» (31 dic 2026, 12:00)
+- Estructura: cuenta en vivo (menú de los 7 retos, cada uno con su cifra). Familia: A ahorro y hábitos (los retos tienen prioridad sobre la rotación de familia, CLAUDE.md). Voz 3, 28.4 s (la voz dura 26.9 s; el calendario pedía ≤ 25 s).
+- Variable nueva (una sola): la pregunta escrita pide un número del 1 al 7 que ya está en pantalla («¿Cuál eliges? Comenta el número del 1 al 7»).
+- Cifras (aritmética propia, ejemplo hipotético sin intereses): hormiga $45×365 = $16,425 · 52 semanas $10×(1+…+52) = $13,780 · 3 sobres $2,000 al mes de $10,000 · billete $50 × 2 × 52 = $5,200 · cocina en casa 4 pedidos × $180 = $720 a la semana · días cero 78 × $200 = $15,600 · 1 % más $100×(1+…+12) = $7,800.
+- Revisión: transcripción Whisper coincide con el guion; fotogramas a tamaño completo sin invadir zonas de TikTok.
+- Descripción: Elige tu reto 2027: siete retos, cada uno con su cuenta. 1 Cero gastos hormiga $16,425 · 2 52 semanas $13,780 · 3 Los 3 sobres $2,000 al mes · 4 Billete de $50 $5,200 · 5 Cocina en casa $720 a la semana · 6 Días cero $15,600 · 7 1 % más $7,800. ¿Cuál eliges? Comenta el número. Contenido educativo, no es recomendación de inversión. Ejemplos hipotéticos sin intereses. #RetosFinancieros2027 #Ahorro #FinanzasPersonales #EducaciónFinanciera #BranFinanzas
