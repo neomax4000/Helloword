@@ -1,0 +1,110 @@
+{
+ "id": "google-hackeo-31dic",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Mito vs realidad (2): «ya tienen tus datos» vs Google/Alphabet: sin indicios de acceso a datos de usuarios, clientes ni de entrenamiento (robo de código de dos modelos Gemini 4, 24-25 dic)",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Alphabet/Google confirmó el martes 29 dic 2026 que un atacante robó copias de código de dos versiones de Gemini 4 (Hydrogen y Carbon) en un entorno de pruebas en la nube el 24-25 dic, con una credencial de empleado. Google: sin indicios de manipulación de modelos, acceso interno ni acceso a datos de clientes, usuarios o entrenamiento. Fuentes: THN, BleepingComputer (8-K ante la SEC), El Financiero (Bloomberg), Forbes México (Reuters).",
+  "puntaje": "R >24 h (pedido directo de Brandon el 31 dic; fuera del radar)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Jaquearon a Google. Esto dice sobre tus datos.",
+   "c": "Hackearon a Google. | Esto dice | sobre tus datos.",
+   "p": 0.22
+  },
+  {
+   "t": "El martes, Google confirmó que un atacante robó código de dos versiones de Yémini cuatro, su inteligencia artificial.",
+   "c": "El martes, | Google confirmó | que un atacante robó código | de dos versiones | de Yémini cuatro, | su inteligencia artificial.",
+   "p": 0.22
+  },
+  {
+   "t": "Pasó el veinticuatro y veinticinco de diciembre. Según los reportes, con la credencial de un empleado.",
+   "c": "Pasó el veinticuatro | y veinticinco de diciembre. | Según los reportes, | con la credencial | de un empleado.",
+   "p": 0.22
+  },
+  {
+   "t": "El mito: que ya tienen tus datos. Lo que dice Google: no hay indicios de acceso a datos de usuarios.",
+   "c": "El mito: | que ya tienen tus datos. | Lo que dice Google: | no hay indicios | de acceso | a datos de usuarios.",
+   "p": 0.22
+  },
+  {
+   "t": "Lo que no se sabe: cuánto código se llevaron, ni quién fue. Google trabaja con las autoridades.",
+   "c": "Lo que no se sabe: | cuánto código se llevaron, | ni quién fue. | Google trabaja | con las autoridades.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: tu correo abre la puerta a tus cuentas. Activa la verificación en dos pasos, también en tu banco.",
+   "c": "Para tu dinero: | tu correo abre la puerta | a tus cuentas. | Activa la verificación | en dos pasos, | también en tu banco.",
+   "p": 0.22
+  },
+  {
+   "t": "No sabemos más. Lo confirmado lo dijo Google el martes veintinueve.",
+   "c": "No sabemos más. | Lo confirmado | lo dijo Google | el martes veintinueve.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso,",
+   "c": "Y por eso,",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 8,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 28,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 43,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "ding",
+   "palabra": 53,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 62,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 79,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 90,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 103,
+   "dt": -0.05,
+   "db": -17
+  }
+ ]
+}
