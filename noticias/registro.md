@@ -224,3 +224,4 @@ Seguimiento 30 dic (Buffer, ~7:00 CDMX): `chips-sin-firma-28dic` final 80 vistas
 Seguimiento 1 ene (Buffer, ~7:00 CDMX): `resico-5millones-29dic` final 189 vistas · 11.58 s → FUNCIONÓ. `desempleo-previa-30dic` 108 · 6.73 s → PARCIAL. `google-hackeo-31dic` ~11 h: 93 · 12.47 s → provisional. Freno no activo.
 | 2027-01-01 | R (pasada mañana) | Arancel 15 % al cobre refinado desde hoy (`cobre-arancel-1ene`, cuenta en vivo) · minutas Fed 30 dic (~55, >48 h) · Banxico/Heath (~45) | ~70 | PRODUCIDA |
 | 2027-01-01 | (estado) | `cobre-arancel-1ene` | — | PROGRAMADO 19:00 (Buffer 6b37a30057624d7ef7bcd05b) |
+| 2027-01-01 | R (pasada tarde) | Sin producción: hueco 19:00 ya ocupado por `cobre-arancel-1ene` · reserva: minutas Fed (~55), Banxico/Heath (~45) | n/a | Solo registro |
