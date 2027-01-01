@@ -1,0 +1,84 @@
+{
+ "id": "reto-cocina",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (reto C: Cocina en casa gradual, base 4 pedidos a la semana × $180; semanas 1–4 = $180, $360, $540, $720; mes 1 = $1,800) · RETOS DE AÑO NUEVO, día 7 (1 ene) · ajuste diario: vuelve a ~17 s (Elige tu reto 2027 de 28 s retuvo 17 %) y pone la cifra en el primer cuadro",
+ "familia": "A ahorro y hábitos",
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Mil ochocientos pesos en un mes, cocinando en casa.",
+   "c": "Mil ochocientos pesos | en un mes, | cocinando en casa.",
+   "p": 0.22
+  },
+  {
+   "t": "Si pides cuatro veces por semana, cada semana pide una menos.",
+   "c": "Si pides cuatro veces por semana, | cada semana | pide una menos.",
+   "p": 0.2
+  },
+  {
+   "t": "Semana uno, ciento ochenta. Semana dos, trescientos sesenta.",
+   "c": "Semana uno, ciento ochenta. | Semana dos, | trescientos sesenta.",
+   "p": 0.18
+  },
+  {
+   "t": "Tres, quinientos cuarenta. Cuatro, setecientos veinte.",
+   "c": "Tres, quinientos cuarenta. | Cuatro, | setecientos veinte.",
+   "p": 0.25
+  },
+  {
+   "t": "Suman mil ochocientos, y",
+   "c": "Suman | mil ochocientos, y",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "impact",
+   "palabra": 0,
+   "dt": 0,
+   "db": -16
+  },
+  {
+   "tipo": "pop",
+   "palabra": 20,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 24,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 28,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "pop",
+   "palabra": 31,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "ding",
+   "palabra": 34,
+   "dt": 0.2,
+   "db": -15
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 35,
+   "dt": 0.2,
+   "db": -12
+  }
+ ],
+ "reto": {
+  "nombre": "Cocina en casa",
+  "hashtag": "#RetoCocinaEnCasa",
+  "pregunta": "¿Cuántos pedidos haces a la semana? Comenta el número"
+ }
+}
