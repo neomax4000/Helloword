@@ -64,6 +64,7 @@ import {InflMain, InflCover, INFL_TOTAL} from './inflacion-23dic';
 import {GHackMain, GHackCover, GHACK_TOTAL} from './google-hackeo-31dic';
 import {DesempMain, DesempCover, DESEMP_TOTAL} from './desempleo-previa-30dic';
 import {ChipsFMain, ChipsFCover, CHIPSF_TOTAL} from './chips-sin-firma-28dic';
+import {CobreMain, CobreCover, COBRE_TOTAL} from './cobre-arancel-1ene';
 import {SalMinMain, SalMinCover, SALMIN_TOTAL} from './salario-minimo-27dic';
 import {PesoSemMain, PesoSemCover, PESOSEM_TOTAL} from './peso-semana-19dic';
 import {VentasMain, VentasCover, VENTAS_TOTAL} from './ventas-eeuu-16dic';
@@ -1038,6 +1039,8 @@ export const Root: React.FC = () => (
     <Composition id="GHack" component={GHackMain} durationInFrames={Math.round(GHACK_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="GHackCover" component={GHackCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="DesempCover" component={DesempCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Cobre" component={CobreMain} durationInFrames={Math.round(COBRE_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="CobreCover" component={CobreCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="ChipsFCover" component={ChipsFCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="SalMin" component={SalMinMain} durationInFrames={Math.round(SALMIN_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SalMinCover" component={SalMinCover} durationInFrames={30} fps={30} width={1080} height={1920} />

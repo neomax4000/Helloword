@@ -1,0 +1,99 @@
+{
+ "id": "cobre-arancel-1ene",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Cuenta en vivo (4): lote hipotético de 100 dólares de cobre → 115 con 15 % (2027) → 130 con 30 % (2028)",
+ "noticia": {
+  "tipo": "R",
+  "hecho": "Trump anunció el miércoles 30 dic por la noche (Reuters) un arancel de 15 % al cobre refinado desde el 1 ene 2027 y de 30 % desde el 1 ene 2028. COMEX llegó a subir cerca de 19 % el jueves 31 dic y redujo la ganancia a 10 % (Reuters). Chile aporta 46 % de las importaciones de cobre refinado de EE.UU.; México es de los cinco principales proveedores (Reuters).",
+  "puntaje": "~70 (hueco 19:00: no aplica mínimo)"
+ },
+ "musica_desde": 1,
+ "bloques": [
+  {
+   "t": "Desde hoy, el cobre paga quince por ciento de arancel.",
+   "c": "Desde hoy, | el cobre paga | quince por ciento | de arancel.",
+   "p": 0.22
+  },
+  {
+   "t": "Estados Unidos lo cobra al cobre refinado que importa, según Reuters. El primero de enero de dos mil veintiocho sube a treinta por ciento.",
+   "c": "Estados Unidos lo cobra | al cobre refinado | que importa, según Reuters. | El primero de enero de dos mil veintiocho | sube a treinta por ciento.",
+   "p": 0.22
+  },
+  {
+   "t": "La cuenta: un lote de cobre que cuesta cien dólares. Con el arancel de hoy, entra a Estados Unidos en ciento quince.",
+   "c": "La cuenta: | un lote de cobre | que cuesta cien dólares. | Con el arancel de hoy, | entra en ciento quince.",
+   "p": 0.22
+  },
+  {
+   "t": "En dos mil veintiocho, con treinta por ciento, el mismo lote entra en ciento treinta.",
+   "c": "En dos mil veintiocho, | con treinta por ciento, | el mismo lote | entra en ciento treinta.",
+   "p": 0.22
+  },
+  {
+   "t": "Por eso el cobre se disparó el jueves. En Cómeks llegó a subir cerca de diecinueve por ciento y luego redujo la ganancia a diez, según Reuters.",
+   "c": "Por eso el cobre | se disparó el jueves. | En Comex llegó a subir | cerca de diecinueve | por ciento | y luego redujo | la ganancia a diez, | según Reuters.",
+   "p": 0.22
+  },
+  {
+   "t": "Para tu dinero: México es de los cinco mayores proveedores de cobre refinado de Estados Unidos. Hoy es noticia, no tendencia.",
+   "c": "Para tu dinero: | México es de los cinco | mayores proveedores de cobre | de Estados Unidos. | Hoy es noticia, | no tendencia.",
+   "p": 0.22
+  },
+  {
+   "t": "Y por eso importa:",
+   "c": "Y por eso | importa:",
+   "p": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "tipo": "pop",
+   "palabra": 0,
+   "dt": 0,
+   "db": -18
+  },
+  {
+   "tipo": "stamp",
+   "palabra": 5,
+   "dt": -0.05,
+   "db": -14
+  },
+  {
+   "tipo": "pop",
+   "palabra": 29,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "ding",
+   "palabra": 51,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "ding",
+   "palabra": 66,
+   "dt": -0.05,
+   "db": -15
+  },
+  {
+   "tipo": "pop",
+   "palabra": 83,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 98,
+   "dt": -0.05,
+   "db": -17
+  },
+  {
+   "tipo": "pop",
+   "palabra": 110,
+   "dt": -0.05,
+   "db": -17
+  }
+ ]
+}
