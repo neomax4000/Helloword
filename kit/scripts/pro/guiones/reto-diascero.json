@@ -1,0 +1,17 @@
+{
+ "id": "reto-diascero",
+ "voz": "3",
+ "velocidad": 1.03,
+ "estructura": "Duelo A vs B (reto E: Días cero creciente; mes 1 = 1 día cero = $200 vs mes 12 = 12 días cero = $2,400; año = 78 días = $15,600, base $200 de gasto al día) · RETOS DE AÑO NUEVO, día 9 (2 ene) · distinta a la cuenta en vivo de ayer · ajuste diario: cifra anual en el primer cuadro y ~20 s (cocina 18 s retuvo 41 %)",
+ "familia": "A ahorro y hábitos",
+ "musica_desde": 1,
+ "bloques": [
+  {"t": "Quince mil seiscientos pesos en un año, con días cero.", "c": "Quince mil seiscientos pesos | en un año, | con días cero.", "p": 0.22},
+  {"t": "Un día cero es un día sin gastar nada.", "c": "Un día cero | es un día | sin gastar nada.", "p": 0.2},
+  {"t": "Mes uno: un día cero. Doscientos pesos.", "c": "Mes uno: | un día cero. | Doscientos pesos.", "p": 0.2},
+  {"t": "Mes doce: doce días cero. Dos mil cuatrocientos pesos.", "c": "Mes doce: | doce días cero. | Dos mil | cuatrocientos | pesos.", "p": 0.25},
+  {"t": "Son setenta y ocho días cero, y", "c": "Son setenta y ocho | días cero, y", "p": 0.0}
+ ],
+ "sfx": [],
+ "reto": {"nombre": "Días cero", "hashtag": "#RetoDiasCero", "pregunta": "¿Cuántos días cero te animas a hacer este mes? Comenta el número"}
+}

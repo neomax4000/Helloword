@@ -48,6 +48,7 @@ import {RHBMain, RHBCover, RHB_TOTAL} from './reto-hormiga-b';
 import {R52SMain, R52SCover, R52S_TOTAL} from './reto-52sem';
 import {RB50Main, RB50Cover, RB50_TOTAL} from './reto-billete50';
 import {RCOMain, RCOCover, RCO_TOTAL} from './reto-cocina';
+import {RDZMain, RDZCover, RDZ_TOTAL} from './reto-diascero';
 import {RE7Main, RE7Cover, RE7_TOTAL} from './reto-elige7';
 import {R3DMain, R3DCover, R3D_TOTAL, R3RMain, R3RCover, R3R_TOTAL} from './reto-3sobres';
 import {S20Main, S20Cover, S20_TOTAL} from './s20-ahorro-cincuenta';
@@ -995,10 +996,12 @@ export const Root: React.FC = () => (
     <Composition id="R3R" component={R3RMain} durationInFrames={Math.round(R3R_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RB50" component={RB50Main} durationInFrames={Math.round(RB50_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RCO" component={RCOMain} durationInFrames={Math.round(RCO_TOTAL * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RDZ" component={RDZMain} durationInFrames={Math.round(RDZ_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RE7" component={RE7Main} durationInFrames={Math.round(RE7_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RE7Cover" component={RE7Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="RB50Cover" component={RB50Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="RCOCover" component={RCOCover} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="RDZCover" component={RDZCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="R3RCover" component={R3RCover} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="S20Ahorro" component={S20Main} durationInFrames={Math.round(S20_TOTAL * 30)} fps={30} width={1080} height={1920} />
     <Composition id="S20Cover" component={S20Cover} durationInFrames={30} fps={30} width={1080} height={1920} />
