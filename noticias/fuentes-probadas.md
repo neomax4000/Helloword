@@ -41,3 +41,8 @@ Pendiente de probar: Banxico (sala de prensa y calendario), INEGI (calendario), 
 - 2026-12-17: LEE (web-fetch) Bloomberg Línea (Banxico), Mexican Times, calendario PDF 2026 de Banxico, Portfolio Terminal (cierre EE.UU.), ICIS; Gmail GBM The Morning y Espresso. FALLA: swingfolio (client_error).
 - 2026-12-17 (13:00, Banxico): LEE (web-fetch) Excélsior, Bloomberg Línea, El Financiero (nota económica), Alto Nivel, ENfoque, Proceso, Publimetro, FXStreet, Maya. FALLA: mibolsillo (robots), El Financiero mercados (4xx), Banxico anuncios (PROVENANCE_REQUIRED).
 - 2026-12-21: LEE (web-fetch) Nasdaq IR, Yahoo Finance, TipRanks, StockTitan, investingLive, La Jornada, Infobae, VC Post, Startup Fortune, calendario PDF INEGI; Gmail GBM y Espresso. FALLA: CNBC, UPI, Heraldo de México (client_error), Google Trends (PROVENANCE_REQUIRED).
+
+## Cotizaciones de acciones (para el §4b del protocolo; probado 2027-01-01)
+- LEE: `stockanalysis.com/stocks/<ticker>/history/` (EE.UU.; datos S&P Global, cierre diario y %; FCX 31 dic 2026: 56.30, +12.53 %, coincide con GBM → FCX queda con 2 fuentes). Máx./mín. 52 semanas y múltiplos: `/statistics/` (sin probar).
+- FALLA/atrasado: Yahoo `GMEXICOB.MX/history` (copia del 21 oct 2026); `stockanalysis.com/quote/bmv/GMEXICOB/history/` (client_error). Grupo México sigue SIN 2.ª fuente (GBM +3.3 % vs agregadores ~5 %).
+- Por probar para México: bmv.com.mx, Investing.com MX, El Economista/El Financiero (cierre del día), Emisnet. Para EE.UU.: Nasdaq.com, MarketWatch, CNBC con WebSearch `allowed_domains`.
