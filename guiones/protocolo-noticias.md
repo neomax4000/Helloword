@@ -81,6 +81,14 @@ Mismas escalas y mismos umbrales que R, para poder compararlas.
 
 **Modo AUTOMÁTICO desde 2026-11-14** (decisión de Brandon; ya hay 3 noticias publicadas con su OK). 65 o más se programa solo (desde 2026-11-19), al menos 2 h adelante (ventana de veto). **Modo supervisado** solo después de un freno automático (§7): mientras dure, todo requiere OK de Brandon sin importar el puntaje.
 
+## 4b. ACCIONES QUE SE MOVIERON — dato de rigor (pedido de Brandon, 2027-01-01)
+Si la noticia movió acciones concretas (México o EE.UU.), el video las menciona como DATO, además del puente al dinero:
+- **Qué se dice:** emisora y ticker, movimiento del día (% y precio de cierre), y el contexto del precio con cifra y fuente: distancia al máximo y mínimo de 52 semanas o al récord, cierre del año anterior, múltiplo precio/utilidad si una fuente lo da. Una línea escrita en pantalla («FCX +12.5 % a $56.3 · aún ~30 % bajo su máximo»), no más de 2 emisoras.
+- **«Precio a considerar» = descripción, no recomendación:** se dice dónde está el precio frente a su historia («sigue X % debajo de su máximo»), NUNCA «está barata», «buen momento», «compra/vende» ni metas de precio propias. Se puede citar la opinión de un analista solo con nombre y fecha, como opinión de ellos.
+- **Rigor:** cada cifra de la acción con dos fuentes que coincidan (GBM/agencia + bolsa o medio financiero). Si no coinciden (ejemplo GMEXICO 1 ene: 3.3 % GBM vs ~5 % agregadores), no se usa. Se aclara que es movimiento de un día y que puede revertirse; «el valor puede subir o bajar».
+- **Nota legal escrita:** «Contenido educativo, no es recomendación de inversión. Datos al cierre del DD MMM.»
+- Se anota en el JSON y en la tabla cifra → fuente → hora. Sin logo ni productos de Actinver.
+
 ## 5. Control de calidad antes de programar (los 11 deben pasar)
 1. Duración de 45 a 60 s (máximo 75).
 2. Primer fotograma con el tema; gancho de 8 palabras o menos con la fecha del hecho (P: con la hora del evento).
